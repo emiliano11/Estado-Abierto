@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datos abiertos · Estado Abierto</title>
+<meta name="description" content="Descargá gratis las compras de las intendencias y juntas departamentales de Uruguay en CSV o JSON, ordenadas por departamento y por mes. Se actualiza cada lunes con los datos abiertos de ARCE.">
+<meta property="og:title" content="Datos abiertos de Estado Abierto">
+<meta property="og:description" content="Las compras de las intendencias de Uruguay en CSV y JSON, gratis y sin registrarse.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://estadoabierto.uy/datos/">
+<meta property="og:site_name" content="Estado Abierto">
+<link rel="canonical" href="https://estadoabierto.uy/datos/">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f2ee,#141311);--ink:light-dark(#141210,#ece8e2);--mute:light-dark(#5b554e,#a8a199);--panel:light-dark(#ffffff,#1f1c19);--line:light-dark(#d8d3cb,#38332e);--acc:light-dark(#b8321b,#ff7a5f)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.top{font-size:14px;background:light-dark(#fff,#111);border-bottom:1px solid var(--line);padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.top a{color:inherit}.top a:first-child{font-weight:700;text-decoration:none}
+.in{max-width:900px;margin:0 auto;padding:0 18px}
+header{padding:34px 0 10px}
+.tag{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);font-weight:700}
+h1{font-size:clamp(28px,6vw,44px);line-height:1.1;margin:8px 0 10px}
+h2{font-size:22px;margin:34px 0 8px}
+.lead{color:var(--mute);margin:0 0 6px;font-size:18px}
+.rev{font-size:14px;color:var(--mute)}
+.note{border-left:4px solid var(--acc);background:var(--panel);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;font-size:15px}
+.note p{margin:0}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:18px 0}
+.big a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:inherit;text-decoration:none}
+.big a:hover,.big a:focus-visible{border-color:var(--acc)}
+.big b{display:block;font-size:17px}.big span{color:var(--mute);font-size:14px}
+.tw{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+a{color:var(--acc)}
+code,pre{font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;overflow-x:auto}
+ul.campos{padding-left:20px}ul.campos li{margin:3px 0}
+footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--mute);font-size:14px;margin-top:36px}
+</style>
+</head>
+<body>
+<div class="top" role="navigation" aria-label="Estado Abierto"><a href="/">Estado Abierto</a><a href="/gasto/">En qué gasta el Estado</a><a href="/intendencias/">Intendencias a revisar</a><a href="/semana/">Compras de la semana</a><a href="/datos/" aria-current="page">Datos abiertos</a></div>
+<header class="in">
+ <span class="tag">Gratis, sin registrarse · Se actualiza cada lunes</span>
+ <h1>Datos abiertos de las compras de las intendencias</h1>
+ <p class="lead">Todas las compras de intendencias y juntas departamentales que va guardando Estado Abierto, listas para abrir en una planilla o usar en un programa.</p>
+ <p class="rev">__REVISION__ __PERIODO__</p>
+</header>
+<main class="in">
+ <div class="note" role="note"><p><b>Lo arma un programa automático y una IA.</b> Cada lunes baja los datos abiertos de compras estatales de ARCE, se queda con los de gobiernos departamentales y los guarda acá sin borrar nada. Puede tener errores: cada fila trae el enlace a la ficha oficial, que es la que manda. Los montos son la suma de cantidad por precio unitario, <b>sin impuestos</b>. Si ves un error, escribí a <a href="mailto:centralabsuy@gmail.com">centralabsuy@gmail.com</a>.</p></div>
+
+ <h2>Descargar todo</h2>
+ <div class="big">
+  <a href="/datos/compras.csv"><b>Todas las compras (CSV)</b><span>Una fila por compra y empresa. Se abre en Excel o Google Sheets.</span></a>
+  <a href="/datos/articulos.csv"><b>Artículo por artículo (CSV)</b><span>Una fila por cada cosa comprada, con cantidad y precio unitario.</span></a>
+  <a href="/datos/compras.json"><b>Todas las compras (JSON)</b><span>Con el detalle completo, para programas.</span></a>
+  <a href="/datos/index.json"><b>Catálogo (JSON)</b><span>La lista de todos los archivos y qué tiene cada uno.</span></a>
+ </div>
+
+ <h2>Por departamento</h2>
+ <p>Intendencia y junta departamental juntas. El monto suma solo lo que está en pesos.</p>
+ <div class="tw"><table>
+  <thead><tr><th>Departamento</th><th class="n">Compras</th><th class="n">Directas</th><th class="n">Pesos sin impuestos</th><th>Archivos</th></tr></thead>
+  <tbody>
+__FILAS_DEPTOS__
+  </tbody>
+ </table></div>
+
+ <h2>Por mes de publicación</h2>
+ <div class="tw"><table>
+  <thead><tr><th>Mes</th><th class="n">Compras</th><th class="n">Pesos sin impuestos</th><th>Archivos</th></tr></thead>
+  <tbody>
+__FILAS_MESES__
+  </tbody>
+ </table></div>
+
+ <h2>Para programadores</h2>
+ <p>Son archivos fijos: no hace falta clave ni registrarse, y se pueden leer desde cualquier sitio web (están abiertos a pedidos de otros dominios). Las direcciones no cambian entre semanas.</p>
+<pre>https://estadoabierto.uy/datos/index.json
+https://estadoabierto.uy/datos/compras.json
+https://estadoabierto.uy/datos/intendencias/canelones.json
+https://estadoabierto.uy/datos/intendencias/treinta-y-tres.csv
+https://estadoabierto.uy/datos/meses/2026-12.json</pre>
+ <p>Ejemplo en Python:</p>
+<pre>import json, urllib.request
+url = "https://estadoabierto.uy/datos/intendencias/canelones.json"
+datos = json.load(urllib.request.urlopen(url))
+directas = [c for c in datos["compras"] if c["directa"]]
+print(len(directas), "compras directas de Canelones")</pre>
+ <p>Columnas de los CSV de compras:</p>
+ <ul class="campos">__CAMPOS__</ul>
+ <p>En los CSV, un texto que empieza con =, +, - o @ lleva un apóstrofo adelante para que la planilla no lo tome como fórmula.</p>
+
+ <h2>Licencia y fuente</h2>
+ <p>Podés usar, copiar y republicar estos datos citando a Estado Abierto (licencia CC BY 4.0). Los datos de origen son de la Agencia Reguladora de Compras Estatales (ARCE) y siguen la Licencia de Datos Abiertos de Uruguay. El historial empieza el día que arrancó la actualización semanal; las compras anteriores están en el catálogo de ARCE.</p>
+</main>
+<footer class="in">Estado Abierto es un proyecto independiente de Centra Labs, de código abierto. Redes: @estadoabiertouy.</footer>
+</body>
+</html>

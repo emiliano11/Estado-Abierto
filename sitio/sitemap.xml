@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://estadoabierto.uy/</loc></url>
+  <url><loc>https://estadoabierto.uy/gasto/</loc></url>
+  <url><loc>https://estadoabierto.uy/intendencias/</loc></url>
+  <url><loc>https://estadoabierto.uy/semana/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://estadoabierto.uy/datos/</loc><changefreq>weekly</changefreq></url>
+</urlset>

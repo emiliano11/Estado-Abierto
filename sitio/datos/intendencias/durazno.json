@@ -1,0 +1,9 @@
+{
+ "alcance": "compras de Durazno (intendencia y junta)",
+ "cantidad": 0,
+ "compras": [],
+ "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
+ "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
+ "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",
+ "revisado": "20/12/2026"
+}

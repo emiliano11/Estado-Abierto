@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intendencias a revisar</title>
+<meta name="claude:search" content="Página cívica sobre el gasto de las intendencias de Uruguay: gastos que el Tribunal de Cuentas objetó, un mapa semáforo por departamento, una lista de artículos comprados por intendencias de 18 departamentos con cantidad y precio unitario, una comparación del precio del mismo producto entre intendencias, y obras públicas del Fondo de Desarrollo del Interior ordenadas de la más cara a la más barata. Tiene buscador y filtros, y cada dato lleva su fuente. Tiene una lista breve de exigencias de transparencia, avisa que los recuentos los hizo una IA, da un contacto para avisar errores, ofrece en cada artículo una pregunta lista para mandar a la intendencia y es de código abierto, con el código y los datos para copiar. Es un observatorio de transparencia y control del gasto público.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfbf2,#0d1c24);--sea:light-dark(#bfe3ee,#12303c);--ink:light-dark(#13242e,#e8eef0);--soft:light-dark(#4a5b64,#a9bac2);
+--brown:light-dark(#a8551b,#e0965c);--mag:light-dark(#d6127e,#ff4fa8);--line:light-dark(#d9d6c4,#24414d);--panel:light-dark(#ffffff,#10252f);
+--l0:light-dark(#e4e2d6,#2a3e47);--l1:light-dark(#f2d58c,#a88a3a);--l2:light-dark(#e88a2e,#d9772a);--l3:light-dark(#d6127e,#e8358f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(32px,4.6vw,50px);line-height:1.05;margin:0 0 14px}
+h2{font-weight:800;font-size:clamp(24px,3vw,34px);line-height:1.1;margin:0 0 12px}
+h3{font-weight:800;font-size:19px;margin:0 0 6px}
+p{max-width:68ch;margin:0 0 12px}
+a{color:var(--brown)}
+.hero{background:var(--sea)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+.lede{font-size:18px;color:var(--ink)}
+.tag{display:inline-block;background:var(--ink);color:var(--bg);font-weight:600;font-size:14px;padding:3px 10px;border-radius:4px;margin-bottom:14px}
+.kpis{display:flex;flex-wrap:wrap;gap:12px 28px;margin:18px 0}
+.kpis div{flex:1 1 140px}
+.kpis b{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1.1}
+.kpis span{font-size:14px;color:var(--soft)}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.ctrl button{font:600 15px Overpass,system-ui,sans-serif;min-height:44px;padding:8px 16px;border-radius:22px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.ctrl button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,a:focus-visible,.cell:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+.map{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;background:var(--panel);padding:14px;border-radius:10px}
+.cell{aspect-ratio:1.15;border-radius:8px;border:0;padding:6px;font:600 13px/1.15 Overpass,system-ui,sans-serif;color:#13242e;text-align:left;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;overflow:hidden}
+.cell small{font-size:13px;font-weight:800}
+@media(max-width:560px){.map{gap:4px;padding:8px}.cell{font-size:10.5px;padding:4px;aspect-ratio:1;overflow-wrap:anywhere;hyphens:auto}.cell small{font-size:11px}}
+.cell.l0{background:repeating-linear-gradient(45deg,var(--l0) 0 6px,transparent 6px 10px);color:var(--soft);box-shadow:inset 0 0 0 1px var(--line)}
+.cell.l1{background:var(--l1)}.cell.l2{background:var(--l2)}.cell.l3{background:var(--l3);color:#fff}
+.cell.sel{outline:3px solid var(--ink);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin-top:10px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+.note{font-size:13px;color:var(--soft);margin-top:8px}
+.card{background:var(--panel);border-radius:10px;padding:18px;margin-top:14px}
+.card dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;margin:10px 0}
+.card dt{font-size:13px;color:var(--soft)}.card dd{margin:0;font-weight:800;font-size:20px}
+.rank .row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 7em;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.rank .bar{height:16px;border-radius:3px}
+.rank .v{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+@media(max-width:520px){.rank .row{grid-template-columns:6.5em minmax(0,1fr) 5.6em;font-size:14px}}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px}
+.box{border-top:4px solid var(--brown);padding-top:12px}
+.warn{background:var(--ink);color:var(--bg)}
+.warn a{color:var(--l1)}
+.next{background:var(--sea)}
+footer{font-size:14px;color:var(--soft)}
+/*new*/
+.tools{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:end;margin:14px 0 4px}
+.srch{display:flex;flex-direction:column;gap:4px;flex:1 1 260px;font-weight:600;font-size:14px}
+.srch input{font:16px Overpass,system-ui,sans-serif;min-height:44px;padding:8px 14px;border-radius:22px;border:2px solid var(--ink);background:var(--panel);color:var(--ink)}
+.srch input:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+.count{font-weight:600;color:var(--soft);margin:6px 0 10px}
+.items{display:grid;gap:8px}
+.it{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--panel);border-radius:10px;padding:12px 14px}
+.it h3{font-size:17px;margin:0 0 2px}.it p{margin:0}
+.it .sub{font-size:14px;color:var(--soft)}
+.ico{width:52px;height:52px;border-radius:10px;background:var(--sea);display:grid;place-items:center}
+.next .ico{background:var(--bg)}
+.ico svg{width:30px;height:30px;fill:none;stroke:var(--brown);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.amt{text-align:right}.amt b{display:block;font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}.amt span{font-size:13px;color:var(--soft)}
+@media(max-width:560px){.it{grid-template-columns:44px minmax(0,1fr)}.ico{width:44px;height:44px}.amt{grid-column:2;text-align:left}}
+.more{font:600 15px Overpass,system-ui,sans-serif;min-height:44px;padding:8px 20px;border-radius:22px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);margin-top:12px;cursor:pointer}
+.srch select{font:16px Overpass,system-ui,sans-serif;min-height:44px;padding:8px 14px;border-radius:22px;border:2px solid var(--ink);background:var(--panel);color:var(--ink)}
+.srch.sm{flex:0 1 220px}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px;margin-top:14px}
+.cp{background:var(--panel);border-radius:10px;padding:14px 16px}
+.cp h3{font-size:17px;margin:0 0 8px}
+.cp .pr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;margin:8px 0;font-size:14px}
+.cp .pr b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.cp .pr i{grid-column:1/-1;display:block;height:8px;border-radius:4px;background:var(--brown);font-style:normal}
+.cp .pr a{color:var(--soft)}
+.cp p.rd{font-size:14px;margin:10px 0 0;color:var(--ink)}
+.aib{background:var(--ink);color:var(--bg);padding:12px 16px}
+.aib .in{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+.aib b{font-size:16px}.aib span{font-size:15px}.aib a{color:var(--bg);font-weight:700}
+.ex{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:12px}
+.ex li{background:var(--panel);border-radius:10px;padding:14px 16px}
+.ex h3{font-size:17px;margin:0 0 4px}.ex p{margin:0;font-size:15px}
+.mail{display:grid;gap:6px;margin-top:10px}
+.mail div{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:4px 12px;font-size:14px;align-items:start}
+.mail i{display:block;height:10px;border-radius:5px;background:var(--brown);margin-top:5px}
+.mail i.ok{background:var(--sea)}
+@media(max-width:520px){.mail div{grid-template-columns:minmax(0,1fr)}}
+.os{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:14px}
+.os>div{background:var(--panel);border-radius:10px;padding:14px 16px}
+.os h3{font-size:17px;margin:0 0 6px}.os p,.os li{font-size:15px}.os ol{padding-left:20px;margin:6px 0}
+.cpy{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cpy button{font:600 15px Overpass,system-ui,sans-serif;min-height:44px;padding:8px 16px;border-radius:22px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.cpy button:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+#cpS{font-size:14px;color:var(--soft);min-height:1.4em}
+#cpT{width:100%;height:120px;font:13px monospace;margin-top:8px}
+details pre{white-space:pre-wrap;font-size:13px}
+.ask{font:600 14px Overpass,system-ui,sans-serif;min-height:44px;padding:6px 14px;border-radius:22px;border:2px solid var(--mag);background:transparent;color:var(--ink);cursor:pointer;margin-top:8px}
+.ask:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+.qp{grid-column:1/-1;border-top:1px solid var(--line);padding-top:10px;font-size:14px}
+.qp pre{white-space:pre-wrap;font:14px/1.5 Overpass,system-ui,sans-serif;background:var(--bg);border-radius:8px;padding:10px 12px;margin:8px 0}
+.qp .to{font-size:15px}.qp .to b{overflow-wrap:anywhere}
+.qp textarea{width:100%;height:110px;font:13px monospace}
+.case{border-left:5px solid var(--mag);background:var(--panel);border-radius:0 10px 10px 0;padding:14px 18px;margin-top:22px}
+@media(prefers-reduced-motion:no-preference){.rank .bar{transition:width .3s}}
+</style>
+<meta name="description" content="Gastos observados por el Tribunal de Cuentas, compras y obras de las intendencias de Uruguay, con su fuente al lado.">
+<meta property="og:title" content="Intendencias a revisar">
+<meta property="og:description" content="Gastos observados por el Tribunal de Cuentas, compras y obras de las intendencias de Uruguay, con su fuente al lado.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://estadoabierto.uy/intendencias/">
+<meta property="og:site_name" content="Estado Abierto">
+<link rel="canonical" href="https://estadoabierto.uy/intendencias/">
+</head>
+<body>
+<div role="navigation" aria-label="Estado Abierto" style="font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:light-dark(#ffffff,#111111);color:light-dark(#141210,#ece8e2);border-bottom:1px solid light-dark(#d8d4cc,#333);padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center"><a href="/" style="color:inherit;font-weight:700;text-decoration:none">Estado Abierto</a><a href="/gasto/" style="color:inherit">En qué gasta el Estado</a><a href="/intendencias/" style="color:inherit" aria-current="page">Intendencias a revisar</a><a href="/semana/" style="color:inherit">Compras de la semana</a><a href="/datos/" style="color:inherit">Datos abiertos</a></div>
+
+
+<div class="aib" role="note"><div class="in"><b>Esta página la arma una IA.</b><span>Es parte de Estado Abierto. Una inteligencia artificial (Claude, de Anthropic) leyó las fuentes públicas, copió los datos, hizo las sumas y escribió los textos. Puede equivocarse: cada dato tiene su fuente al lado para que lo compruebes. Fuentes consultadas el 16 de diciembre de 2026. Es de código abierto. Si ves un error, escribí a <a href="mailto:centralabsuy@gmail.com">centralabsuy@gmail.com</a>.</span><a href="#como">Cómo se hizo</a></div></div>
+
+<section class="band hero">
+ <div class="in">
+  <div>
+   <span class="tag">Señales a revisar · Intendencias de Uruguay</span>
+   <h1>Dos de cada tres pesos observados y reiterados en 2024 están en cuatro intendencias</h1>
+   <p class="lede">Son gastos que el Tribunal de Cuentas observó por no cumplir alguna regla, y que la intendencia igual decidió pagar (los "reiteró"). Son Montevideo, Maldonado, Tacuarembó y Soriano: $4.582 millones de $6.843 millones. No prueban un delito: son lugares donde vale la pena mirar más de cerca.</p>
+   <div class="kpis">
+    <div><b id="k1">$6.843 M</b><span id="k1t">gastos observados y reiterados en 2024</span></div>
+    <div><b id="k2">17.477</b><span id="k2t">gastos individuales en 2024</span></div>
+    <div><b id="k3">14 de 19</b><span id="k3t">intendencias con datos en 2024</span></div>
+   </div>
+   <div class="ctrl" role="group" aria-label="Año">
+    <button id="y2024" aria-pressed="true">2024</button>
+    <button id="y2023" aria-pressed="false">2023</button>
+   </div>
+   <div class="ctrl" role="group" aria-label="Medida">
+    <button id="mM" aria-pressed="true">Por monto</button>
+    <button id="mC" aria-pressed="false">Por cantidad</button>
+   </div>
+   <div id="detail" class="card" aria-live="polite"></div>
+  </div>
+  <div>
+   <div class="map" id="map" aria-label="Mapa esquemático de los 19 departamentos"></div>
+   <div class="legend" id="legend"></div>
+   <p class="note">Mapa esquemático: cada casilla es un departamento ubicado más o menos donde está, no a escala. Tocá una casilla para ver su ficha.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="in">
+  <h2 id="rankT">Ranking por monto, 2024</h2>
+  <p>En millones de pesos corrientes. Las intendencias sin barra no tienen cifras en la Memoria del Tribunal para ese año.</p>
+  <div class="rank" id="rank"></div>
+  <p class="note">Fuente: Tribunal de Cuentas, <a href="https://www.tcr.gub.uy/documentos/memoria_anual_2024.pdf">Memoria anual 2024</a> y <a href="https://www.tcr.gub.uy/documentos/memoria_anual_2023.pdf">Memoria anual 2023</a>, tablas "Gastos observados y reiterados" de la sección Gobiernos Departamentales (columna total). Las sumas de las filas coinciden con los totales publicados. Consultado el 16/12/2026.</p>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="in grid3">
+  <div class="box">
+   <h3>Qué es un gasto observado y reiterado</h3>
+   <p>Antes de pagar, el Tribunal de Cuentas revisa si el gasto cumple las reglas. Si no las cumple, lo "observa". Si la intendencia decide pagarlo igual, lo "reitera", y el Tribunal da noticia a la Asamblea General o a quien haga sus veces (<a href="https://www.impo.com.uy/bases/constitucion/1967-1967/211">artículo 211 de la Constitución</a>). Las Juntas Departamentales también pueden pedir el detalle.</p>
+  </div>
+  <div class="box">
+   <h3>Por qué se observa un gasto</h3>
+   <p>Según el Tribunal, los motivos más comunes son: no seguir el procedimiento de compra que correspondía (artículo 33 del TOCAF), gastar sin dinero previsto en el presupuesto (artículo 15), cargar gastos de otro año (artículo 13), o no mandar el gasto a revisar antes (artículo 211 de la Constitución).</p>
+  </div>
+  <div class="box">
+   <h3>Por qué decimos "a revisar"</h3>
+   <p>Un gasto observado puede ser un error de papeleo, una urgencia o un problema serio. El número solo dice dónde hay que hacer preguntas. Esta página no acusa a ninguna persona ni habla de robo.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band warn">
+ <div class="in">
+  <h2>Lo que estos números no dicen</h2>
+  <div class="grid3">
+   <p><b>Sin datos no es "limpio".</b> Varias intendencias aparecen sin cifras en la Memoria. El Tribunal no explica por qué, así que no se puede leer como cero irregularidades.</p>
+   <p><b>Los departamentos grandes gastan más.</b> Montevideo maneja mucho más dinero que Flores. Compará cada intendencia consigo misma entre años antes que con otras.</p>
+   <p><b>Los saltos grandes piden cautela.</b> Maldonado pasó de 2.753 gastos en 2023 a 21 en 2024, y Lavalleja de 188 a 3.449. Puede ser un cambio real o un cambio en cómo se registra.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="compras">
+ <div class="in">
+  <span class="tag">Nuevo · compras de 18 departamentos</span>
+  <h2>Qué compraron, cuántas unidades y a qué precio</h2>
+  <p>Cada fila es un artículo de una compra real de 2023 a 2026, leído en el portal de Compras Estatales. Hay compras de 18 departamentos. Están ordenados por monto total, de mayor a menor: primero las compras en pesos y después las compras en dólares, que no se convirtieron a pesos. Usá el buscador para encontrar un producto, una empresa o un departamento. Si algo te llama la atención, tocá "Preguntá vos": te da la pregunta escrita y a dónde mandarla.</p>
+  <div class="tools">
+   <label class="srch"><span>Buscar</span><input id="qC" type="search" placeholder="Ej.: camioneta, cable, Paysandú" autocomplete="off"></label>
+   <label class="srch sm"><span>Departamento</span><select id="oSel"><option value="">Todos</option></select></label>
+   <div class="ctrl" role="group" aria-label="Orden">
+    <button id="sT" aria-pressed="true">Por total</button><button id="sU" aria-pressed="false">Por precio unitario</button>
+   </div>
+  </div>
+  <p class="count" id="cC"></p>
+  <div class="items" id="lC"></div>
+  <button class="more" id="mC2">Ver más</button>
+  <div class="case">
+   <h3>Un ejemplo de lo que hay que preguntar</h3>
+   <p>Canelones pagó $ 4.300 por "unidad" de cable de red categoría 6, 30 unidades. La ficha no dice si cada unidad es un metro, un rollo o una caja de 305 metros, y eso cambia todo: si es una caja de 305 metros, el precio puede ser normal. Por eso se pregunta antes de opinar. Una señal "a revisar" empieza así: con una pregunta concreta a la intendencia, no con una acusación.</p>
+   <p><b>Esta pregunta ya está escrita.</b> Centra Labs la va a mandar a la Intendencia de Canelones, y la respuesta se va a publicar acá. Estado: preparada, todavía sin enviar. Podés mandarla vos también con el botón "Preguntá vos" del cable de red, en la lista de arriba.</p>
+  </div>
+  <p class="note">Muestra de 29 compras adjudicadas, de 18 departamentos, leídas una por una el 15 de diciembre de 2026. No es todo lo que compró cada intendencia: es una o pocas compras de cada una, elegidas entre las más recientes del portal. Dos son de la Junta Departamental y no de la intendencia, y así se indica. Rocha no aparece porque en el buscador de adjudicaciones del portal solo encontramos compras de 2012; eso no quiere decir que no publique, puede ser que use otra forma de registro. Totales sin impuestos: cantidad por precio unitario, salvo donde dice "total publicado". Los dibujos son ilustraciones genéricas, no fotos de lo que se compró. En las compras con muchos artículos, como la de limpieza de Tacuarembó, se muestran los de mayor monto. Cuando un proveedor es una persona, se muestra "Proveedor unipersonal" y no su nombre.</p>
+ </div>
+</section>
+
+<section class="band" id="comparar">
+ <div class="in">
+  <span class="tag">Nuevo · mismo producto, distinto precio</span>
+  <h2>Lo que pagó cada intendencia por lo mismo</h2>
+  <p>Cuando dos intendencias compran el mismo producto, se puede comparar el precio por unidad. Una diferencia no prueba nada: puede ser otra marca, otro tamaño, otro año o un error al cargar la ficha. Sirve para saber qué preguntar.</p>
+  <div class="cmp" id="cmp"></div>
+  <p class="note">Precios unitarios sin impuestos, tal como figuran en cada compra del portal de Compras Estatales. Las compras son de años distintos y no se ajustaron por inflación ni por tipo de cambio. Los productos se juntaron por su nombre en la ficha; si la ficha no dice marca o medida, puede que no sean exactamente iguales.</p>
+ </div>
+</section>
+
+<section class="band" id="exigencias">
+ <div class="in">
+  <span class="tag">Exigencias</span>
+  <h2>Seis cosas que harían más fácil controlar el gasto</h2>
+  <p>Son pedidos concretos que salen de armar esta página. No acusan a nadie: piden que la información pública sea fácil de pedir y de leer.</p>
+  <ol class="ex">
+   <li><h3>Un mail para pedir información pública, en cada intendencia</h3><p>La ley de acceso a la información pública (18.381) deja pedir datos a cualquier persona. Pero de las 18 intendencias cuyo sitio pudimos revisar, solo 4 publican un mail para hacer esos pedidos.</p><div class="mail" id="mail"></div></li>
+   <li><h3>Cifras completas en la Memoria del Tribunal de Cuentas</h3><p>En la Memoria de 2024 no hay cifras de gastos observados para Durazno, Paysandú, Río Negro, Salto y San José. Sin esos datos no se puede comparar.</p></li>
+   <li><h3>Cuánto gasta cada organismo en publicidad oficial</h3><p>Hoy no se publica ese gasto por organismo. Solo se consigue pidiéndolo, uno por uno.</p></li>
+   <li><h3>Fichas de compra con unidades claras</h3><p>Hay compras que dicen "unidad" sin aclarar si es un metro, un rollo o una caja, como el cable de red de Canelones o el cable de tierra de Cerro Largo. Así no se puede saber si el precio es razonable.</p></li>
+   <li><h3>Todas las compras en el buscador del portal</h3><p>En el buscador de adjudicaciones de Compras Estatales, Rocha solo muestra compras de 2012. Puede que registre sus compras de otra forma, pero así no se encuentran.</p></li>
+   <li><h3>Fotos de las obras con permiso de uso</h3><p>Las fotos que publican las intendencias casi nunca dicen si se pueden reutilizar. Con una licencia abierta, cualquiera podría mostrar cómo quedó cada obra.</p></li>
+  </ol>
+  <p class="note">Mails revisados en los sitios oficiales de cada intendencia el 15 de diciembre de 2026. Que una intendencia no publique un mail no quiere decir que no responda pedidos: se pueden hacer por formulario web, en persona o por escrito.</p>
+ </div>
+</section>
+
+<section class="band next" id="obras">
+ <div class="in">
+  <span class="tag">Nuevo · obra pública</span>
+  <h2>Obras y proyectos del Fondo de Desarrollo del Interior, ordenados por monto</h2>
+  <p>El Fondo de Desarrollo del Interior (FDI) financia obras de las intendencias con dinero nacional, a través de la OPP. Cada informe de la Comisión Sectorial de Descentralización lista las obras nuevas y lo que se pagó de cada una. Además de obras, el fondo financia algunos proyectos productivos o sociales, que también aparecen acá.</p>
+  <div class="tools">
+   <label class="srch"><span>Buscar</span><input id="qO" type="search" placeholder="Ej.: pavimentación, Melo, maquinaria" autocomplete="off"></label>
+   <div class="ctrl" role="group" aria-label="Lista">
+    <button id="lA" aria-pressed="true">Obras nuevas para aprobar</button><button id="lP" aria-pressed="false">Pagos certificados</button>
+   </div>
+  </div>
+  <p class="count" id="cO"></p>
+  <div class="items" id="lO"></div>
+  <button class="more" id="mO">Ver más</button>
+  <p class="note" id="nO"></p>
+  <p class="note">Fotos: todavía no se muestran. Las fotos que publican las intendencias no siempre dicen si se pueden reutilizar, así que se suman solo las que tengan permiso de uso o las que saque alguien en el lugar. Los dibujos son genéricos. Fuente: <a href="https://www.opp.gub.uy/sites/default/files/informes/2025-10/informe-csdoctubre2025_1.pdf">informe de la Comisión Sectorial de Descentralización, octubre de 2025</a>. Consultado el 16/12/2026.</p>
+ </div>
+</section>
+
+<section class="band" id="como">
+ <div class="in">
+  <span class="tag">Código abierto · hecho con IA</span>
+  <h2>Cómo se hizo y cómo usarlo</h2>
+  <div class="os">
+   <div><h3>Lo hizo una IA</h3><ol><li>Una inteligencia artificial (Claude, de Anthropic) buscó fuentes públicas: el Tribunal de Cuentas, el portal de Compras Estatales y la OPP.</li><li>Leyó cada compra e informe en su página oficial y copió cantidades, precios y montos.</li><li>Hizo las sumas, los órdenes y las comparaciones con un programa. Cuando la fuente publica un total, se comparó con la suma: en la compra de materiales eléctricos de Paysandú coincide al peso.</li><li>Escribió los textos con una regla: mostrar señales a revisar, sin acusar ni nombrar personas.</li></ol><p>Puede tener errores de lectura o de copia. Si encontrás uno, la fuente original manda; cada dato tiene su enlace para comprobarlo.</p><p><b>Para avisar un error:</b> escribí a <a href="mailto:centralabsuy@gmail.com">centralabsuy@gmail.com</a> con el artículo o la obra, y el enlace a la fuente si lo tenés.</p></div>
+   <div><h3>Es de código abierto</h3><p><b>Código:</b> licencia MIT. Podés copiarlo, cambiarlo y publicar tu propia versión.</p><p><b>Datos:</b> licencia CC BY 4.0. Podés usarlos citando esta página y la fuente original de cada dato (Tribunal de Cuentas, Compras Estatales u OPP).</p><div class="cpy"><button id="cpH">Copiar el código</button><button id="cpC">Copiar compras (CSV)</button><button id="cpO">Copiar obras (CSV)</button><button id="cpG">Copiar gastos observados (CSV)</button></div><p id="cpS" aria-live="polite"></p><textarea id="cpT" hidden readonly aria-label="Texto para copiar"></textarea>
+    <details><summary>Texto de la licencia MIT</summary><pre>Copyright (c) 2026 Intendencias a revisar
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</pre><p>Licencia de los datos: Creative Commons Atribución 4.0 Internacional (CC BY 4.0), <a href="https://creativecommons.org/licenses/by/4.0/deed.es">creativecommons.org/licenses/by/4.0</a>.</p></details>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="in">
+  <p>Montos en pesos uruguayos corrientes, sin ajustar por inflación. Datos tomados de las Memorias anuales 2023 y 2024 del Tribunal de Cuentas de la República, del portal de Compras Estatales (ARCE) y del informe de octubre de 2025 de la Comisión Sectorial de Descentralización (OPP), revisados el 15 de diciembre de 2026 y vueltos a consultar el 16 de diciembre de 2026. Si encontrás un error, la fuente original manda. Recuentos hechos por una IA. Código bajo licencia MIT y datos bajo CC BY 4.0. Errores: <a href="mailto:centralabsuy@gmail.com">centralabsuy@gmail.com</a>.</p>
+ </div>
+</footer>
+
+<script>
+{
+const SRC="<!DOCTYPE html>\n"+document.documentElement.outerHTML;
+const D=[
+ ["Artigas",0,0,[732,376539],[2684,118763]],
+ ["Rivera",2,0,null,[1,129690]],
+ ["Salto",0,1,[4,38033],null],
+ ["Tacuarembó",2,1,null,[78,865607]],
+ ["Cerro Largo",3,1,[1448,758239],[1441,157993]],
+ ["Paysandú",0,2,null,null],
+ ["Río Negro",1,2,null,null],
+ ["Durazno",2,2,[50,195372],null],
+ ["Treinta y Tres",3,2,null,[2203,167515]],
+ ["Soriano",0,3,[1294,193489],[2997,631341]],
+ ["Flores",1,3,[1,61985],[3,115231]],
+ ["Florida",2,3,[221,304902],[1292,587498]],
+ ["Lavalleja",3,3,[188,52024],[3449,39394]],
+ ["Rocha",4,3,[616,3482689],[2792,351087]],
+ ["Colonia",0,4,[8,1761],[1,13325]],
+ ["San José",1,4,null,null],
+ ["Canelones",2,4,[1,36361],[75,580864]],
+ ["Maldonado",3,4,[2753,2614093],[21,1175416]],
+ ["Montevideo",2,5,[52,3688511],[440,1909445]]
+];
+const TOT={2023:[7368,11803997,13],2024:[17477,6843171,14]};
+let year=2024,met="M",sel="Montevideo";
+const nf=(n,d)=>n.toLocaleString("es-UY",{maximumFractionDigits:d,minimumFractionDigits:d});
+const mill=m=>"$"+nf(m/1000,m<100000?1:0)+" M";
+const get=(r,y)=>y===2023?r[3]:r[4];
+const lvl=v=>{if(!v)return 0;if(met==="M"){const m=v[1]/1000;return m<100?1:m<=500?2:3}const c=v[0];return c<100?1:c<=1000?2:3};
+const LEG=met=>met==="M"?["Sin datos","Menos de $100 M","$100 M a $500 M","Más de $500 M"]:["Sin datos","Menos de 100 gastos","100 a 1.000 gastos","Más de 1.000 gastos"];
+const map=document.getElementById("map"),rank=document.getElementById("rank"),det=document.getElementById("detail"),leg=document.getElementById("legend");
+function draw(){
+ map.innerHTML="";
+ for(let r=0;r<6;r++)for(let c=0;c<5;c++){
+  const d=D.find(x=>x[1]===c&&x[2]===r);
+  if(!d){const e=document.createElement("div");map.appendChild(e);continue}
+  const v=get(d,year),b=document.createElement("button");
+  b.className="cell l"+lvl(v)+(d[0]===sel?" sel":"");
+  b.setAttribute("aria-label",d[0]+": "+(v?(met==="M"?mill(v[1]):nf(v[0],0)+" gastos"):"sin datos"));
+  const n=document.createElement("span");n.textContent=d[0];
+  const s=document.createElement("small");s.textContent=v?(met==="M"?mill(v[1]):nf(v[0],0)):"s/d";
+  b.append(n,s);b.addEventListener("click",()=>{sel=d[0];draw()});
+  map.appendChild(b);
+ }
+ leg.innerHTML=LEG(met).map((t,i)=>'<span><i style="background:var(--l'+i+')"></i>'+t+'</span>').join("");
+ const T=TOT[year];
+ document.getElementById("k1").textContent=mill(T[1]);document.getElementById("k1t").textContent="gastos observados y reiterados en "+year;
+ document.getElementById("k2").textContent=nf(T[0],0);document.getElementById("k2t").textContent="gastos individuales en "+year;
+ document.getElementById("k3").textContent=T[2]+" de 19";document.getElementById("k3t").textContent="intendencias con datos en "+year;
+ document.getElementById("rankT").textContent="Ranking por "+(met==="M"?"monto":"cantidad de gastos")+", "+year;
+ const idx=met==="M"?1:0,rows=D.map(d=>[d,get(d,year)]).sort((a,b)=>(b[1]?b[1][idx]:-1)-(a[1]?a[1][idx]:-1));
+ const max=Math.max(...rows.map(x=>x[1]?x[1][idx]:0));
+ rank.innerHTML=rows.map(([d,v])=>{const w=v?Math.max(1,v[idx]/max*100):0;const t=v?(met==="M"?nf(v[1]/1000,0):nf(v[0],0)):"sin datos";
+  return '<div class="row"><span>'+d[0]+'</span><div><div class="bar" style="width:'+w+'%;background:var(--l'+lvl(v)+')"></div></div><span class="v">'+t+'</span></div>'}).join("");
+ const d=D.find(x=>x[0]===sel),a=d[3],b=d[4];
+ const f=v=>v?mill(v[1]):"Sin datos",g=v=>v?nf(v[0],0):"Sin datos";
+ let ch="";
+ if(a&&b){const p=(b[1]-a[1])/a[1]*100;ch="De 2023 a 2024 el monto "+(p>=0?"subió":"bajó")+" "+nf(Math.abs(p),0)+" %."}
+ else if(!a&&!b)ch="La Memoria del Tribunal no trae cifras para esta intendencia en 2023 ni en 2024. Eso no significa que no haya gastos observados.";
+ else ch="Solo hay cifras para "+(a?"2023":"2024")+", así que no se puede comparar entre años.";
+ det.innerHTML='<h3></h3><dl><dt>Monto 2023</dt><dt>Monto 2024</dt><dd></dd><dd></dd><dt>Gastos 2023</dt><dt>Gastos 2024</dt><dd></dd><dd></dd></dl><p></p><p class="note">Fuente: Tribunal de Cuentas, <a href="https://www.tcr.gub.uy/documentos/memoria_anual_2023.pdf">Memoria 2023</a> y <a href="https://www.tcr.gub.uy/documentos/memoria_anual_2024.pdf">Memoria 2024</a>, consultadas el 16/12/2026. Para seguir: pedí a la Junta Departamental o al Tribunal el detalle de estos gastos.</p>';
+ det.querySelector("h3").textContent="Intendencia de "+d[0];
+ const dd=det.querySelectorAll("dd");dd[0].textContent=f(a);dd[1].textContent=f(b);dd[2].textContent=g(a);dd[3].textContent=g(b);
+ det.querySelector("p").textContent=ch;
+}
+const setY=y=>{year=y;document.getElementById("y2024").setAttribute("aria-pressed",y===2024);document.getElementById("y2023").setAttribute("aria-pressed",y===2023);draw()};
+const setM=m=>{met=m;document.getElementById("mM").setAttribute("aria-pressed",m==="M");document.getElementById("mC").setAttribute("aria-pressed",m==="C");draw()};
+document.getElementById("y2024").addEventListener("click",()=>setY(2024));
+document.getElementById("y2023").addEventListener("click",()=>setY(2023));
+document.getElementById("mM").addEventListener("click",()=>setM("M"));
+document.getElementById("mC").addEventListener("click",()=>setM("C"));
+draw();
+// compras al detalle
+const AR="https://www.comprasestatales.gub.uy/consultas/detalle/id/";
+const P={
+ c1:["Canelones","Compra directa 1732/2025","24/12/2025","i483180"],
+ c2:["Canelones","Compra directa 1025/2025","20/08/2025","i472671"],
+ m1:["Montevideo","Compra directa D181970/2025","dic. 2025","i482761"],
+ m2:["Montevideo","Compra directa D177932/2025","30/09/2025","i477184"],
+ m3:["Montevideo","Compra directa D180424/2025","05/12/2025","i481937"],
+ m4:["Montevideo","Compra directa D176506/2025","23/08/2025","i474511"],
+ m5:["Montevideo","Compra directa D179086/2025","14/11/2025","i480720"],
+ m6:["Montevideo","Compra directa D173291/2025","18/06/2025","i470015"],
+ m7:["Montevideo","Compra directa D172318/2025","27/05/2025","i467928"],
+ sa1:["Salto","Licitación abreviada 35918/2025","2025","i1290184"],
+ sa2:["Salto","Licitación pública 40816/2024","2024","1209547"],
+ py1:["Paysandú","Compra directa 328/2025","20/05/2025","1235307"],
+ py2:["Paysandú","Compra directa 40/2025","2025","1215333"],
+ rv1:["Rivera","Licitación pública 1/2025","2025","1220451"],
+ ar1:["Artigas","Licitación abreviada 11/2026","01/10/2026","1361017"],
+ ar2:["Artigas","Licitación abreviada 9/2026","2026","1354534"],
+ ar3:["Artigas","Licitación abreviada 5/2026","2026","1340508"],
+ cl1:["Cerro Largo","Licitación abreviada 39/2026","13/10/2026","1367612"],
+ co1:["Colonia","Compra directa 96699/2026","19/10/2026","1394300"],
+ du1:["Durazno","Licitación abreviada 73/2023","16/11/2023","1080161"],
+ fl1:["Flores","Licitación abreviada 15/2026","2026","1358257"],
+ fd1:["Florida","Licitación pública 2/2025","19/12/2025","1284316"],
+ lv1:["Lavalleja","Compra directa 4/2024","2024","1160797","Junta Departamental de Lavalleja"],
+ ma1:["Maldonado","Licitación abreviada 43/2026","2026","1366158"],
+ rn1:["Río Negro","Licitación abreviada 26/2026","2026","1375281"],
+ sj1:["San José","Licitación abreviada 18/2026","2026","1344828"],
+ so1:["Soriano","Licitación abreviada 1/2026","2026","1376712","Junta Departamental de Soriano"],
+ ta1:["Tacuarembó","Licitación abreviada 33/2026","2026","1373648"],
+ tt1:["Treinta y Tres","Licitación abreviada 41/2026","2026","1384292"]};
+const EM={A:"AGOSUR S A",B:"BARRACA JULIA S.A.",C:"BERRANA LTDA"};
+// [compra, artículo, cantidad, unidad, precio unitario, empresa, moneda]
+const IT=[];
+[["Plomada común",1,"A",295],["Juego de llaves combinadas en pulgadas",1,"B",871.41],["Pala de puntear",7,"A",125],["Pantalla facial para casco",1,"A",405],["Escobilla para césped",2,"C",395.08],["Hidrolavadora de alta presión",1,"B",9921.30],["Faja lumbar",4,"A",620],["Rastrillo de jardín",7,"A",95],["Pala de boleo con cabo",2,"B",329.42],["Atornilladora neumática",2,"B",4759.46],["Nivel automático láser",1,"A",2200],["Cortahierro chato de acero",3,"C",136.35],["Amoladora angular eléctrica",2,"B",2145.21],["Pala de corte recta",2,"A",400],["Cuchara de albañil",2,"A",140],["Pala pocera con cabo",2,"C",1481.97],["Pala pocera",4,"B",295.75],["Escalera articulada de aluminio",1,"A",4970],["Tenaza armador",4,"C",251.40],["Sierra circular de mano",1,"B",4357.49],["Mazo",2,"A",470],["Tijera de podar 580 mm",4,"A",295],["Disco de corte para hierro",5,"C",27.87],["Nivel de albañil 100 cm",1,"B",338.18],["Pinza alicate universal aislada",1,"A",755],["Taladro atornillador a batería",2,"B",1709.30],["Sopladora aspiradora",1,"A",6175],["Pico",2,"A",765],["Escobillón de monofilamento",2,"C",299.18],["Fratacho de PVC",2,"B",105.30],["Lente de protección UV",4,"A",81],["Machete",1,"B",297.33],["Serrucho universal",2,"B",291.15],["Barreta de uña",1,"A",425],["Hachuela",1,"C",369.16],["Grupo electrógeno",2,"B",42903.47],["Desmalezadora a nafta",4,"A",2950.81],["Rastrillo",2,"A",270],["Escalera de aluminio",1,"C",2350],["Azada",2,"B",427.70],["Juego de llaves Allen",2,"A",310],["Punta de albañil",3,"C",122.13],["Espátula de acero",2,"B",46.62],["Juego de destornilladores de impacto",1,"A",720],["Escuadra de metal",1,"A",210],["Martillo de carpintero",2,"C",178.11],["Rodillo de lana sintética",6,"B",66.56],["Pinza universal aislada",1,"A",155],["Electrodo para soldar (kg)",5,"B",297.99],["Carretilla de hierro con rueda maciza",4,"A",3670],["Tijera de podar",2,"A",580],["Hacha",2,"C",614.75],["Metro de madera",1,"B",513.80]]
+ .forEach(r=>IT.push(["c1",r[0],r[1],r[0].includes("(kg)")?"kg":"unidad",r[3],EM[r[2]],"$"]));
+[["Cable de red UTP categoría 6",30,"unidad",4300],["Módulo conector RJ45",300,"unidad",34.90],["Patchera",30,"unidad",1250],["Conector RJ9",100,"unidad",4.10],["Patch cord categoría 6, 3 pies",400,"unidad",31],["Cable multipar telefónico",100,"metro",405.82],["Patch cord categoría 6, 10 pies",400,"unidad",61],["Cable de red UTP categoría 6 exterior",3,"unidad",4945],["Conector RJ45",500,"unidad",3.90],["Bastidor plástico para módulos",500,"unidad",78],["Conector RJ11",200,"unidad",4],["Patch cord categoría 6, 7 pies",400,"unidad",45],["Cable telefónico plano",305,"metro",6]]
+ .forEach(r=>IT.push(["c2",r[0],r[1],r[2],r[3],"TECNOLYN S.A.","$"]));
+IT.push(["m1","Técnico electricista con firma autorizada",1,"servicio",108445,"Proveedor unipersonal","$"]);
+IT.push(["m2","Rulemán interior",2,"unidad",4057.38,"DEBRILUZ S A","$"],["m2","Rulemán exterior",2,"unidad",3147.54,"DEBRILUZ S A","$"]);
+IT.push(["m3","Honorarios por registro de marca",1,"servicio",16280,"CERVIERI MONSUAREZ S.A.","$"],["m3","Registro de marca",1,"servicio",5868,"CERVIERI MONSUAREZ S.A.","$"]);
+IT.push(["m4","Mantenimiento de apilador",1,"servicio",715.50,"FERNELS S A","US$"]);
+IT.push(["m5","Desmalezadora",1,"unidad",27562.90,"NELMAR S.A.S","$"]);
+IT.push(["m6","Encintado de patines de freno",1,"servicio",3946.50,"RODACAR INDUSTRIAL S A","$"],["m6","Rectificado de campanas de freno",1,"servicio",892.40,"RODACAR INDUSTRIAL S A","$"]);
+[["Tela gamuza",8,367.21],["Tela lino imperial",3,219.67],["Tela licra algodón",12,285.25],["Tela gabardina",6,252.46],["Tela organza",8,105.74],["Tela seda",12,219.67],["Tela pana",8,252.46],["Tela popelina",10,146.72]]
+ .forEach(r=>IT.push(["m7",r[0],r[1],"metro",r[2],"DALSITEX S.A.","$"]));
+const U="Proveedor unipersonal";
+const add=(k,rows,emp,cur)=>rows.forEach(r=>IT.push([k,r[0],r[1],r[2],r[3],r[4]||emp,cur||"$",r[5]]));
+add("sa1",[["Motoniveladora",1,"unidad",91000]],"RABABAT SAS","US$");
+add("sa2",[["Obra de acceso a Belén, total de la licitación",1,"obra",114454080,"","total publicado"]],"JOSE CUJO S A y TAFAROL S.A.");
+add("py1",[["Caño de PVC para saneamiento",400,"unidad",507.38,"MOISES B WULF S R L"],["Fleje",14,"unidad",980],["Hebilla para fleje",400,"unidad",6],["Cable de tierra",1000,"metro",25],["Cable forrado superplástico",1100,"metro",19],["Morseto (conector)",650,"unidad",56],["Interruptor diferencial bipolar",150,"unidad",980],["Llave termomagnética bipolar",150,"unidad",288],["Interruptor diferencial tetrapolar",6,"unidad",1380]],U);
+add("py2",[["Nuggets de pescado",160,"kg",193.58,"REFRIGERADOS S.A.S."],["Merluza",400,"kg",295,U],["Carne picada",750,"kg",310],["Suprema de pollo",200,"kg",280,U+" y DALVITEX S A"],["Bondiola",100,"kg",195,U+" y DALVITEX S A"],["Muslo de pollo",500,"kg",115],["Pollo entero",400,"kg",113.93,"DONEGAL S A"],["Cuadril",300,"kg",418],["Filete de nalga",500,"kg",416]],"DALVITEX S A");
+add("rv1",[["Obra de la Plaza San Martín, suma de sus 2 rubros",1,"obra",32389453.08]],"FLORES & MARTINEZ SRL");
+add("ar1",[["Cemento portland, bolsa de 25 kg",20000,"bolsa",182.28]],"CERAMICAS CASTRO S.A.");
+add("ar2",[["Minicargadora Bobcat S650",1,"unidad",51671],["Accesorios para la minicargadora",1,"lote",46755]],"SISLER S A","US$");
+add("ar3",[["Camioneta Toyota Hilux 4x2 doble cabina",5,"unidad",27435]],"AYAX S A","US$");
+add("cl1",[["Columna de alumbrado de 11 m",72,"unidad",13420,"CABLEX S A"],["Luminaria de alumbrado público",72,"unidad",3740,"CABLEX S A"],["Tablero de exterior",2,"unidad",79239.65,"CABLEX S A"],["Llave diferencial termomagnética bipolar",72,"unidad",112.40],["Cable forrado 3x2,5",1200,"metro",88.60],["Cable XLPE 5x10",100,"metro",768.60],["Cable XLPE 4x10",2000,"metro",392.10],["Morseto (conector)",216,"unidad",67],["Morseto (conector), otro modelo",8,"unidad",59.60],["Conector de resina tipo Y",72,"unidad",1632.60],["Cable de tierra",100,"unidad",407.10],["Jabalina de tierra",8,"unidad",752.80],["Caja para módulos",72,"unidad",275.20],["Interruptor horario",2,"unidad",338.90],["Caja para medidor",2,"unidad",2130,"SUDEL S.A."],["Caño de PVC",4,"unidad",336,"SUDEL S.A."],["Codo de PVC",4,"unidad",53,"SUDEL S.A."]],"FIERRO VIGNOLI S A FIVISA");
+add("co1",[["Guantes dieléctricos, 3 modelos",55,"par",2995],["Interruptor diferencial tetrapolar",30,"unidad",1435],["Cinta autovulcanizante",100,"rollo",90]],U);
+add("du1",[["Minicargadora",1,"unidad",50407]],"SISLER S.A.","US$");
+add("fl1",[["Motoniveladora",2,"unidad",90500]],"NANTIVES S.A.","US$");
+add("fd1",[["Camioneta Foton Tunland G7 4x2 doble cabina",15,"unidad",19750],["Camioneta Foton Tunland G7 4x4",1,"unidad",20950],["Camioneta KGM Torres híbrida",1,"unidad",27450]],"HOMERO DE LEON Y CIA S.A.","US$");
+add("lv1",[["Computadora pequeña",40,"unidad",15955]],"ABACUS S A");
+add("ma1",[["Obra de cordón cuneta",1,"obra",8445264]],"BURESIL S.A.");
+add("rn1",[["Moto de 200 cc",15,"unidad",4997]],"NANVEL S.A.","US$");
+add("sj1",[["Retroexcavadora JCB 3CX",1,"unidad",76500]],"TORNOMETAL S.A.","US$");
+add("so1",[["Minibús de 15 asientos",1,"unidad",53900]],"AUTOLIDER URUGUAY S A","US$");
+add("ta1",[["Desodorante ambiental",10000,"litro",20.49],["Hipoclorito",10000,"litro",20.49],["Detergente lavavajilla",7000,"litro",22.13],["Alcohol azul",2000,"litro",60,"SETARIL S.A."],["Papel higiénico de 500 m",1500,"unidad",72.95],["Insecticida",2000,"unidad",54.10],["Desodorante en aerosol",2000,"unidad",51.64],["Limpiador en crema",2000,"unidad",40,"SETARIL S.A."],["Trapo de piso",2500,"unidad",21.31],["Lustramuebles",1000,"unidad",53,"H RAFULS CAMOU S A"],["Papel higiénico de 30 m",10000,"unidad",4.10],["Jabón de glicerina",2000,"unidad",17.21],["Balde de 10 litros",500,"unidad",65.57],["Guantes de goma",3000,"par",32.50,"SETARIL S.A."],["Franela",2000,"unidad",14.75],["Jabón líquido para manos",1000,"litro",25,"DE NAVARRA S.R.L."],["Limpiavidrios",1000,"unidad",23.77],["Pastilla para inodoro",2000,"unidad",11.48]],U);
+add("tt1",[["Guirnalda de luces LED",420,"unidad",1440,"EL CABEZON S R L"],["Precinto plástico",20000,"unidad",0.20,"ALPHAMEDICALUY SAS"],["Cabo náutico",1500,"metro",7.40,"EL CABEZON S R L"],["Cable forrado 2x1",1000,"metro",19.20],["Cable gemelo",500,"metro",16.50]],"SUDEL S.A.");
+
+const ICO={
+ tool:'<path d="M14 6a5 5 0 0 0-6.5 6.3L3 16.8 7.2 21l4.5-4.5A5 5 0 0 0 18 10l-3 3-3-1-1-3z"/>',
+ cable:'<path d="M9 3v5M15 3v5M6 8h12v4a6 6 0 0 1-12 0zM12 18v3"/>',
+ cloth:'<path d="M4 6h12a3 3 0 0 1 0 6H8v8H4zM8 12h12"/><circle cx="16" cy="9" r="1"/>',
+ gear:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/>',
+ machine:'<path d="M2 16V8h10v8M12 11h5l3 3v2H2"/><circle cx="6" cy="18" r="2"/><circle cx="16" cy="18" r="2"/>',
+ road:'<path d="M8 3 4 21M16 3l4 18M12 4v3M12 10v4M12 17v3"/>',
+ light:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/>',
+ box:'<path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/>',
+ food:'<path d="M3 13h18a9 9 0 0 1-18 0zM8 9c0-2 2-2 2-4M13 9c0-2 2-2 2-4"/>',
+ clean:'<path d="M9 3h6v4H9zM8 7h8l1 3v11H7V10zM10 13h4"/>',
+ truck:'<path d="M2 6h11v10H2zM13 10h4l4 3v3h-8"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',
+ pc:'<path d="M3 4h18v12H3zM8 20h8M12 16v4"/>'};
+const kind=t=>{t=t.toLowerCase();
+ if(/cable|conector|patch|patchera|bastidor|rj|morseto|interruptor|llave diferencial|termomagnética|tablero|jabalina/.test(t))return"cable";
+ if(/tela/.test(t))return"cloth";
+ if(/pescado|merluza|carne|pollo|bondiola|cuadril|nalga/.test(t))return"food";
+ if(/desodorante|hipoclorito|detergente|alcohol|papel|insecticida|limpia|trapo|lustra|jabón|balde|guantes de goma|franela|pastilla/.test(t))return"clean";
+ if(/camioneta|moto |minibús|motoniveladora|minicargadora|retroexcavadora/.test(t))return"truck";
+ if(/computadora/.test(t))return"pc";
+ if(/columna|luminaria|guirnalda/.test(t))return"light";
+ if(/cordón cuneta|obra de acceso/.test(t))return"road";
+ if(/maquinaria|vehículo|electrógeno|hidrolavadora|desmalezadora|sopladora|apilador|carretilla/.test(t))return"machine";
+ if(/alumbrado|iluminación|luz/.test(t))return"light";
+ if(/pavimenta|calle|vial|camino|avda|av\.|alcantarilla|pluvial|caminería|ensanche|acceso|doble vía|veredas|barrio|urbana|urbano/.test(t))return"road";
+ if(/servicio|técnico|honorarios|registro|mantenimiento|rectificado|encintado|rulemán/.test(t))return"gear";
+ if(/pala|llave|nivel|sierra|taladro|martillo|tijera|pinza|hacha|machete|serrucho|rastrillo|azada|pico|mazo|amoladora|atornilladora|escalera|plomada|cuchara|espátula|escuadra|tenaza|cortahierro|fratacho|barreta|punta|disco|electrodo|metro de madera|destornilladores|rodillo|escob|faja|lente|pantalla/.test(t))return"tool";
+ return"box"};
+const svg=k=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+ICO[k]+'</svg>';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money=(v,c)=>c+" "+nf(v,v<100?2:0);
+const PL={unidad:"unidades",metro:"metros",servicio:"servicios",kg:"kg",litro:"litros",par:"pares",rollo:"rollos",bolsa:"bolsas",obra:"obras",lote:"lotes"};
+const qtyTxt=r=>nf(r[2],0)+" "+(r[2]===1?r[3]:PL[r[3]])+(r[3]==="obra"||r[3]==="lote"?" por ":" a ")+money(r[4],r[6])+({metro:" el metro",kg:" el kilo",litro:" el litro",par:" el par",bolsa:" la bolsa",rollo:" el rollo",obra:"",lote:""}[r[3]]??(r[2]===1?"":" cada uno"));
+const fold=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+
+let qC="",org="",sortC="T",shownC=25;
+function drawC(){
+ const q=fold(qC.trim());
+ let rows=IT.map(r=>({r,p:P[r[0]],tot:r[2]*r[4]})).filter(x=>(!org||x.p[0]===org)&&(!q||fold(x.r[1]+" "+x.r[5]+" "+x.p[0]+" "+x.p[1]+" "+(x.p[4]||"")).includes(q)));
+ const key=x=>sortC==="T"?x.tot:x.r[4];
+ rows.sort((a,b)=>(a.r[6]!==b.r[6])?(a.r[6]==="$"?-1:1):key(b)-key(a));
+ document.getElementById("cC").textContent=rows.length+(rows.length===1?" artículo":" artículos")+(rows.some(x=>x.r[6]!=="$")&&rows.some(x=>x.r[6]==="$")?". Los que están en dólares van al final de la lista.":"");
+ document.getElementById("lC").innerHTML=rows.slice(0,shownC).map((x,i)=>{const r=x.r,p=x.p;
+  return '<article class="it"><div class="ico">'+svg(kind(r[1]))+'</div><div class="tx"><h3>'+esc(r[1])+'</h3><p>'+esc(qtyTxt(r))+'</p><p class="sub">'+esc((p[4]||"Intendencia de "+p[0])+" · "+r[5]+" · "+p[2])+' · <a href="'+AR+p[3]+'">'+esc(p[1])+'</a></p><button class="ask" data-i="'+IT.indexOf(r)+'" aria-expanded="false">Preguntá vos</button></div><div class="amt"><b>'+esc(money(x.tot,r[6]))+'</b><span>'+esc(r[7]||"total sin impuestos")+'</span></div><div class="qp" hidden></div></article>'}).join("")||'<p>No hay artículos con esa búsqueda.</p>';
+ document.getElementById("mC2").hidden=rows.length<=shownC;
+}
+const press=(ids,on)=>ids.forEach(id=>document.getElementById(id).setAttribute("aria-pressed",id===on));
+document.getElementById("qC").addEventListener("input",e=>{qC=e.target.value;shownC=25;drawC()});
+const oSel=document.getElementById("oSel");
+[...new Set(Object.values(P).map(p=>p[0]))].sort((a,b)=>a.localeCompare(b,"es")).forEach(d=>{const o=document.createElement("option");o.value=d;o.textContent=d;oSel.appendChild(o)});
+oSel.addEventListener("change",()=>{org=oSel.value;shownC=25;drawC()});
+document.getElementById("sT").addEventListener("click",()=>{sortC="T";press(["sT","sU"],"sT");drawC()});
+document.getElementById("sU").addEventListener("click",()=>{sortC="U";press(["sT","sU"],"sU");drawC()});
+document.getElementById("mC2").addEventListener("click",()=>{shownC+=25;drawC()});
+drawC();
+// mismo producto, distinto precio: [compra, nombre que se muestra, precio, moneda]
+const CMP=[
+ ["Motoniveladora",[["sa1","Salto",91000,"US$"],["fl1","Flores",90500,"US$"]],"Casi el mismo precio por máquina, con un año de diferencia. Esto es lo esperable."],
+ ["Minicargadora",[["ar2","Artigas, Bobcat S650",51671,"US$"],["du1","Durazno",50407,"US$"]],"La máquina sale parecido. En la misma compra, Artigas incluyó accesorios por US$ 46.755. Pregunta posible: ¿qué accesorios son y para qué tareas se compraron?"],
+ ["Camioneta 4x2 doble cabina",[["ar3","Artigas, Toyota Hilux",27435,"US$"],["fd1","Florida, Foton Tunland G7",19750,"US$"]],"Artigas pagó 39% más por camioneta, pero son marcas y gamas distintas, así que no son directamente comparables. Pregunta posible: ¿qué especificaciones pedía cada pliego y cuántas ofertas se presentaron?"],
+ ["Interruptor diferencial tetrapolar",[["co1","Colonia",1435,"$"],["py1","Paysandú",1380,"$"]],"Diferencia de 4%, normal entre marcas o amperajes distintos."],
+ ["Morseto (conector)",[["cl1","Cerro Largo",67,"$"],["cl1","Cerro Largo, otro modelo",59.60,"$"],["py1","Paysandú",56,"$"]],"Precios cercanos. Puede variar por la medida del cable."],
+ ["Cable forrado fino, por metro",[["tt1","Treinta y Tres, 2x1",19.20,"$"],["py1","Paysandú, superplástico",19,"$"]],"Prácticamente igual."]];
+document.getElementById("cmp").innerHTML=CMP.map(([t,rows,rd])=>{const mx=Math.max(...rows.map(r=>r[2]));
+ return '<article class="cp"><h3>'+esc(t)+'</h3>'+rows.map(r=>'<div class="pr"><span>'+esc(r[1])+' · <a href="'+AR+P[r[0]][3]+'">'+esc(P[r[0]][2])+'</a></span><b>'+esc(money(r[2],r[3]))+'</b><i style="width:'+Math.max(4,Math.round(r[2]/mx*100))+'%"></i></div>').join("")+'<p class="rd">'+esc(rd)+'</p></article>'}).join("");
+
+
+
+
+// preguntá vos
+const CH={
+ "Montevideo":["derechoalainformacion@imm.gub.uy","Es el mail que la Intendencia publica para pedidos de acceso a la información. Además pide cédula, domicilio y teléfono."],
+ "Florida":["asuntoslegales@florida.gub.uy","Es el mail que la Intendencia publica para estos pedidos."],
+ "Río Negro":["contacto@rionegro.gub.uy","Es el mail que la Intendencia publica para estos pedidos."],
+ "Canelones":["licitaciones@imcanelones.gub.uy","Es el mail de licitaciones que figura en los pliegos de compra de la Intendencia. No encontramos uno publicado para pedidos de información."],
+ "Lavalleja":[null,"Publica en su sitio oficial un mail para estos pedidos."],
+ "Salto":[null,"Tiene un mail general en su sitio oficial. La ley permite usarlo."],"Soriano":[null,"Tiene un mail general en su sitio oficial. La ley permite usarlo."],"Treinta y Tres":[null,"Tiene un mail general en su sitio oficial. La ley permite usarlo."],"Flores":[null,"Tiene un mail general en su sitio oficial. La ley permite usarlo."],
+ "Maldonado":[null,"Se pide con el formulario web de su sitio oficial."],"Rocha":[null,"Se pide con el formulario web de su sitio oficial."],"San José":[null,"Se pide con el formulario web de su sitio oficial."],
+ "Paysandú":[null,"Se pide en persona, por escrito, en la Intendencia."],"Tacuarembó":[null,"Se pide en persona, por escrito, en la Intendencia."],
+ "Artigas":[null,"No publica un mail para esto. Se puede pedir por escrito en la Intendencia."],"Cerro Largo":[null,"No publica un mail para esto. Se puede pedir por escrito en la Intendencia."],"Durazno":[null,"No publica un mail para esto. Se puede pedir por escrito en la Intendencia."],"Rivera":[null,"No publica un mail para esto. Se puede pedir por escrito en la Intendencia."],
+ "Colonia":[null,"No pudimos leer su sitio oficial. Se puede pedir por escrito en la Intendencia."]};
+const qtxt=r=>{const p=P[r[0]],org=p[4]||"Intendencia de "+p[0],obra=r[3]==="obra"||r[3]==="lote";
+ return "Hola:\n\nSegún la ficha de la "+p[1]+" de la "+org+" ("+p[2]+"), publicada en el portal de Compras Estatales ("+AR+p[3]+"), se adjudicó \""+r[1]+"\": "+qtyTxt(r)+", sin impuestos, a "+r[5].replace(/\.$/,"")+".\n\nAl amparo de la Ley 18.381 de acceso a la información pública, solicito:\n"+
+ (obra?"1. Qué incluye ese monto y el detalle de rubros.\n2. El grado de avance y el monto pagado hasta hoy.\n3. Los motivos por los que se eligió esta oferta."
+      :"1. Qué incluye cada "+r[3]+": medida, presentación, marca o modelo.\n2. La orden de compra o la factura.\n3. Los motivos por los que se eligió esta oferta.")+
+ "\n\nPrefiero recibir la respuesta por este medio.\n\nNombre:\nMail o teléfono de contacto:\n\nGracias.";};
+const chTxt=r=>{const p=P[r[0]];if(p[4])return[null,"Es una compra de la "+p[4]+", no de la Intendencia: la pregunta va a la Junta, por escrito o por su canal oficial."];return CH[p[0]]||[null,"Se puede pedir por escrito en la Intendencia."]};
+document.getElementById("lC").addEventListener("click",async e=>{
+ const b=e.target.closest(".ask"),c=e.target.closest(".qcp");
+ if(b){const pn=b.closest(".it").querySelector(".qp"),open=pn.hidden;
+  if(open){const r=IT[+b.dataset.i],[m,how]=chTxt(r),t=qtxt(r);
+   pn.innerHTML='<p class="to">'+(m?'Mandala a <b>'+esc(m)+'</b>. ':'')+esc(how)+'</p><pre>'+esc(t)+'</pre><p>Completá tu nombre y un contacto antes de mandarla: la ley pide identificarse. La intendencia tiene 20 días hábiles para responder.</p><div class="cpy"><button class="qcp" data-i="'+b.dataset.i+'">Copiar la pregunta</button></div><p class="qs" aria-live="polite"></p>'}
+  pn.hidden=!open;b.setAttribute("aria-expanded",open);b.textContent=open?"Cerrar la pregunta":"Preguntá vos";return}
+ if(c){const pn=c.closest(".qp"),st=pn.querySelector(".qs"),t=qtxt(IT[+c.dataset.i]);
+  try{await navigator.clipboard.writeText(t);st.textContent="Copiada. Pegala en un mail nuevo."}
+  catch(_){let ta=pn.querySelector("textarea");if(!ta){ta=document.createElement("textarea");ta.readOnly=true;ta.setAttribute("aria-label","Pregunta para copiar");pn.appendChild(ta)}ta.value=t;ta.focus();ta.select();st.textContent="No se pudo copiar sola. Está seleccionada abajo: copiala con Ctrl+C o mantené apretado."}}
+});
+
+// exigencias: mail para pedidos
+const ML=[["Publican un mail para pedidos",["Montevideo","Florida","Lavalleja","Río Negro"],1],["Solo un mail general",["Salto","Soriano","Treinta y Tres","Flores"],0],["Solo formulario web",["Maldonado","Rocha","San José"],0],["Solo en persona",["Paysandú","Tacuarembó"],0],["Sin mail publicado para pedidos",["Artigas","Canelones","Cerro Largo","Durazno","Rivera"],0],["No se pudo leer el sitio",["Colonia"],0]];
+document.getElementById("mail").innerHTML=ML.map(([t,d,ok])=>'<div><span><b>'+d.length+'</b> · '+esc(t)+'<i class="'+(ok?"ok":"")+'" style="width:'+Math.round(d.length/5*100)+'%"></i></span><span>'+esc(d.join(", "))+'</span></div>').join("");
+// código abierto: copiar
+const csv=rows=>rows.map(r=>r.map(v=>{v=String(v??"");return /[",\n;]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}).join(",")).join("\n");
+const CP={
+ cpH:()=>SRC,
+ cpC:()=>csv([["departamento","organismo","compra","fecha","articulo","cantidad","unidad","precio_unitario_sin_impuestos","moneda","empresa","enlace_fuente"]].concat(IT.map(r=>{const p=P[r[0]];return[p[0],p[4]||"Intendencia de "+p[0],p[1],p[2],r[1],r[2],r[3],r[4],r[6],r[5],AR+p[3]]}))),
+ cpO:()=>csv([["lista","departamento","codigo","obra","monto_pesos"]].concat(OA.map(o=>["Obras nuevas para aprobar"].concat(o)),OP.map(o=>["Pagos certificados"].concat(o)))),
+ cpG:()=>csv([["departamento","gastos_2023","miles_de_pesos_2023","gastos_2024","miles_de_pesos_2024"]].concat(D.map(d=>[d[0],d[3]?d[3][0]:"",d[3]?d[3][1]:"",d[4]?d[4][0]:"",d[4]?d[4][1]:""])))};
+const cpS=document.getElementById("cpS"),cpT=document.getElementById("cpT");
+Object.keys(CP).forEach(id=>document.getElementById(id).addEventListener("click",async()=>{const t=CP[id]();
+ try{await navigator.clipboard.writeText(t);cpT.hidden=true;cpS.textContent="Copiado. Pegalo en un archivo de texto"+(id==="cpH"?" con extensión .html.":" con extensión .csv.")}
+ catch(e){cpT.hidden=false;cpT.value=t;cpT.focus();cpT.select();cpS.textContent="No se pudo copiar solo. Está seleccionado abajo: copialo con Ctrl+C o mantené apretado."}}));
+
+// obras FDI
+const OA=[["Soriano","FDI2025/1069","Acondicionamiento vial del Camino Pense, Mercedes",117162740],["Canelones","FDI2025/1055","Ensanche de Camino Los Aromos en Barros Blancos",73263153],["Treinta y Tres","FDI2025/1068","Adquisición de maquinaria vial",49460000],["Río Negro","FDI2025/1077","Compra de vehículos y maquinaria para la Intendencia de Río Negro",48995000],["Lavalleja","FDI2025/1063","Adquisición de maquinaria",39861869],["Cerro Largo","FDI2025/1052","Recalificación de infraestructura vial de barrio Popular, Melo",29601842],["Canelones","FDI2025/1054","Pavimentación de calles Montevideo y Canelones en Villa San José",29248660],["Cerro Largo","FDI2025/1057","Mantenimiento de Barrio Arpi, Melo",22195705],["San José","FDI2025/1058","Pavimentación y alcantarillas del Camino a la Cabaña Paullier",21230775],["Rocha","FDI2025/1006","Pavimentación del acceso al centro de La Paloma desde Ruta 15",18951892],["Lavalleja","FDI2025/1067","Reparación de calles de J. P. Varela",14047669],["Río Negro","FDI2025/1078","Compra de vehículos y maquinaria para la ciudad de Young",12300000],["Artigas","FDI2025/1071","Apoyo a emprendedores artesanales en piedras amatistas, Artigas",1682752],["Florida","FDI2025/1066","Complemento del programa de castraciones de perros",815000],["Río Negro","FDI2025/1079","Reposición de contenedores de residuos en Fray Bentos",500000]];
+const OP=[["Artigas","FDI2021/1005","Repavimentación de calle Bella Unión, Artigas",13342885],["Artigas","FDI2021/1100","Pluviales y pavimentos en barrio Las Piedras, Bella Unión",4463290],["Artigas","FDI2021/1115","Infraestructura vial y pluvial en barrio El Tropezón, Bella Unión",2357734],["Artigas","FDI2021/1142","Adecuación de calle Blandengues, Artigas",79003],["Artigas","FDI2024/1113","Mantenimientos varios en la ciudad de Artigas",4263998],["Artigas","FDI2025/1023","Impulso al sector de peras de Pintado Grande",197488],["Artigas","FDI2025/1024","Mejora de predios hortícolas del este de Artigas",448335],["Artigas","FDI2025/1062","Adecuación de calles de Villa Lola e Independencia, Artigas",2423173],["Canelones","FDI2021/1077","Drenaje y vialidad en Shangrilá, zona B3 Este",8380477],["Canelones","FDI2024/1013","Paseo Costero en Ciudad de la Costa, etapa 2",1747823],["Canelones","FDI2025/1010","Consolidación barrial de Shangrilá, zona 4",13469362],["Canelones","FDI2025/1030","Mantenimiento de pavimentos en Villa Felicidad",6975976],["Canelones","FDI2025/1032","Reconstrucción de calles en la ciudad de Canelones",4623954],["Cerro Largo","FDI2021/1028","Recalificación de la zona norte de Melo",6914997],["Cerro Largo","FDI2022/1094","Infraestructura vial e hidráulica de cuatro barrios de Río Branco",5755994],["Cerro Largo","FDI2023/1057","Construcción de Avda. 3 de Enero, Fraile Muerto",867955],["Cerro Largo","FDI2024/1004","Mantenimiento de calles en barrio Murguía, Melo",1726697],["Cerro Largo","FDI2024/1086","Alcantarilla sobre Cañada de la Arena",345182],["Cerro Largo","FDI2025/1013","Veredas e iluminación en el acceso de Ruta 26, Melo",652098],["Colonia","FDI2023/1018","Remodelación urbana en la zona norte de Tarariras",226250],["Colonia","FDI2023/1068","Remodelación del barrio Jardín, Rosario",443928],["Colonia","FDI2024/1002","Piscina en la plaza de deportes de Nueva Palmira",2945728],["Durazno","FDI2022/1086","Adecuación de Avda. Liber Seregni, Durazno",306248],["Flores","FDI2024/1048","Mejora pluvial e iluminación de barrio La Criolla, Trinidad",2374638],["Florida","FDI2021/1096","Infraestructura vial de 25 de Mayo y Cardal",1698778],["Florida","FDI2023/1027","Pavimentos y desagües pluviales de Sarandí Grande",880838],["Florida","FDI2024/1015","Mantenimiento vial de La Cruz",3994482],["Lavalleja","FDI2024/1020","Reparación de calles del oeste de Minas",516117],["Lavalleja","FDI2024/1084","Iluminación de accesos a San Francisco de las Sierras",523615],["Lavalleja","FDI2025/1011","Consolidación del barrio Amantea, Minas",1618913],["Maldonado","FDI2025/1040","Ensanche de Juana de América y Camino del Cerro Eguzquiza, con rotonda",8313144],["Paysandú","FDI2023/1044","Urbanización del barrio Nuevo Paysandú",3490917],["Paysandú","FDI2023/1076","Paysandú Sostenible II",516716],["Paysandú","FDI2024/1026","Parque lineal costero de Paysandú",1174861],["Paysandú","FDI2025/1019","Agua para abrevaderos",661884],["Río Negro","FDI2024/1028","Mantenimiento de pavimentos en Fray Bentos",472617],["Río Negro","FDI2024/1037","Acceso a Fray Bentos",1006577],["Río Negro","FDI2024/1064","Acondicionamiento del barrio J4, Young",472467],["Rivera","FDI2020/1085","Identidad y capacidades de la población afrodescendiente",60309],["Rivera","FDI2022/1072","Pavimento de hormigón en calle Ing. Francisco Serralta, Rivera",4176853],["Rivera","FDI2022/1091","Fortalecimiento del proceso productivo apícola",47737],["Rivera","FDI2023/1049","Estadio infantil en el Estadio Atilio Paiva Olivera, etapa 1",276811],["Rocha","FDI2022/1003","Terminal de ómnibus de Castillos",321637],["Rocha","FDI2024/1065","Circuito vial del barrio Parque, La Paloma",12997218],["Rocha","FDI2024/1087","Pavimentación de calle Samuel Prilliac, Chuy",335736],["Salto","FDI2021/1001","Vías, espacio público y drenajes en barrio Artigas, Salto",2366537],["Salto","FDI2021/1152","Paseo Costero en Villa Constitución, etapa 1",1389208],["Salto","FDI2024/1019","Infraestructura en barrios del este de Salto, etapa 1",3553781],["Salto","FDI2024/1083","Fortalecimiento del sector audiovisual en Salto",5977],["Salto","FDI2025/1001","Compra de contenedores de residuos y papeleras",51000],["San José","FDI2025/1036","Doble vía en Avda. Manuel Rodríguez y Dardo Barceló, San José de Mayo",1622409],["San José","FDI2025/1037","Iluminación de la doble vía de Av. Manuel Rodríguez y Dardo Barceló",16228525],["Soriano","FDI2024/1041","Acondicionamiento urbano del barrio MEVIR de Cardona",3023442],["Soriano","FDI2025/1005","Mejoramiento urbano del oeste de Mercedes",1313385],["Tacuarembó","FDI2022/1105","Remodelación de la Av. Domingo Arena, Tacuarembó",9226597],["Tacuarembó","FDI2023/1005","Terminal de ómnibus de San Gregorio de Polanco",2102517],["Tacuarembó","FDI2025/1048","Mantenimiento vial 2025",30217598],["Treinta y Tres","FDI2021/1017","Bulevares y avenidas de Treinta y Tres",1241647],["Treinta y Tres","FDI2021/1147","Modernización de la plaza de deportes de Treinta y Tres",189224],["Treinta y Tres","FDI2021/1149","Cambio del alumbrado público en Treinta y Tres",931472],["Treinta y Tres","FDI2022/1017","Consolidación de los barrios 19 de Abril y Sala, Treinta y Tres",820505],["Treinta y Tres","FDI2022/1067","Recuperación de pavimentos en Treinta y Tres",6371872],["Treinta y Tres","FDI2023/1047","Frutos nativos",42500],["Treinta y Tres","FDI2024/1022","Treinta y Tres: destino audiovisual",158097]];
+let listO="A",qO="",shownO=20;
+function drawO(){
+ const L=listO==="A"?OA:OP,q=fold(qO.trim());
+ const rows=L.filter(r=>!q||fold(r.join(" ")).includes(q)).sort((a,b)=>b[3]-a[3]);
+ const sum=rows.reduce((s,r)=>s+r[3],0);
+ document.getElementById("cO").textContent=rows.length+" obras · suman $ "+nf(sum,0);
+ document.getElementById("lO").innerHTML=rows.slice(0,shownO).map(r=>'<article class="it"><div class="ico">'+svg(kind(r[2]))+'</div><div class="tx"><h3>'+esc(r[2])+'</h3><p class="sub">'+esc(r[0]+" · proyecto "+r[1])+'</p></div><div class="amt"><b>$ '+esc(nf(r[3],0))+'</b><span>'+(listO==="A"?"costo total previsto":"pagado en esta certificación")+'</span></div></article>').join("")||'<p>No hay obras con esa búsqueda.</p>';
+ document.getElementById("mO").hidden=rows.length<=shownO;
+ document.getElementById("nO").textContent=listO==="A"
+  ?"Obras que las intendencias presentaron para aprobar en octubre de 2025. El monto es el costo total previsto, sumando el dinero del fondo y el que pone la intendencia. Que estén en la lista no quiere decir que se hayan hecho."
+  :"Pagos de la novena certificación de 2025: lo que la OPP aprobó pagar en ese momento por cada obra, que muchas veces es solo una parte de su costo. Por eso este orden no dice qué obra es más cara. Suman $ 209.747.733, igual que el total del informe.";
+}
+document.getElementById("qO").addEventListener("input",e=>{qO=e.target.value;shownO=20;drawO()});
+document.getElementById("lA").addEventListener("click",()=>{listO="A";shownO=20;press(["lA","lP"],"lA");drawO()});
+document.getElementById("lP").addEventListener("click",()=>{listO="P";shownO=20;press(["lA","lP"],"lP");drawO()});
+document.getElementById("mO").addEventListener("click",()=>{shownO+=20;drawO()});
+drawO();
+}
+</script>
+</body>
+</html>

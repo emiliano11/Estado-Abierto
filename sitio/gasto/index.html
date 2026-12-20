@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>En qué gasta el Estado uruguayo</title>
+<meta name="claude:search" content="Página de Estado Abierto con un mapa de Uruguay: al tocar un departamento se ve qué gasta su intendencia, los gastos observados por el Tribunal de Cuentas y las compras revisadas en el buscador oficial (qué compró, a qué empresa, por cuánto, si fue compra directa sin licitación y quién firmó la resolución). Abajo, una tabla con todas las compras y filtro de compras directas, y el gasto del Estado nacional 2025.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#141210,#ece8e2);--mute:light-dark(#5b554e,#a8a199);--panel:light-dark(#ffffff,#221f1c);--line:light-dark(#cfc9c1,#3a3530);--acc:#c8371e;--acc2:light-dark(#9e2a16,#ff7a5f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+a{color:var(--acc2)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+header{padding:28px 0 8px}
+h1{font-size:clamp(32px,5.4vw,52px);line-height:1.05;margin:6px 0 14px;font-weight:700;max-width:22ch}
+h2{font-size:clamp(26px,3.6vw,36px);line-height:1.1;margin:0 0 10px}
+h3{font-size:19px;margin:0 0 6px}
+p{max-width:68ch}
+.lead{font-size:18px;color:var(--mute);margin:0 0 18px}
+.nav{display:flex;gap:6px;overflow-x:auto;padding:10px 0;border-block:1px solid var(--line);margin:18px 0 0}
+.nav{position:sticky;top:0;background:var(--bg);z-index:5;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.nav a{flex:none;text-decoration:none;color:var(--ink);padding:8px 12px;border-radius:999px;background:var(--panel);font-size:14px;border:1px solid var(--line)}
+@media(min-width:900px){.nav{position:sticky;top:0;background:var(--bg);z-index:5}}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start;padding:20px 0 36px}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+.grid100{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;aspect-ratio:1;max-width:520px;width:100%}
+.grid100 span{border-radius:3px}
+.legend{display:grid;gap:8px;margin-top:4px}
+.lg{display:grid;grid-template-columns:16px minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line)}
+.lg i{width:14px;height:14px;border-radius:3px;display:block;transform:translateY(2px)}
+.lg b{font-size:20px}
+.lg small{display:block;color:var(--mute);font-size:14px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0;border-top:2px solid var(--ink);margin-top:18px}
+.fig{padding:12px 14px 12px 0;border-bottom:1px solid var(--line)}
+.fig b{display:block;font-size:clamp(24px,3vw,32px);line-height:1.1}
+.fig span{color:var(--mute);font-size:14px}
+section{padding:40px 0;border-top:1px solid var(--line)}
+section.white{background:var(--panel)}
+.bars{display:grid;gap:10px;margin:18px 0}
+.bar{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 7.5em;gap:12px;align-items:center}
+@media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr) auto}.bar .tr{grid-column:1/-1;order:3}}
+.tr{height:22px;background:light-dark(#efece7,#2c2824);border-radius:4px;overflow:hidden}
+.tr div{height:100%;border-radius:4px}
+.bar .n{text-align:end;font-variant-numeric:tabular-nums;font-weight:500}
+.bar .n small{display:block;color:var(--mute);font-weight:400;font-size:13px}
+.note{font-size:14px;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px;margin-top:16px}
+@media(max-width:820px){.calc{grid-template-columns:minmax(0,1fr)}}
+label{display:block;font-weight:500;margin:14px 0 6px}
+label small{display:block;font-weight:400;color:var(--mute);font-size:14px}
+input[type=number]{width:100%;font:inherit;font-size:18px;padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);min-height:44px}
+input[type=range]{width:100%;accent-color:var(--acc);min-height:44px}
+input:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.out{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+.big{font-size:clamp(30px,4.5vw,44px);font-weight:700;line-height:1.05}
+.callout{border-left:4px solid var(--acc);padding:4px 0 4px 14px;margin:16px 0}
+.quote{font-size:19px;line-height:1.4}
+.src{font-size:13px;color:var(--mute);margin-top:6px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card b.k{font-size:30px;display:block;line-height:1.1;color:var(--acc2)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:start;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.r,th.r{text-align:end}
+ol.srcs li{margin-bottom:8px;font-size:15px}
+footer{padding:30px 0 50px;color:var(--mute);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+.mapwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;align-items:start;margin-top:16px}
+@media(max-width:820px){.mapwrap{grid-template-columns:minmax(0,1fr)}}
+#uymap{width:100%;max-width:520px;height:auto;display:block}
+#uymap path{stroke:var(--bg);stroke-width:2;cursor:pointer;transition:opacity .15s}
+#uymap path:hover{opacity:.8}
+#uymap path:focus{outline:none}
+#uymap path.sel{stroke:var(--ink);stroke-width:4}
+.scale{display:flex;flex-wrap:wrap;gap:10px 16px;font-size:13px;color:var(--mute);margin-top:8px}
+.scale span{display:inline-flex;align-items:center;gap:6px}
+.scale i{width:14px;height:14px;border-radius:3px;display:inline-block}
+select{font:inherit;font-size:17px;padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);min-height:44px;width:100%;max-width:320px}
+.dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0}
+.dl div{padding:9px 0;border-bottom:1px solid var(--line)}
+.dl div:nth-child(even){text-align:end;font-weight:500;font-variant-numeric:tabular-nums}
+.dl small{display:block;color:var(--mute);font-size:13px;font-weight:400}
+.nd{color:var(--mute);font-weight:400!important}
+.split{display:flex;height:34px;border-radius:6px;overflow:hidden;margin:12px 0 6px;font-size:14px;font-weight:500}
+.split div{display:flex;align-items:center;padding:0 10px;color:#fff}
+.simple{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:6px 0 4px}
+.sc{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:center}
+.sc .ib{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff}
+.sc .ib svg{width:30px;height:30px}
+.sc b{display:block;font-size:24px;line-height:1.1}
+.sc span{color:var(--mute);font-size:15px}
+.lg{grid-template-columns:34px minmax(0,1fr) auto}
+.lg i.ic{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;transform:none}
+.lg i.ic svg{width:18px;height:18px}
+.ico{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#uymap text{font-size:21px;font-weight:500;fill:var(--ink);stroke:var(--panel);stroke-width:4px;paint-order:stroke;pointer-events:none;text-anchor:middle}
+#uymap text.on{font-weight:700;font-size:24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chips button{font:inherit;font-size:15px;min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.maptitle{font-weight:500;margin:10px 0 0}
+.ai{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:8px;padding:10px 14px;font-size:15px;margin:0 0 14px}
+.badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:600;line-height:1.4}
+.bd-dir{background:#c8371e;color:#fff}
+.bd-lic{background:var(--line);color:var(--ink)}
+.ph{font-size:19px;margin:22px 0 4px}
+.compra{border-top:1px solid var(--line);padding:12px 0}
+.ch{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.cd{font-size:14px;color:var(--mute)}
+.cw{font-weight:600;margin:6px 0 4px}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px 14px;font-size:15px}
+.cg small,td small{display:block;color:var(--mute);font-size:13px;font-weight:400}
+.filt{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;margin:12px 0}
+.filt select{font:inherit;min-height:44px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+.filt label.chk{display:flex;gap:8px;align-items:center;min-height:44px;font-weight:500}
+.filt input[type=checkbox]{width:22px;height:22px;accent-color:var(--acc)}
+.sum3{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:14px 0}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<meta name="description" content="Qué gasta y qué compra cada intendencia de Uruguay, en un mapa: a qué empresa, por cuánto, compras directas y quién firmó. Más el gasto del Estado nacional, con fuentes.">
+<meta property="og:title" content="En qué gasta el Estado uruguayo">
+<meta property="og:description" content="Qué gasta y qué compra cada intendencia de Uruguay, en un mapa: a qué empresa, por cuánto, compras directas y quién firmó. Más el gasto del Estado nacional, con fuentes.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://estadoabierto.uy/gasto/">
+<meta property="og:site_name" content="Estado Abierto">
+<link rel="canonical" href="https://estadoabierto.uy/gasto/">
+</head>
+<body>
+<div role="navigation" aria-label="Estado Abierto" style="font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:light-dark(#ffffff,#111111);color:light-dark(#141210,#ece8e2);border-bottom:1px solid light-dark(#d8d4cc,#333);padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center"><a href="/" style="color:inherit;font-weight:700;text-decoration:none">Estado Abierto</a><a href="/gasto/" style="color:inherit" aria-current="page">En qué gasta el Estado</a><a href="/intendencias/" style="color:inherit">Intendencias a revisar</a><a href="/semana/" style="color:inherit">Compras de la semana</a><a href="/datos/" style="color:inherit">Datos abiertos</a></div>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-jub" viewBox="0 0 24 24"><g class="ico"><circle cx="10" cy="4.5" r="2.5"/><path d="M10 8v6l-2 7M10 14l3 7M10 10l4 2M16 12v9"/></g></symbol>
+<symbol id="i-prest" viewBox="0 0 24 24"><g class="ico"><path d="M12 20s-8-4.6-8-10a4 4 0 0 1 8-1.5A4 4 0 0 1 20 10c0 5.4-8 10-8 10z"/></g></symbol>
+<symbol id="i-sueldo" viewBox="0 0 24 24"><g class="ico"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M8 8V5h8v3M3 13h18"/></g></symbol>
+<symbol id="i-func" viewBox="0 0 24 24"><g class="ico"><path d="M4 21V9l8-5 8 5v12M9 21v-6h6v6M2 21h20"/></g></symbol>
+<symbol id="i-int" viewBox="0 0 24 24"><g class="ico"><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/><path d="M19 5L5 19"/></g></symbol>
+<symbol id="i-obra" viewBox="0 0 24 24"><g class="ico"><path d="M6 21V4h3l11 4M9 4v17M3 21h9M18 8v5M16 13h4v3h-4z"/></g></symbol>
+<symbol id="i-trans" viewBox="0 0 24 24"><g class="ico"><path d="M4 8h14l-3-3M20 16H6l3 3"/></g></symbol>
+<symbol id="i-in" viewBox="0 0 24 24"><g class="ico"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></g></symbol>
+<symbol id="i-out" viewBox="0 0 24 24"><g class="ico"><path d="M12 15V3M7 8l5-5 5 5M4 20h16"/></g></symbol>
+<symbol id="i-debt" viewBox="0 0 24 24"><g class="ico"><circle cx="12" cy="12" r="8"/><path d="M12 7v10M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2s1.3 1.8 3 2 3 .9 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5"/></g></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><g class="ico"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+</svg>
+<div class="wrap">
+<header>
+<h1>¿Qué gasta y qué compra tu intendencia?</h1>
+<p class="lead">Tocá tu departamento en el mapa. Ves cuánto gasta su intendencia, qué compró, a qué empresa, por cuánto, si fue una compra directa sin licitación y quién firmó la compra según el documento oficial.</p>
+<p class="ai"><b>Esta página la arma una IA</b> (Claude) con datos públicos, para Estado Abierto, un proyecto de Centra Labs. Puede tener errores: cada dato tiene su fuente para que lo compruebes. Cuando algo está marcado «a revisar», es una compra para mirar de cerca, no una acusación.</p>
+<nav class="nav" aria-label="Secciones">
+<a href="#intendencias">Tu intendencia</a><a href="#compras">Todas las compras</a><a href="#nacion">El Estado nacional</a><a href="#ingresos">De dónde sale</a><a href="#areas">Qué hace cada área</a><a href="#calc">Tu plata</a><a href="#quien">Quién paga más</a><a href="#exoneraciones">Lo que no se cobra</a><a href="#pauta">Publicidad oficial</a><a href="#fuentes">Fuentes</a>
+</nav>
+</header>
+</div>
+
+<section id="intendencias" class="white">
+<div class="wrap">
+<h2>Tu intendencia, en el mapa</h2>
+<p>Tocá un departamento o elegilo en la lista. Al costado aparece lo que gasta su intendencia, los gastos que observó el Tribunal de Cuentas y las compras que revisamos, con la empresa, el monto y quién firmó. Con los botones cambiás lo que pinta el mapa. Gris quiere decir que no encontramos ese dato publicado.</p>
+<div class="chips" id="chips" role="group" aria-label="Qué muestra el mapa"></div>
+<div class="mapwrap">
+<div>
+<label for="dsel">Departamento</label>
+<select id="dsel"></select>
+<p class="maptitle" id="maptitle"></p>
+<svg id="uymap" viewBox="0 0 800 895" role="group" aria-label="Mapa de Uruguay por departamentos"></svg>
+<div class="scale" id="scale"></div>
+</div>
+<div class="out" id="dpanel" aria-live="polite"></div>
+</div>
+<p class="src">Fuentes: gasto, sueldos e inversión 2024 de la OPP, publicados por Montevideo Portal y El Acontecer en enero de 2026. Resultado 2023 de la OPP, publicado por Búsqueda. Funcionarios cada 10.000 habitantes de la Oficina Nacional del Servicio Civil (diciembre de 2021), publicado por Caras y Caretas. Auspicios: página oficial de ANCAP. Población: INE, Censo 2023. El gasto por habitante es un cálculo de Estado Abierto: gasto total dividido por la población. Enlaces en la lista de fuentes, al final. Consultado el 16/12/2026.</p>
+<h3 style="margin-top:24px">Los 19 departamentos</h3>
+<table class="stack"><thead><tr><th>Departamento</th><th class="r">Habitantes</th><th class="r">Gasto 2024</th><th class="r">Por habitante</th></tr></thead><tbody id="dtab"></tbody></table>
+<div class="callout"><p style="margin:0">Las cifras de 2024 de este mapa son las que la prensa publicó citando a la OPP, y todavía no cubren los 19 departamentos. La OPP publica las finanzas de cada intendencia en su Observatorio Territorial (otu.opp.gub.uy/finanzas): el próximo paso es completar el mapa desde ahí.</p></div>
+</div>
+</section>
+
+<section id="compras">
+<div class="wrap">
+<h2>Qué compraron las intendencias, a quién y por cuánto</h2>
+<p>Estas son las compras que revisamos una por una en el buscador oficial de compras del Estado. Las compras directas son las que se hacen sin licitación. La ley las permite para montos chicos o casos especiales, así que marcarlas no quiere decir que estén mal: son las primeras para mirar de cerca.</p>
+<div class="sum3" id="csum"></div>
+<div class="filt">
+<div><label for="cdep">Departamento</label><select id="cdep"><option value="">Todos</option></select></div>
+<label class="chk"><input type="checkbox" id="cdir"> Solo compras directas, sin licitación</label>
+</div>
+<table class="stack"><thead><tr><th>Departamento</th><th>Qué compró</th><th>A quién</th><th class="r">Cuánto</th><th>Cómo se compró</th><th>Quién firmó</th><th>Documentos</th></tr></thead><tbody id="ctab"></tbody></table>
+<div class="callout"><p style="margin:0"><b>Sobre los nombres.</b> El nombre que aparece es el de la persona que firmó la resolución de compra, tal como figura en el documento oficial, con su cargo. Firmar compras es parte de su trabajo: que figure acá no quiere decir que haya hecho algo mal. Cuando el documento es una imagen escaneada o no abrió, lo decimos y no adivinamos. Las personas que venden como unipersonales figuran como «Proveedor unipersonal».</p></div>
+<p class="src">Fuente: Agencia Reguladora de Compras Estatales (ARCE), <a href="https://www.comprasestatales.gub.uy/">comprasestatales.gub.uy</a>, ficha de cada compra y su acta de resolución. Los montos son la suma de cantidad por precio unitario sin impuestos, salvo la obra de Salto, que es el total publicado. Revisado el 15 y el 20/12/2026. Es una muestra de 29 compras, no todas las del año.</p>
+</div>
+</section>
+
+<section id="nacion" class="white">
+<div class="wrap">
+<h2 style="font-size:clamp(22px,3vw,30px)">De cada $100 que gastaron el Gobierno Central y el BPS en 2025, $32 fueron a jubilaciones y pensiones</h2>
+<p class="lead">En 2025 gastaron el equivalente a 31,5% de todo lo que produjo el país en el año (el PIB) y cobraron 27,7%. La diferencia, el déficit, fue 3,7% del PIB: $130.081 millones, que se cubrieron con deuda.</p>
+<div class="simple" aria-label="En pocas palabras">
+<div class="sc"><div class="ib" style="background:#3f7d6e"><svg><use href="#i-in"/></svg></div><div><b>Entraron unos $962.000 millones</b><span>de impuestos, aportes al BPS y otros ingresos en 2025 (27,7% del PIB)</span></div></div>
+<div class="sc"><div class="ib" style="background:#c8371e"><svg><use href="#i-out"/></svg></div><div><b>Salieron unos $1.094.000 millones</b><span>en jubilaciones, transferencias, sueldos, obras e intereses (31,5% del PIB)</span></div></div>
+<div class="sc"><div class="ib" style="background:#1f1b17"><svg><use href="#i-debt"/></svg></div><div><b>Faltaron $130.081 millones</b><span>(3,7% del PIB) que el Estado pidió prestados</span></div></div>
+</div>
+<p class="src">Fuentes: MEF, <a href="https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/documentos/publicaciones/Informe%20Fiscal%202025.pdf">Informe Fiscal 2025</a> (porcentajes del PIB) y <a href="https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2026-01/Diciembre%202025.pdf">Resultado del sector público a diciembre de 2025</a> (déficit en pesos, cifra oficial). Entradas y salidas en pesos son estimaciones de Estado Abierto: porcentaje del PIB por el PIB 2025 que usa el MEF ($3.472.227 millones). Por redondeo, 31,5 menos 27,7 no da exacto 3,7. Consultado el 16/12/2026.</p>
+
+
+<div class="hero" id="gasto">
+<div>
+<div class="grid100" id="g100" role="img" aria-label="Grilla de 100 cuadros con el reparto del gasto 2025"></div>
+<p class="note">Cada cuadro es $1 de cada $100 gastados por el Gobierno Central y el BPS en 2025 (gasto ejecutado).</p>
+</div>
+<div>
+<h2>En qué se gastó en 2025</h2>
+<div class="legend" id="legend"></div>
+<p class="src">Fuente: MEF, <a href="https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/documentos/publicaciones/Informe%20Fiscal%202025.pdf">Informe Fiscal 2025</a>, cuadro de resultado fiscal del GC-BPS en % del PIB (egresos primarios más intereses: 31,5% del PIB). Cálculo de Estado Abierto: cada rubro dividido por el total. Consultado el 16/12/2026.</p>
+</div>
+</div>
+
+<div class="figs" id="figs"></div>
+
+</div>
+</section>
+
+<section id="ingresos">
+<div class="wrap">
+<h2>De dónde salió la plata</h2>
+<p>Casi 8 de cada 10 pesos que se gastaron vinieron de impuestos de la DGI y aportes al BPS. Una parte menor vino de otros ingresos, y el resto se pidió prestado.</p>
+<div class="bars" id="ing"></div>
+<p class="src">Fuente: MEF, <a href="https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/documentos/publicaciones/Informe%20Fiscal%202025.pdf">Informe Fiscal 2025</a>, ingresos del GC-BPS en % del PIB. "Deuda" es el déficit oficial del año. Porcentajes de cada barra calculados por Estado Abierto sobre la suma. Consultado el 16/12/2026.</p>
+
+<div class="two" style="margin-top:28px">
+<div>
+<h3>Qué impuestos cobra la DGI</h3>
+<p class="note">Recaudación bruta 2025: $698.365 millones. Después de devolver $98.521 millones en certificados y devoluciones, queda una recaudación neta de $599.845 millones. Son cifras preliminares de la DGI.</p>
+<div class="bars" id="dgi"></div>
+<p class="src">Fuente: DGI, <a href="https://www.gub.uy/direccion-general-impositiva/sites/direccion-general-impositiva/files/2026-01/Informe%20de%20recaudaci%C3%B3n%20de%20diciembre%202025%20.pdf">Informe de recaudación de diciembre de 2025</a> (acumulado del año). "Otros" es la diferencia hasta el total bruto, calculada por Estado Abierto. El MEF registra lo de la DGI con otro criterio contable. Consultado el 16/12/2026.</p>
+</div>
+<div>
+<h3>Qué es cada impuesto</h3>
+<table class="stack"><thead><tr><th>Impuesto</th><th>Quién lo paga</th></tr></thead><tbody id="taxinfo"></tbody></table>
+</div>
+</div>
+</div>
+</section>
+
+<section id="areas" class="white">
+<div class="wrap">
+<h2>Qué hace cada área del Presupuesto Nacional</h2>
+<p>Esta es otra forma de mirar el gasto: por tarea. Son los créditos vigentes de 2025 (lo autorizado a gastar), no lo que efectivamente se gastó, y no incluye todo lo que paga el BPS por su cuenta. Por eso Salud parece chica: la cuota del FONASA a las mutualistas la paga el BPS y no está en este cuadro.</p>
+<div class="bars" id="ar"></div>
+<p class="src">Fuente: Rendición de Cuentas 2024 y Proyecto de Presupuesto 2025-2029, Tomo I, Cuadro 11 "Análisis por Área Programática", crédito vigente 2025 al 31/05/2025. Total: $926.276 millones. Porcentajes calculados por Estado Abierto. Consultado el 16/12/2026.</p>
+</div>
+</section>
+
+<section id="calc">
+<div class="wrap">
+<h2>¿A dónde va tu plata?</h2>
+<p>Poné lo que pagás por mes y la calculadora lo reparte igual que se repartió el gasto público en 2025. Es una aproximación: los impuestos se reparten como el gasto total, y los aportes al BPS solo entre jubilaciones y transferencias (ahí está la salud del FONASA).</p>
+<div class="calc">
+<form id="f" autocomplete="off">
+<label for="consumo">Lo que gastás por mes en compras y servicios ($)<small>Súper, ropa, nafta, UTE, internet. No pongas el alquiler.</small></label>
+<input type="number" id="consumo" min="0" step="500" value="40000" inputmode="numeric">
+<label for="tasa">Parte de eso que son impuestos al consumo: <span id="tasav">14</span>%<small>IVA (22% básica, 10% mínima, algunas cosas exentas) más IMESI. El 14% es una estimación de Estado Abierto, no una cifra oficial; movelo si querés.</small></label>
+<input type="range" id="tasa" min="6" max="20" step="1" value="14">
+<label for="irpf">IRPF que te descuentan por mes ($)<small>Está en tu recibo de sueldo. Si no pagás, dejalo en 0.</small></label>
+<input type="number" id="irpf" min="0" step="100" value="0" inputmode="numeric">
+<label for="bps">Aportes personales al BPS y FONASA por mes ($)<small>También en tu recibo (montepío, FONASA, FRL). Opcional.</small></label>
+<input type="number" id="bps" min="0" step="100" value="0" inputmode="numeric">
+</form>
+<div class="out" aria-live="polite">
+<div class="note">Pagás aproximadamente</div>
+<div class="big" id="tot">—</div>
+<div class="note" id="tot2"></div>
+<div class="bars" id="mine" style="margin-top:14px"></div>
+<p class="note" id="cmp"></p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="quien" class="white">
+<div class="wrap">
+<h2>¿Quién paga más?</h2>
+<p>Un estudio del Instituto de Economía de la Udelar encontró que tanto los hogares más pobres como los más ricos dejan una parte grande de su ingreso en impuestos. Los pobres, sobre todo por el IVA. Los ricos, por el IVA y el IRPF.</p>
+<div class="cards">
+<div class="card"><b class="k">17%</b>de su ingreso paga en impuestos el 10% de hogares con menos ingresos.</div>
+<div class="card"><b class="k">19%</b>de su ingreso paga en impuestos el 10% de hogares con más ingresos.</div>
+<div class="card"><b class="k">50%</b>de todo el IRPF lo paga el 10% de mayores ingresos. En el IASS de los jubilados, ese 10% paga el 75%.</div>
+<div class="card"><b class="k">0,431 → 0,417</b>baja la desigualdad (índice de Gini) después de impuestos. El IVA solo la sube: de 0,431 a 0,436.</div>
+</div>
+<p class="src">Fuente: De Rosa, Isabella, Queijo y Vilá (Iecon, FCEA-Udelar), "Estructura tributaria en Uruguay", blog de FCEA, abril de 2025, y nota de Búsqueda del 27/03/2025 sobre el mismo estudio. El estudio no indica en el blog el año de la encuesta usada.</p>
+
+<div class="two" style="margin-top:26px">
+<div>
+<h3>Trabajo o capital</h3>
+<p>Según el mismo estudio, sumando impuestos directos y al consumo, los ingresos del trabajo pagan una tasa efectiva de <b>23,9%</b> y los del capital <b>19,3%</b>. Casi 60% de la recaudación cae sobre ingresos del trabajo.</p>
+<p class="src">Fuente: Iecon, FCEA-Udelar (2025). El estudio aclara que es una primera aproximación que no considera el traslado de impuestos.</p>
+</div>
+<div>
+<h3>Las rebajas de IVA, ¿a quién ayudan?</h3>
+<p>Un análisis de Cinve calculó que, de lo que el Estado deja de cobrar por bienes <b>exentos</b> de IVA, el 10% más pobre se queda con el <b>4,1%</b> y el 10% más rico con el <b>22,5%</b>. Con la tasa mínima pasa algo parecido: 7,4% contra 14,2%.</p>
+<p class="src">Fuente: Grau, Lorenzo y Viñales, Cinve, abril de 2025, con la Encuesta de Gastos e Ingresos 2016-2017 del INE. Los autores proponen focalizar con herramientas como la Tarjeta Uruguay Social.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="exoneraciones">
+<div class="wrap">
+<h2>Lo que el Estado deja de cobrar</h2>
+<p>El "gasto tributario" es la plata que no entra por exoneraciones, tasas rebajadas y deducciones. Una parte va a empresas (promoción de inversiones, monotributo) y otra a personas (IVA de la salud, rebaja por tarjeta de débito).</p>
+<div class="cards">
+<div class="card"><b class="k">≈ 6,8% del PIB</b>se dejó de cobrar en 2023, unos US$ 5.290 millones, según cifras de la DGI publicadas por La Mañana. El ministro de Economía habló en mayo de 2025 de "cerca de 7 puntos del PIB".</div>
+<div class="card"><b class="k">3,7% del PIB</b>fue el déficit del GC-BPS en 2025. Como referencia de tamaño, el gasto tributario de 2023 fue casi el doble. Son años distintos, y no todo el gasto tributario se puede o se quiere eliminar: incluye, por ejemplo, el IVA exento de la salud.</div>
+<div class="card"><b class="k">2,4% del PIB</b>se pagó de intereses de deuda en 2025. Las obras e inversiones del Gobierno Central fueron 1,5% del PIB.</div>
+</div>
+<p class="src">Fuentes: La Mañana, 17/07/2024, con datos de la DGI; El Observador, 23/07/2025; MEF, <a href="https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/documentos/publicaciones/Informe%20Fiscal%202025.pdf">Informe Fiscal 2025</a>. Las cifras son de años distintos; compararlas es orientativo. Consultado el 16/12/2026.</p>
+
+<h3 style="margin-top:28px">Las exoneraciones más grandes (2022, últimas cifras oficiales por medida que encontramos)</h3>
+<div class="bars" id="gt"></div>
+<p class="src">Fuente: DGI, Informe de Gasto Tributario 2019-2022 (abril de 2023), anexo por medida. Montos de 2022 proyectados por la DGI, en millones de pesos. Total 2022: $187.452 millones (2019: $121.685 millones; son pesos de cada año, sin ajustar por inflación). Consultado el 16/12/2026.</p>
+
+<div class="callout"><p style="margin:0">Las exenciones del IRAE y del Impuesto al Patrimonio, que benefician a empresas, se citan en prensa como más de un tercio del total. Las exoneraciones de zonas francas no aparecen como partida propia en lo que pudimos leer del informe oficial, salvo el IRPF de sus empleados ($2.040 millones en 2022).</p></div>
+</div>
+</section>
+
+<section id="pauta">
+<div class="wrap">
+<h2>Publicidad oficial: lo que se sabe y lo que no</h2>
+<div class="two">
+<div>
+<p class="big">Más de $4.500 millones</p>
+<p>gastó el Estado en publicidad oficial entre 2020 y 2024, unos US$ 110 millones. Lo informó la OPP a OBSERVACOM tras un pedido de acceso a la información, y lo publicó Caras y Caretas en junio de 2025.</p>
+<div class="split" role="img" aria-label="80% empresas públicas, 20% resto del Estado"><div style="width:80%;background:#c8371e">80% empresas públicas</div><div style="width:20%;background:#3f7d6e">20%</div></div>
+<p class="note">Las que más gastaron fueron el BROU, Antel, UTE y el Banco de Seguros del Estado. El otro 20% fue de Presidencia, ministerios, el Poder Judicial y la Udelar; entre ellos el que más gastó fue el Ministerio de Turismo. No se publicaron montos por año ni por organismo.</p>
+</div>
+<div>
+<h3>Qué dice la ley</h3>
+<p>Desde el Decreto 392/022, que reglamenta el artículo 774 de la Ley 19.924 (modificado por la Ley 20.212), cada organismo público tiene que declarar al Poder Ejecutivo, a través del MIEM, antes del 30 de marzo, cuánto gastó en publicidad el año anterior y cuánto le dio a cada medio del interior. Lo controla la URSEC (<a href="https://www.gub.uy/tramites/declaracion-publicidad-oficial">trámite oficial</a>, consultado el 16/12/2026). No encontramos esas declaraciones publicadas.</p>
+<h3>Intendencias</h3>
+<p>No hay un dato oficial que junte la publicidad de las 19 intendencias. Algunos casos sueltos:</p>
+<ul>
+<li>Canelones respondió en mayo de 2026 un pedido de acceso a la información con un archivo del gasto en publicidad 2021 a 2025. Está en quesabes.uy, pero no pudimos leer el archivo.</li>
+<li>Soriano recibió un pedido similar en marzo de 2025. No encontramos la respuesta publicada.</li>
+<li>De Montevideo solo encontramos una cifra de 2019: alrededor de US$ 1 millón por año, según 970 Universal.</li>
+</ul>
+<p class="note">ANCAP publica la lista de sus auspicios, incluidos los que le da a intendencias. Los de 2024 están en el mapa de arriba.</p>
+</div>
+</div>
+<div class="callout"><p style="margin:0">Cualquier persona puede pedir estos datos con la Ley 18.381 de acceso a la información pública: a cada intendencia, o a la URSEC por las declaraciones anuales de los organismos.</p></div>
+</div>
+</section>
+
+<section class="white">
+<div class="wrap">
+<h2>Lo que esta página no puede decir todavía</h2>
+<ul>
+<li>El gasto 2025 ya ejecutado por área (educación, salud, seguridad) todavía no está en esta página. Por eso las áreas son del crédito vigente 2025.</li>
+<li>El MEF publica las transferencias en un solo rubro. Cuánto es FONASA, cuánto seguro de paro y cuánto asignaciones no está en el informe que usamos.</li>
+<li>El Informe Fiscal 2025 da los rubros en porcentaje del PIB. Los montos en pesos de entradas y salidas son estimaciones de Estado Abierto; el déficit en pesos es la cifra oficial.</li>
+<li>No hay cifras oficiales recientes del costo total de las zonas francas ni del gasto tributario 2024 por medida.</li>
+<li>El porcentaje de impuestos al consumo de la calculadora (14%) es una estimación de Estado Abierto, no una cifra oficial.</li>
+<li>Las cifras grandes de arriba no incluyen intendencias ni empresas públicas (UTE, ANCAP, OSE, Antel), que tienen sus propios presupuestos.</li>
+<li>Del gasto de las intendencias en 2024 solo encontramos el total de ocho, y datos sueltos de otras. Faltan Cerro Largo, Colonia, Salto y Soriano por completo, salvo la población.</li>
+<li>No hay cifras públicas de publicidad oficial por año, por organismo ni por intendencia.</li>
+<li>Las compras son una muestra de 29 compras de 18 intendencias (de Rocha el buscador no mostró compras recientes). El archivo completo de compras de ARCE existe en datos abiertos, pero todavía no lo pudimos bajar desde acá.</li>
+<li>En 14 de las 29 compras no sabemos quién firmó: el acta es una imagen escaneada, no abrió o no dice el cargo de cada firma.</li>
+<li>La OPP publica los gastos de las 19 intendencias, año por año, en el catálogo de datos abiertos. Cuando lo podamos bajar, el mapa va a tener el gasto de todas.</li>
+</ul>
+</div>
+</section>
+
+<section id="fuentes">
+<div class="wrap">
+<h2>Fuentes</h2>
+<ol class="srcs">
+<li>MEF, <a href="https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/documentos/publicaciones/Informe%20Fiscal%202025.pdf">Informe Fiscal 2025</a> (3 de marzo de 2026): resultado del GC-BPS en % del PIB, PIB 2025 ($3.472.227 millones).</li>
+<li>MEF, <a href="https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2026-01/Diciembre%202025.pdf">Resultado del sector público a diciembre de 2025</a>: déficit del GC-BPS en pesos.</li>
+<li>DGI, <a href="https://www.gub.uy/direccion-general-impositiva/sites/direccion-general-impositiva/files/2026-01/Informe%20de%20recaudaci%C3%B3n%20de%20diciembre%202025%20.pdf">Informe de recaudación de diciembre de 2025</a>.</li>
+<li>MEF, <a href="https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/documentos/publicaciones/Informe%20Fiscal%202024.pdf">Informe Fiscal 2024</a>: ingresos y egresos del GC-BPS, PIB 2024 ($3.230.624 millones).</li>
+<li>MEF, <a href="https://www.gub.uy/ministerio-economia-finanzas/comunicacion/publicaciones/exposicion-motivos-rc-2024/3-escenario-nacional/36-finanzas-publicas">Exposición de Motivos, Rendición de Cuentas 2024, Finanzas públicas</a>.</li>
+<li>MEF, <a href="https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2025-08/Tomo%20I.pdf">Proyecto de Presupuesto 2025-2029, Tomo I</a>, Cuadro 11.</li>
+<li>DGI, <a href="https://www.gub.uy/direccion-general-impositiva/sites/direccion-general-impositiva/files/2025-09/DGI_Bolet%C3%ADn%20Estad%C3%ADstico_2024_0.pdf">Boletín Estadístico 2024</a>.</li>
+<li>DGI, <a href="https://www.gub.uy/direccion-general-impositiva/sites/direccion-general-impositiva/files/2023-12/Informe%2Bde%2BGasto%2BTributario%2B2019%2B-%2B2022.pdf">Informe de Gasto Tributario 2019-2022</a>.</li>
+<li>Iecon, FCEA-Udelar, <a href="https://fcea.udelar.edu.uy/blog/8606-estructura-tributaria-en-uruguay-ii-las-fuentes-de-financiamiento-del-estado.html">Estructura tributaria en Uruguay (II)</a>, 2025.</li>
+<li>Búsqueda, <a href="https://www.busqueda.com.uy/economia/los-mas-pobres-y-los-mas-ricos-son-los-que-destinan-mayor-parte-su-ingreso-pagar-impuestos-n5397439">Los más pobres y los más ricos son los que destinan mayor parte de su ingreso a pagar impuestos</a>, 2025.</li>
+<li>Cinve, <a href="https://cinve.org.uy/fundamentos-distributivos-del-rediseno-y-la-personalizacion-del-iva/">Fundamentos distributivos del rediseño y la personalización del IVA</a>, 2025.</li>
+<li>La Mañana, <a href="https://www.xn--lamaana-7za.uy/politica/el-impacto-del-gasto-tributario-en-uruguay-dejar-de-recaudar-para-beneficiar-o-impulsar-sectores">El impacto del gasto tributario en Uruguay</a>, 2024.</li>
+<li>El Observador, <a href="https://www.elobservador.com.uy/economia-y-empresas/exoneracion-fiscal-la-inversion-promovida-el-estado-crecio-65-2024-y-se-encamina-cambios-el-nuevo-gobierno-n6009621">Exoneración fiscal a la inversión promovida</a>, 2025.</li>
+<li>Presidencia, <a href="https://www.gub.uy/presidencia/comunicacion/noticias/censo-nacional-2023-contabilizo-3499451-habitantes-uruguay">Censo 2023: 3.499.451 habitantes</a>.</li>
+<li>Montevideo Portal, <a href="https://www.montevideo.com.uy/Noticias/Con-Artigas-en-podio--que-tanto-dinero-destinaron-intendencias-a-sueldos-e-inversiones--uc950384">Con Artigas en podio, ¿qué tanto dinero destinaron intendencias a sueldos e inversiones?</a>, enero de 2026, con datos de la OPP.</li>
+<li>El Acontecer, <a href="https://elacontecer.com.uy/politica/gasto-intendencias-salarios-obras-durazno/">Gasto en salarios y obras: cómo se ubica Durazno frente a otras intendencias</a>, 21/01/2026.</li>
+<li>Búsqueda, <a href="https://www.busqueda.com.uy/economia/intendencias-tuvieron-2023-su-mayor-deficit-presupuestal-conjunto-17-anos-canelones-explico-la-mitad-n5396439">Intendencias tuvieron en 2023 su mayor déficit presupuestal conjunto en 17 años</a>.</li>
+<li>Caras y Caretas, <a href="https://www.carasycaretas.com.uy/politica/solo-tres-intendencias-se-sostienen-su-recaudacion-n54035">Solo tres intendencias se sostienen con su recaudación</a>, 2022.</li>
+<li>INE, <a href="https://www5.ine.gub.uy/documents/CENSO%202023/Poblaci%C3%B3n%20estimada,%20crecimiento%20intercensal%20y%20estructura%20por%20sexo%20y%20edad.pdf">Censo 2023, población estimada por departamento</a>.</li>
+<li>ANCAP, <a href="https://www.ancap.com.uy/2239/1/inversion-publicidad.html">Inversión en publicidad (auspicios)</a>.</li>
+<li>Caras y Caretas, <a href="https://www.carasycaretas.com.uy/politica/publicidad-oficial-cifras-lacalle-pou-gasto-mas-que-tabare-vazquez-n85143">Publicidad oficial en cifras</a>, 11/06/2025, con datos de la OPP obtenidos por OBSERVACOM.</li>
+<li>gub.uy, <a href="https://www.gub.uy/tramites/declaracion-publicidad-oficial">Declaración de Publicidad Oficial</a> (Decreto 392/022).</li>
+<li>Que Sabes, <a href="https://quesabes.uy/request/gastos_de_publicidad_de_la_inten">Gastos de publicidad de la Intendencia de Canelones 2021-2025</a>.</li>
+<li>970 Universal, <a href="https://970universal.com/2019/08/01/la-intendencia-de-montevideo-gasta-1-millon-de-dolares-anuales-en-publicidad/">La Intendencia de Montevideo gasta 1 millón de dólares anuales en publicidad</a>, 2019.</li>
+<li>Mapa: trazados de departamentos del paquete @react-map/uruguay (licencia MIT, Shubham Singh).</li>
+</ol>
+</div>
+</section>
+<footer><div class="wrap">Datos consultados el 15 y 16 de diciembre de 2026. Gasto nacional: 2025. Intendencias: 2024, los últimos publicados. Montos en pesos uruguayos corrientes. Página de Estado Abierto; los cálculos propios están marcados como tales. "GC-BPS" es el Gobierno Central más el Banco de Previsión Social.</div></footer>
+
+<script>
+(()=>{
+const AR="https://www.comprasestatales.gub.uy/consultas/detalle/id/";
+const P={
+ c1:["Canelones","Compra directa 1732/2025","24/12/2025","i483180"],
+ c2:["Canelones","Compra directa 1025/2025","20/08/2025","i472671"],
+ m1:["Montevideo","Compra directa D181970/2025","dic. 2025","i482761"],
+ m2:["Montevideo","Compra directa D177932/2025","30/09/2025","i477184"],
+ m3:["Montevideo","Compra directa D180424/2025","05/12/2025","i481937"],
+ m4:["Montevideo","Compra directa D176506/2025","23/08/2025","i474511"],
+ m5:["Montevideo","Compra directa D179086/2025","14/11/2025","i480720"],
+ m6:["Montevideo","Compra directa D173291/2025","18/06/2025","i470015"],
+ m7:["Montevideo","Compra directa D172318/2025","27/05/2025","i467928"],
+ sa1:["Salto","Licitación abreviada 35918/2025","2025","i1290184"],
+ sa2:["Salto","Licitación pública 40816/2024","2024","1209547"],
+ py1:["Paysandú","Compra directa 328/2025","20/05/2025","1235307"],
+ py2:["Paysandú","Compra directa 40/2025","2025","1215333"],
+ rv1:["Rivera","Licitación pública 1/2025","2025","1220451"],
+ ar1:["Artigas","Licitación abreviada 11/2026","01/10/2026","1361017"],
+ ar2:["Artigas","Licitación abreviada 9/2026","2026","1354534"],
+ ar3:["Artigas","Licitación abreviada 5/2026","2026","1340508"],
+ cl1:["Cerro Largo","Licitación abreviada 39/2026","13/10/2026","1367612"],
+ co1:["Colonia","Compra directa 96699/2026","19/10/2026","1394300"],
+ du1:["Durazno","Licitación abreviada 73/2023","16/11/2023","1080161"],
+ fl1:["Flores","Licitación abreviada 15/2026","2026","1358257"],
+ fd1:["Florida","Licitación pública 2/2025","19/12/2025","1284316"],
+ lv1:["Lavalleja","Compra directa 4/2024","2024","1160797","Junta Departamental de Lavalleja"],
+ ma1:["Maldonado","Licitación abreviada 43/2026","2026","1366158"],
+ rn1:["Río Negro","Licitación abreviada 26/2026","2026","1375281"],
+ sj1:["San José","Licitación abreviada 18/2026","2026","1344828"],
+ so1:["Soriano","Licitación abreviada 1/2026","2026","1376712","Junta Departamental de Soriano"],
+ ta1:["Tacuarembó","Licitación abreviada 33/2026","2026","1373648"],
+ tt1:["Treinta y Tres","Licitación abreviada 41/2026","2026","1384292"]};
+const EM={A:"AGOSUR S A",B:"BARRACA JULIA S.A.",C:"BERRANA LTDA"};
+// [compra, artículo, cantidad, unidad, precio unitario, empresa, moneda]
+const IT=[];
+[["Plomada común",1,"A",295],["Juego de llaves combinadas en pulgadas",1,"B",871.41],["Pala de puntear",7,"A",125],["Pantalla facial para casco",1,"A",405],["Escobilla para césped",2,"C",395.08],["Hidrolavadora de alta presión",1,"B",9921.30],["Faja lumbar",4,"A",620],["Rastrillo de jardín",7,"A",95],["Pala de boleo con cabo",2,"B",329.42],["Atornilladora neumática",2,"B",4759.46],["Nivel automático láser",1,"A",2200],["Cortahierro chato de acero",3,"C",136.35],["Amoladora angular eléctrica",2,"B",2145.21],["Pala de corte recta",2,"A",400],["Cuchara de albañil",2,"A",140],["Pala pocera con cabo",2,"C",1481.97],["Pala pocera",4,"B",295.75],["Escalera articulada de aluminio",1,"A",4970],["Tenaza armador",4,"C",251.40],["Sierra circular de mano",1,"B",4357.49],["Mazo",2,"A",470],["Tijera de podar 580 mm",4,"A",295],["Disco de corte para hierro",5,"C",27.87],["Nivel de albañil 100 cm",1,"B",338.18],["Pinza alicate universal aislada",1,"A",755],["Taladro atornillador a batería",2,"B",1709.30],["Sopladora aspiradora",1,"A",6175],["Pico",2,"A",765],["Escobillón de monofilamento",2,"C",299.18],["Fratacho de PVC",2,"B",105.30],["Lente de protección UV",4,"A",81],["Machete",1,"B",297.33],["Serrucho universal",2,"B",291.15],["Barreta de uña",1,"A",425],["Hachuela",1,"C",369.16],["Grupo electrógeno",2,"B",42903.47],["Desmalezadora a nafta",4,"A",2950.81],["Rastrillo",2,"A",270],["Escalera de aluminio",1,"C",2350],["Azada",2,"B",427.70],["Juego de llaves Allen",2,"A",310],["Punta de albañil",3,"C",122.13],["Espátula de acero",2,"B",46.62],["Juego de destornilladores de impacto",1,"A",720],["Escuadra de metal",1,"A",210],["Martillo de carpintero",2,"C",178.11],["Rodillo de lana sintética",6,"B",66.56],["Pinza universal aislada",1,"A",155],["Electrodo para soldar (kg)",5,"B",297.99],["Carretilla de hierro con rueda maciza",4,"A",3670],["Tijera de podar",2,"A",580],["Hacha",2,"C",614.75],["Metro de madera",1,"B",513.80]]
+ .forEach(r=>IT.push(["c1",r[0],r[1],r[0].includes("(kg)")?"kg":"unidad",r[3],EM[r[2]],"$"]));
+[["Cable de red UTP categoría 6",30,"unidad",4300],["Módulo conector RJ45",300,"unidad",34.90],["Patchera",30,"unidad",1250],["Conector RJ9",100,"unidad",4.10],["Patch cord categoría 6, 3 pies",400,"unidad",31],["Cable multipar telefónico",100,"metro",405.82],["Patch cord categoría 6, 10 pies",400,"unidad",61],["Cable de red UTP categoría 6 exterior",3,"unidad",4945],["Conector RJ45",500,"unidad",3.90],["Bastidor plástico para módulos",500,"unidad",78],["Conector RJ11",200,"unidad",4],["Patch cord categoría 6, 7 pies",400,"unidad",45],["Cable telefónico plano",305,"metro",6]]
+ .forEach(r=>IT.push(["c2",r[0],r[1],r[2],r[3],"TECNOLYN S.A.","$"]));
+IT.push(["m1","Técnico electricista con firma autorizada",1,"servicio",108445,"Proveedor unipersonal","$"]);
+IT.push(["m2","Rulemán interior",2,"unidad",4057.38,"DEBRILUZ S A","$"],["m2","Rulemán exterior",2,"unidad",3147.54,"DEBRILUZ S A","$"]);
+IT.push(["m3","Honorarios por registro de marca",1,"servicio",16280,"CERVIERI MONSUAREZ S.A.","$"],["m3","Registro de marca",1,"servicio",5868,"CERVIERI MONSUAREZ S.A.","$"]);
+IT.push(["m4","Mantenimiento de apilador",1,"servicio",715.50,"FERNELS S A","US$"]);
+IT.push(["m5","Desmalezadora",1,"unidad",27562.90,"NELMAR S.A.S","$"]);
+IT.push(["m6","Encintado de patines de freno",1,"servicio",3946.50,"RODACAR INDUSTRIAL S A","$"],["m6","Rectificado de campanas de freno",1,"servicio",892.40,"RODACAR INDUSTRIAL S A","$"]);
+[["Tela gamuza",8,367.21],["Tela lino imperial",3,219.67],["Tela licra algodón",12,285.25],["Tela gabardina",6,252.46],["Tela organza",8,105.74],["Tela seda",12,219.67],["Tela pana",8,252.46],["Tela popelina",10,146.72]]
+ .forEach(r=>IT.push(["m7",r[0],r[1],"metro",r[2],"DALSITEX S.A.","$"]));
+const U="Proveedor unipersonal";
+const add=(k,rows,emp,cur)=>rows.forEach(r=>IT.push([k,r[0],r[1],r[2],r[3],r[4]||emp,cur||"$",r[5]]));
+add("sa1",[["Motoniveladora",1,"unidad",91000]],"RABABAT SAS","US$");
+add("sa2",[["Obra de acceso a Belén, total de la licitación",1,"obra",114454080,"","total publicado"]],"JOSE CUJO S A y TAFAROL S.A.");
+add("py1",[["Caño de PVC para saneamiento",400,"unidad",507.38,"MOISES B WULF S R L"],["Fleje",14,"unidad",980],["Hebilla para fleje",400,"unidad",6],["Cable de tierra",1000,"metro",25],["Cable forrado superplástico",1100,"metro",19],["Morseto (conector)",650,"unidad",56],["Interruptor diferencial bipolar",150,"unidad",980],["Llave termomagnética bipolar",150,"unidad",288],["Interruptor diferencial tetrapolar",6,"unidad",1380]],U);
+add("py2",[["Nuggets de pescado",160,"kg",193.58,"REFRIGERADOS S.A.S."],["Merluza",400,"kg",295,U],["Carne picada",750,"kg",310],["Suprema de pollo",200,"kg",280,U+" y DALVITEX S A"],["Bondiola",100,"kg",195,U+" y DALVITEX S A"],["Muslo de pollo",500,"kg",115],["Pollo entero",400,"kg",113.93,"DONEGAL S A"],["Cuadril",300,"kg",418],["Filete de nalga",500,"kg",416]],"DALVITEX S A");
+add("rv1",[["Obra de la Plaza San Martín, suma de sus 2 rubros",1,"obra",32389453.08]],"FLORES & MARTINEZ SRL");
+add("ar1",[["Cemento portland, bolsa de 25 kg",20000,"bolsa",182.28]],"CERAMICAS CASTRO S.A.");
+add("ar2",[["Minicargadora Bobcat S650",1,"unidad",51671],["Accesorios para la minicargadora",1,"lote",46755]],"SISLER S A","US$");
+add("ar3",[["Camioneta Toyota Hilux 4x2 doble cabina",5,"unidad",27435]],"AYAX S A","US$");
+add("cl1",[["Columna de alumbrado de 11 m",72,"unidad",13420,"CABLEX S A"],["Luminaria de alumbrado público",72,"unidad",3740,"CABLEX S A"],["Tablero de exterior",2,"unidad",79239.65,"CABLEX S A"],["Llave diferencial termomagnética bipolar",72,"unidad",112.40],["Cable forrado 3x2,5",1200,"metro",88.60],["Cable XLPE 5x10",100,"metro",768.60],["Cable XLPE 4x10",2000,"metro",392.10],["Morseto (conector)",216,"unidad",67],["Morseto (conector), otro modelo",8,"unidad",59.60],["Conector de resina tipo Y",72,"unidad",1632.60],["Cable de tierra",100,"unidad",407.10],["Jabalina de tierra",8,"unidad",752.80],["Caja para módulos",72,"unidad",275.20],["Interruptor horario",2,"unidad",338.90],["Caja para medidor",2,"unidad",2130,"SUDEL S.A."],["Caño de PVC",4,"unidad",336,"SUDEL S.A."],["Codo de PVC",4,"unidad",53,"SUDEL S.A."]],"FIERRO VIGNOLI S A FIVISA");
+add("co1",[["Guantes dieléctricos, 3 modelos",55,"par",2995],["Interruptor diferencial tetrapolar",30,"unidad",1435],["Cinta autovulcanizante",100,"rollo",90]],U);
+add("du1",[["Minicargadora",1,"unidad",50407]],"SISLER S.A.","US$");
+add("fl1",[["Motoniveladora",2,"unidad",90500]],"NANTIVES S.A.","US$");
+add("fd1",[["Camioneta Foton Tunland G7 4x2 doble cabina",15,"unidad",19750],["Camioneta Foton Tunland G7 4x4",1,"unidad",20950],["Camioneta KGM Torres híbrida",1,"unidad",27450]],"HOMERO DE LEON Y CIA S.A.","US$");
+add("lv1",[["Computadora pequeña",40,"unidad",15955]],"ABACUS S A");
+add("ma1",[["Obra de cordón cuneta",1,"obra",8445264]],"BURESIL S.A.");
+add("rn1",[["Moto de 200 cc",15,"unidad",4997]],"NANVEL S.A.","US$");
+add("sj1",[["Retroexcavadora JCB 3CX",1,"unidad",76500]],"TORNOMETAL S.A.","US$");
+add("so1",[["Minibús de 15 asientos",1,"unidad",53900]],"AUTOLIDER URUGUAY S A","US$");
+add("ta1",[["Desodorante ambiental",10000,"litro",20.49],["Hipoclorito",10000,"litro",20.49],["Detergente lavavajilla",7000,"litro",22.13],["Alcohol azul",2000,"litro",60,"SETARIL S.A."],["Papel higiénico de 500 m",1500,"unidad",72.95],["Insecticida",2000,"unidad",54.10],["Desodorante en aerosol",2000,"unidad",51.64],["Limpiador en crema",2000,"unidad",40,"SETARIL S.A."],["Trapo de piso",2500,"unidad",21.31],["Lustramuebles",1000,"unidad",53,"H RAFULS CAMOU S A"],["Papel higiénico de 30 m",10000,"unidad",4.10],["Jabón de glicerina",2000,"unidad",17.21],["Balde de 10 litros",500,"unidad",65.57],["Guantes de goma",3000,"par",32.50,"SETARIL S.A."],["Franela",2000,"unidad",14.75],["Jabón líquido para manos",1000,"litro",25,"DE NAVARRA S.R.L."],["Limpiavidrios",1000,"unidad",23.77],["Pastilla para inodoro",2000,"unidad",11.48]],U);
+add("tt1",[["Guirnalda de luces LED",420,"unidad",1440,"EL CABEZON S R L"],["Precinto plástico",20000,"unidad",0.20,"ALPHAMEDICALUY SAS"],["Cabo náutico",1500,"metro",7.40,"EL CABEZON S R L"],["Cable forrado 2x1",1000,"metro",19.20],["Cable gemelo",500,"metro",16.50]],"SUDEL S.A.");
+
+
+// Firmas: leídas en las actas de resolución publicadas en comprasestatales.gub.uy (20/12/2026).
+// n = nombre tal como figura, c = cargo tal como figura, r = resolución, x = por qué no hay nombre
+const FI={
+ c1:{n:"Joaquín Burgueño (Cr.)",c:"Director de Recursos Materiales, ordenador de gastos por delegación",r:"Expediente 2025-81-1020-03997"},
+ c2:{n:"Joaquín Burgueño (Cr.)",c:"Director de Recursos Materiales, ordenador de gastos por delegación",r:"Expediente 2025-81-1020-02479"},
+ m1:{n:"Graciela Villar",c:"Dirección del Departamento de Desarrollo Social",r:"Adjudicación D181970"},
+ m2:{n:"Federico Lluberas",c:"Gerencia de Mantenimiento de Flota",r:"Adjudicación D177932"},
+ m3:{n:"Camilo Benitez",c:"Dirección de Desarrollo Económico",r:"Adjudicación D180424"},
+ m4:{n:"Gabriel Velazco",c:"Gobierno Municipal, Municipio D (figura como «GOB.MUNIC 6 - D»)",r:"Adjudicación D176506"},
+ m5:{n:"Damian Salvetto",c:"Gobierno Municipal, Municipio C (figura como «GOB.MUNIC 3 - C»)",r:"Adjudicación D179086"},
+ m6:{n:"Federico Lluberas",c:"Gerencia de Mantenimiento de Flota",r:"Adjudicación D173291"},
+ m7:{n:"Debora Quiring",c:"Dirección del Departamento de Cultura",r:"Adjudicación D172318"},
+ sa1:{x:"Firma «por Dirección del Departamento de Hacienda y Administración». El nombre no se lee bien en la copia digital."},
+ sa2:{x:"Firman el Intendente y el Secretario General. Los nombres no se leen bien en la copia digital."},
+ rv1:{n:"Jose Mazzoni y Leandro Catelo (Dr.)",c:"Intendente Departamental y Secretario General (interino)",r:"Resolución 1332/25"},
+ co1:{n:"José Amaro",c:"Director de Departamento"},
+ du1:{x:"La resolución 12273/2023 tiene varias firmas pero no dice el cargo de cada una, así que no sabemos quién autorizó."},
+ ma1:{n:"Claudio Casella",c:"El acta dice «El Director General del Departamento de Hacienda»",r:"Resolución 09693/2026"},
+ rn1:{x:"El acta no abrió (error del sitio oficial)."},
+ ta1:{x:"El acta no abrió (error del sitio oficial)."}
+};
+const NOTXT="El acta es una imagen escaneada: todavía no pudimos leer quién firmó.";
+// Gastos observados por el Tribunal de Cuentas: [cantidad, miles de $] 2023 y 2024
+const TCR={"Artigas":[[732,376539],[2684,118763]],"Rivera":[null,[1,129690]],"Salto":[[4,38033],null],"Tacuarembó":[null,[78,865607]],"Cerro Largo":[[1448,758239],[1441,157993]],"Paysandú":[null,null],"Río Negro":[null,null],"Durazno":[[50,195372],null],"Treinta y Tres":[null,[2203,167515]],"Soriano":[[1294,193489],[2997,631341]],"Flores":[[1,61985],[3,115231]],"Florida":[[221,304902],[1292,587498]],"Lavalleja":[[188,52024],[3449,39394]],"Rocha":[[616,3482689],[2792,351087]],"Colonia":[[8,1761],[1,13325]],"San José":[null,null],"Canelones":[[1,36361],[75,580864]],"Maldonado":[[2753,2614093],[21,1175416]],"Montevideo":[[52,3688511],[440,1909445]]};
+const nf=(n,d)=>n.toLocaleString("es-UY",{maximumFractionDigits:d,minimumFractionDigits:d});
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ACTA="https://www.comprasestatales.gub.uy/Resoluciones/acta_";
+const L=[];
+for(const k in P){const p=P[k],its=IT.filter(r=>r[0]===k);
+ const tot=its.reduce((a,r)=>a+r[2]*r[4],0),cur=its[0]?its[0][6]:"$";
+ const emp=[...new Set(its.map(r=>r[5]))];
+ const top=[...its].sort((a,b)=>b[2]*b[4]-a[2]*a[4]);
+ const what=top.slice(0,2).map(r=>r[1]).join(", ")+(top.length>2?" y "+(top.length-2)+" artículos más":"");
+ L.push({k,dep:p[0],tipo:p[1],fecha:p[2],id:p[3],junta:p[4]||"",dir:/^Compra directa/.test(p[1]),tot,cur,emp,what,n:its.length,pub:its.some(r=>r[7]==="total publicado")})}
+L.sort((a,b)=>a.dep.localeCompare(b.dep,"es")||b.tot-a.tot);
+const money=(v,c)=>c+" "+nf(Math.round(v),0);
+const firma=x=>{const f=FI[x.k];if(!f)return '<span class="nd">'+NOTXT+'</span>';if(f.x)return '<span class="nd">'+esc(f.x)+'</span>';return '<b>'+esc(f.n)+'</b><small>'+esc(f.c)+(f.r?' · '+esc(f.r):'')+'</small>'};
+const badge=x=>x.dir?'<span class="badge bd-dir">Compra directa, sin licitación</span>':'<span class="badge bd-lic">'+esc(x.tipo.split(" ").slice(0,2).join(" "))+'</span>';
+const docs=x=>'<a href="'+AR+esc(x.id)+'">Ficha oficial</a> · <a href="'+ACTA+esc(x.id)+'.pdf">Resolución firmada (PDF)</a>';
+const amount=x=>money(x.tot,x.cur)+'<small>'+(x.pub?'total publicado':'sin impuestos')+'</small>';
+const card=x=>'<div class="compra"><div class="ch">'+badge(x)+'<span class="cd">'+esc(x.tipo)+' · '+esc(x.fecha)+'</span></div>'+
+ '<p class="cw">'+esc(x.what)+'</p>'+(x.junta?'<p class="note" style="margin:0">Compra de la '+esc(x.junta)+', no de la intendencia.</p>':'')+
+ '<div class="cg"><div><small>A quién</small>'+x.emp.map(esc).join(", ")+'</div><div><small>Cuánto</small>'+amount(x)+'</div><div><small>Quién firmó</small>'+firma(x)+'</div></div>'+
+ '<p class="src" style="margin:6px 0 0">'+docs(x)+'</p></div>';
+window.EA={TCR,L,cards:dep=>{const c=L.filter(x=>x.dep===dep);
+ return '<h4 class="ph">Compras que revisamos ('+c.length+')</h4>'+(c.length?c.map(card).join(""):'<p class="nd">Todavía no encontramos compras de esta intendencia en el buscador oficial.</p>')},
+ tcrRow:dep=>{const t=TCR[dep]||[null,null],f=v=>v?nf(v[0],0)+' gastos por $ '+nf(v[1]/1000,v[1]<100000?1:0)+' millones':null;return [f(t[0]),f(t[1])]},
+ row:x=>'<tr><td>'+esc(x.dep)+'</td><td>'+esc(x.what)+'</td><td>'+x.emp.map(esc).join(", ")+'</td><td class="r">'+amount(x)+'</td><td>'+badge(x)+'</td><td>'+firma(x)+'</td><td>'+docs(x)+'</td></tr>'};
+
+})();
+</script>
+<script>
+{
+const C=['#c8371e','#e8836b','#1f1b17','#7a736b','#d9a441','#3f7d6e','#a9a29a'];
+const gasto=[
+['Jubilaciones y pensiones',10.0,'Lo que pagan el BPS y el Estado a jubilados y pensionistas.'],
+['Transferencias',8.7,'Del BPS y del Gobierno Central: cuota de salud del FONASA a las mutualistas, asignaciones familiares, seguro de paro y aportes a otros organismos y programas.'],
+['Sueldos públicos',5.0,'Remuneraciones de los funcionarios del Gobierno Central.'],
+['Funcionamiento',3.9,'Compras, servicios, alquileres e insumos.'],
+['Intereses de la deuda',2.4,'Lo que se paga por la plata pedida prestada.'],
+['Obras e inversiones',1.5,'Rutas, edificios y equipamiento.']];
+const IC=['jub','prest','sueldo','func','int','obra'];
+const totG=gasto.reduce((a,x)=>a+x[1],0);
+const fmt=n=>Math.round(n).toLocaleString('es-UY');
+const pct=(n,t)=>(n/t*100).toLocaleString('es-UY',{maximumFractionDigits:1});
+// grid of 100
+let counts=gasto.map(g=>g[1]/totG*100), base=counts.map(Math.floor), rem=100-base.reduce((a,b)=>a+b,0);
+counts.map((c,i)=>[c-Math.floor(c),i]).sort((a,b)=>b[0]-a[0]).slice(0,rem).forEach(([,i])=>base[i]++);
+document.getElementById('g100').innerHTML=base.map((n,i)=>'<span style="background:'+C[i]+'"></span>'.repeat(n)).join('');
+document.getElementById('legend').innerHTML=gasto.map((g,i)=>`<div class="lg"><i class="ic" style="background:${C[i]}"><svg><use href="#i-${IC[i]}"/></svg></i><div>${g[0]}<small>${g[2]}</small></div><div style="text-align:end"><b>$${base[i]}</b><small>${g[1].toLocaleString('es-UY',{minimumFractionDigits:1})}% del PIB</small></div></div>`).join('');
+const pop=3499451,PIB=3472227e6;
+document.getElementById('figs').innerHTML=[
+['$'+fmt(PIB*totG/100/pop/12),'gasto público por habitante, por mes (estimación propia)'],
+['$'+fmt(PIB*27.7/100/pop/12),'recaudación por habitante, por mes (estimación propia)'],
+['3,7% del PIB','faltó en 2025 (déficit oficial), comparado con todo lo que produce el país'],
+['31,5% del PIB','es lo que gastaron el Gobierno Central y el BPS en 2025, comparado con todo lo que produce el país']].map(f=>`<div class="fig"><b>${f[0]}</b><span>${f[1]}</span></div>`).join('');
+const bars=(id,rows,tot,color)=>{const mx=Math.max(...rows.map(r=>r[1]));document.getElementById(id).innerHTML=rows.map((r,i)=>`<div class="bar"><div>${r[0]}</div><div class="tr"><div style="width:${r[1]/mx*100}%;background:${r[2]||color||C[i%C.length]}"></div></div><div class="n">${pct(r[1],tot)}%<small>$${fmt(r[1])} M</small></div></div>`).join('')};
+const ing=[['Impuestos de la DGI',16.5,'#c8371e'],['Aportes al BPS',7.8,'#e8836b'],['Otros ingresos (incluye aportes de empresas públicas)',2.3,'#7a736b'],['Comercio exterior',1.1,'#d9a441'],['Deuda (déficit)',3.7,'#1f1b17']];
+bars('ing',ing,31.4);
+document.querySelectorAll('#ing .n').forEach((n,i)=>{n.innerHTML=pct(ing[i][1],31.4)+'%<small>'+ing[i][1].toLocaleString('es-UY',{minimumFractionDigits:1})+'% del PIB</small>'});
+const dgi=[['IVA',337530],['IRPF (trabajo y capital)',126032],['IRAE (empresas)',89299],['IMESI',60047],['Patrimonio',32298],['Otros',24074],['IASS (jubilados)',15351],['IRNR (no residentes)',13734]];
+bars('dgi',dgi,698365,'#c8371e');
+const info=[['IVA','Todos, al comprar. Tasa básica 22%, mínima 10%.'],['IRPF del trabajo','Asalariados e independientes que ganan por encima del mínimo no imponible.'],['IRAE','Empresas, sobre sus ganancias (25%).'],['IMESI','Al comprar combustibles, tabaco, alcohol, autos y otros bienes.'],['Patrimonio','Empresas y personas con patrimonio alto.'],['IRPF del capital','Quien cobra alquileres, intereses o dividendos.'],['IASS','Jubilados y pensionistas por encima del mínimo.'],['IRNR','Personas y empresas del exterior con ingresos en Uruguay.']];
+document.getElementById('taxinfo').innerHTML=info.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td></tr>`).join('');
+const areas=[['Seguridad social',175281.5],['Educación',161094.3],['Servicios públicos generales',155545.5],['Administración financiera',120634.6],['Salud',77444.1],['Seguridad pública',49384.7],['Protección social',39489.8],['Infraestructura y transporte',31767.9],['A intendencias',27855.7],['Defensa',26904.5],['Justicia',13769.2],['Desarrollo productivo',13220.9],['Vivienda',13072.9],['Cultura y deporte',5590.1],['Registros e información',4213.6],['Ciencia y tecnología',3433.7],['Trabajo y empleo',3143.0],['Regulación y control',1733.9],['Medio ambiente',1690.9],['Energía',1005.2]];
+bars('ar',areas,926276.1,'#c8371e');
+const gt=[['Promoción de inversiones (IRAE)',17552.7,'#c8371e'],['IVA exento en cuotas FONASA',14980.7,'#7a736b'],['Rebaja de IVA con tarjeta de débito',5275.9,'#7a736b'],['Empresas en monotributo (IRAE)',3940.5,'#c8371e'],['IVA rebajado en servicios de salud',3906.1,'#7a736b'],['Deducción 30% IRPF independientes',3663.0,'#7a736b'],['IVA vivienda social',2545.5,'#d9a441'],['IRPF de empleados de zonas francas',2039.6,'#c8371e'],['Patrimonio agropecuario (IP)',1175.9,'#c8371e']];
+bars('gt',gt,187452.3);
+document.querySelectorAll('#gt .n').forEach((n,i)=>{n.innerHTML=`$${fmt(gt[i][1])} M<small>${pct(gt[i][1],187452.3)}% del total</small>`});
+const $=id=>document.getElementById(id);
+const calc=()=>{const c=+$('consumo').value||0,t=+$('tasa').value,ir=+$('irpf').value||0,b=+$('bps').value||0;$('tasav').textContent=t;const m=c*t/100+ir+b;$('tot').textContent='$'+fmt(m)+' por mes';$('tot2').textContent='$'+fmt(m*12)+' por año, de los cuales $'+fmt(c*t/100)+' por mes son impuestos al consumo';const mx=Math.max(...gasto.map(g=>g[1]));$('mine').innerHTML=gasto.map((g,i)=>`<div class="bar"><div>${g[0]}</div><div class="tr"><div style="width:${g[1]/mx*100}%;background:${C[i]}"></div></div><div class="n">$${fmt((m-b)*g[1]/totG+(i<2?b*g[1]/(gasto[0][1]+gasto[1][1]):0))}<small>por mes</small></div></div>`).join('');const avg=PIB*27.7/100/pop/12;$('cmp').textContent='El promedio por habitante es $'+fmt(avg)+' por mes, pero incluye lo que pagan las empresas. Además, por cada $100 que pagás, el Estado gastó unos $114: el resto fue deuda. Tus aportes al BPS se reparten solo entre jubilaciones y transferencias, porque van ahí.'};
+['consumo','tasa','irpf','bps'].forEach(id=>$(id).addEventListener('input',calc));
+$('f').addEventListener('submit',e=>e.preventDefault());
+calc();
+}
+
+{
+const D={"Montevideo":{"g":34751.6,"sm":16000,"s":46,"sa":1,"si":3423,"r":-9,"f":61,"p":1302954},"Maldonado":{"g":14370.6,"si":13513,"r":-20,"p":212951},"Canelones":{"g":13583.5,"r":-33.4,"f":72,"sirank":15,"p":608956},"Río Negro":{"g":2067.5,"si":18365,"f":291,"p":57334},"Treinta y Tres":{"g":1923.9,"f":263,"p":47706},"Flores":{"g":1410.1,"s":52.0,"f":335,"p":26271},"Artigas":{"g":2140,"ga":1,"s":56.2,"si":6867,"f":213,"p":77487},"Lavalleja":{"g":2200,"ga":1,"s":54.0,"si":4663,"f":237,"a":"$ 200.000 (Semana de Lavalleja)","p":59175},"Paysandú":{"s":32.5,"r":2.6,"a":"US$ 10.000 a la Agencia de Desarrollo de Paysandú (Semana de la Cerveza)","p":121843},"San José":{"s":30.1,"p":119714},"Rocha":{"s":29.4,"si":19441,"f":235,"p":80707},"Tacuarembó":{"r":7.9,"a":"$ 139.000 (Patria Gaucha)","p":96013},"Florida":{"r":1.5,"a":"$ 400.000 (Festival de la Independencia y Bicentenario)","p":70325},"Rivera":{"f":98,"a":"US$ 100.000 (Autódromo Eduardo P. Cabrera)","p":109300},"Durazno":{"a":"US$ 10.000 (50º Festival de Folklore)","p":62011},"Cerro Largo":{"p":91025},"Colonia":{"p":135797},"Salto":{"p":136197},"Soriano":{"p":83685}}, PATHS={"Río Negro":"M234.16,406.05L230.85,405.85L227.19,404.97L222.46,402.07L214.26,398.28L212.01,397.7L210.36,397.54L209.6,397.82L208.08,398.67L205.25,400.79L203.75,401.64L202.92,402L200.97,402.36L191.45,402.49L190.05,402.79L188.45,403.57L178.65,410.71L177.52,411.22L176.06,411.66L173.36,412.09L171.86,411.93L170.44,411.48L167.22,410.03L165.93,409.92L164.87,410.09L162.58,411.43L160,412.35L156.1,413.02L154.67,412.94L149.29,412.01L147.3,411.91L145.79,412.05L145.01,412.46L143.67,413.55L142.47,414.81L142,415.44L140.61,416.76L139.91,417.15L136.37,418.28L135.53,418.64L134.87,419.19L134.31,419.87L133.59,421.3L133.44,421.66L133.39,421.78L132.41,424.33L131.96,425.16L130.89,426.57L130.27,427.22L128.81,428.24L102.75,432.17L102.07,432.74L101.59,433.5L101.19,434.37L100.95,435.42L100.42,439L99.71,439.97L98.65,440.96L96.4,442.01L95.04,442.14L93.93,441.91L93.14,441.44L80,440.08L78.17,439.67L76.68,438.64L73.55,437.74L69.99,437.35L68.19,436.93L67.01,436.41L66.59,435.86L66.4,435.49L65.47,432.41L64.67,430.85L64.17,430.14L63.53,429.56L60.26,427.77L59.54,427.25L58.87,426.67L54.81,421.85L54.79,421.82L54.3,421.25L53.62,420.67L52.64,420.04L50.97,419.33L49.7,419.1L42.04,419.55L37.66,420.36L37.64,420.37L39.79,429.82L40.99,432.63L42.77,435.17L44.42,447.6L45.69,452.19L44.58,453.52L45.7,456.62L45.98,460.68L45.69,468.72L45.93,472.45L46.74,475.72L48.28,478.68L54.77,485.57L57.78,489.84L59.08,495.19L57.98,502.35L55.75,509.09L55.05,512.31L54.8,516.45L53.79,519.47L51.33,522.7L45.69,527.99L40.19,530.73L33.75,531.28L19.82,530.43L13.65,532.74L11.32,538.48L11.46,546.06L13.98,561.61L13.75,565.73L12.18,569.32L6.78,574.69L4.48,577.56L3.52,580.84L4.48,584.38L7.63,587.04L7.66,587.03L21.98,578.52L30.05,567.89L32.82,566.14L39.99,566.14L44.26,566.87L45.95,566.08L46.64,563.03L46.71,556.26L47.15,554.45L48.77,552.84L53.81,550.12L55.58,551.21L58.13,553.67L58.92,553.79L60.47,555.12L61.67,553.58L62.28,550.62L62.09,547.67L61.67,547.38L59.76,545.54L58.91,544.52L58.87,543.13L58.98,541.55L58.92,540.33L57.31,536.77L57.37,535.52L58.92,534.21L61.36,533.55L63.51,534.06L65.7,534.9L68.24,535.21L71.59,534.41L72.22,532.9L71.9,530.72L72.42,527.99L73.92,526.53L78.38,525.38L80.62,524.43L82.74,522.49L84.3,520.49L86.06,518.89L88.81,518.11L91.41,518.52L95.61,521.06L97.93,521.88L99.76,521.83L102.9,520.89L104.68,520.66L106.34,521.05L108.53,522.71L113.02,523.82L118.77,526.17L121.67,525.54L122.78,524.13L124.27,520.24L125.29,519.44L130.3,518.06L131.44,517.55L134.34,515.51L137.52,514.79L140.87,515.3L147.45,518.78L148.83,519.91L149.4,521.27L149.41,523.27L149.63,525.48L150.39,527.25L152.01,527.99L153.74,527.52L156.82,525.23L158.61,524.43L160.28,524.31L161.83,524.57L167.95,526.64L170.59,528.05L172.38,530.21L174.04,537.26L176.32,536.62L178.77,533.96L180.31,531.66L181.19,536.42L182.01,538.33L183.79,539.11L185.45,538.81L192.18,535.82L195.93,533.48L197.25,532.99L197.25,531.93L196.42,526.56L196.78,524.43L193.52,523.1L192.09,523.79L190.53,523.66L189.46,522.63L189.52,520.66L190.29,519.87L192.91,519.47L194.08,518.77L196.03,516.68L198.54,514.51L201.26,512.8L203.85,512.11L206.62,512.69L212.74,515.3L215.67,515.88L219.08,515.88L220.94,515.52L220.95,514.27L218.79,511.56L218.53,509.82L221.05,509.2L224.35,509.01L226.47,508.56L226.34,507.73L225.73,506.34L225.76,504.83L227.5,503.56L229.05,503.62L230.32,504.5L231.34,505.52L232.15,506L234.62,508.24L236.07,508.7L236.71,506.67L235.97,503.33L235.88,501.54L236.71,499.91L239.28,499.19L242.1,499.69L244.03,499.08L243.97,496.24L243.95,495.04L245.62,491.15L246.94,489.74L248.97,487.83L251.6,486.65L256.04,486.49L259,485.15L260.7,482.96L263.42,482.03L266.28,482.96L267.6,477.63L270.2,472.31L271.69,466.33L271.32,462.79L271.32,460.58L271.88,457.27L273.37,454.61L276.35,451.07L276.97,448.45L281.7,428.59L282.39,420.47L277.59,417.92L275.56,416.55L267.32,409.58L265.73,408.62L257.51,406.07L254.92,405.73L253.86,405.79L252.01,406.24L250.54,406.34L248.58,406.18L242.76,405.08L241.17,404.97L237.41,405.85L234.16,406.05z","Paysandú":"M207.43,299.44L206.09,299.43L204.15,298.86L191.48,297.31L189.74,296.84L184.2,292.54L182.57,291.68L170.68,288.24L167.29,286.59L165.26,284.95L164.15,283.66L160.87,278.56L160.16,277.83L158.6,277.21L155.84,276.55L151.6,276.4L147.97,275.89L144.39,274.49L142.79,273.57L137.74,269.98L127.03,264.43L104.96,259.59L103.88,259.18L103.12,258.74L102.43,258.19L101.88,257.52L101.45,256.76L101.12,255.95L99.21,249.75L98.78,248.99L98.25,248.34L96.95,247.18L87.03,241.56L83.08,240.04L81.53,239.77L80.35,239.8L74.8,241.21L74.11,241.65L73.62,242.31L73.46,243.24L73.3,244.92L73.27,245.02L73.09,245.15L72.32,245.27L70.65,245.33L68.05,244.64L65.69,244.34L63.44,244.97L60.99,246.23L60.5,246.49L64.35,249.48L68.32,254.5L69.41,262.36L68.05,270.11L59.02,297.32L57.46,299.85L53.83,301.31L46.73,302.73L43.43,304.17L41.06,305.94L36.95,310.63L35.96,314.27L37.81,317.83L42.53,323.23L44,328.77L44.56,336.31L44.11,344.28L42.53,351.12L39.23,356.59L38.37,360.21L40.07,363.97L50.32,377.74L51.87,382.91L51.11,388.3L41.61,402.17L37.86,410.07L36.4,412L36.34,412.41L36.34,412.42L36.74,416.45L37.64,420.37L37.66,420.36L42.04,419.55L49.7,419.1L50.97,419.33L52.64,420.04L53.62,420.67L54.3,421.25L54.79,421.82L54.81,421.85L58.87,426.67L59.54,427.25L60.26,427.77L63.53,429.56L64.17,430.14L64.67,430.85L65.47,432.41L66.4,435.49L66.59,435.86L67.01,436.41L68.19,436.93L69.99,437.35L73.55,437.74L76.68,438.64L78.17,439.67L80,440.08L93.14,441.44L93.93,441.91L95.04,442.14L96.4,442.01L98.65,440.96L99.71,439.97L100.42,439L100.95,435.42L101.19,434.37L101.59,433.5L102.07,432.74L102.75,432.17L128.81,428.24L130.27,427.22L130.89,426.57L131.96,425.16L132.41,424.33L133.39,421.78L133.44,421.66L133.59,421.3L134.31,419.87L134.87,419.19L135.53,418.64L136.37,418.28L139.91,417.15L140.61,416.76L142,415.44L142.47,414.81L143.67,413.55L145.01,412.46L145.79,412.05L147.3,411.91L149.29,412.01L154.67,412.94L156.1,413.02L160,412.35L162.58,411.43L164.87,410.09L165.93,409.92L167.22,410.03L170.44,411.48L171.86,411.93L173.36,412.09L176.06,411.66L177.52,411.22L178.65,410.71L188.45,403.57L190.05,402.79L191.45,402.49L200.97,402.36L202.92,402L203.75,401.64L205.25,400.79L208.08,398.67L209.6,397.82L210.36,397.54L212.01,397.7L214.26,398.28L222.46,402.07L227.19,404.97L230.85,405.85L234.16,406.05L237.41,405.85L241.17,404.97L242.76,405.08L248.58,406.18L250.54,406.34L252.01,406.24L253.86,405.79L254.92,405.73L257.51,406.07L265.73,408.62L267.32,409.58L275.56,416.55L277.59,417.92L282.39,420.47L290.4,396.32L292.91,392.43L297.34,388.35L302.91,384.25L307.94,379.53L312.47,374.21L313.57,371.09L317.89,351.4L318.6,349.32L320.32,346.18L321.09,344.4L322.09,340.7L322.72,333.2L322.73,333.17L322.82,331.95L322.76,324.42L323.11,322.63L323.6,321.38L324.27,320.83L325.03,320.39L326.62,319.83L327.9,319.61L328.55,319.39L329.09,318.87L329.45,317.99L329.55,316.73L329.24,315.62L328.68,314.55L325.1,310.07L324.66,308.99L324.3,307.59L324.14,303.44L324.37,299.6L324.32,298.45L323.68,296.71L322.96,295.16L318.05,289.23L310.14,291.31L307.89,293.01L307.6,294.01L306.78,295.5L305.46,297.29L300.88,302.2L299.94,303.53L299.52,305.51L299.23,306.35L298.48,307.84L297.75,308.64L296.93,309.27L294.94,309.93L292.48,310.37L290.85,310.41L289.89,310.31L279.25,307.06L271.52,306.78L270.48,306.62L268.57,306L260.99,301.16L259.75,300.8L258.1,300.56L251.83,300.51L250.8,300.32L249.88,299.98L246.95,297.99L245.88,297.47L244.45,297.03L241.91,296.65L240.11,296.65L227.14,299.49L225.42,299.55L222.32,298.8L215.73,296.27L214.59,296.3L213.66,296.62L213.01,297.18L212.09,297.83L210.94,298.46L208.87,299.21L207.43,299.44z","Flores":"M212.08,543.96L210.44,543.55L204.31,540.03L197.25,532.99L195.2,538.64L194.22,540.28L183.51,554L181.55,555.7L165.82,574.55L164.18,577.44L164.12,579.07L164.28,580.24L164.62,581.2L165.08,581.94L165.67,582.61L169.51,585.17L170.18,585.75L170.76,586.42L171.21,587.19L171.58,588L173.27,595.71L173.57,596.6L173.97,597.38L176.41,600.58L176.44,600.66L176.46,600.68L176.64,601.17L176.97,603.47L177.05,605.59L177.24,606.98L177.56,608.06L178.05,608.81L178.62,609.48L179.24,610.09L182.32,614.35L183.63,615.55L185.12,616.58L186.02,616.96L190.16,618.06L191.04,618.58L191.77,619.26L192.25,620.44L192.24,621.52L191.98,622.47L191.66,623.33L191.26,624.14L190.93,625.09L190.67,626.12L188.41,643.79L188.36,646.06L188.52,646.64L188.76,647.29L195.02,658.11L196.8,662.37L197.07,663.39L197.49,666.05L198.09,668.15L198.47,669.19L198.83,670.44L199.49,674.98L200.05,676.82L200.38,677.68L200.81,678.47L203.45,682.1L204.65,684.11L211.07,684.48L232.74,688.7L234.45,688.53L236.52,688.02L240.22,686.56L241.97,685.66L243.19,684.85L249.42,677.24L251.92,675.08L252.35,674.78L252.99,674.46L263.27,671.87L266.71,670.49L269.79,668.67L275.86,663.64L280.48,664.77L296.89,673.16L298.71,671.65L299.97,670.33L300.5,669.61L300.98,668.81L301.39,667.96L301.73,667L302.02,665.97L302.19,664.8L303.02,647.98L302.69,646.37L302.04,644.46L299.45,639.36L297.21,635.93L288.67,604.56L286.35,599.82L283.49,596.44L282.5,594.32L282.35,593.32L282.09,588.98L281.94,587.98L281.44,586.31L280.98,585.3L280.16,584.03L279.17,582.89L278.5,581.94L269.23,571.72L266.26,566.23L265.73,565.55L264.13,564.55L255.82,561.28L250.84,560.06L244.99,559.78L243.67,559.34L242.31,558.61L240.48,556.89L239.67,555.68L239.22,554.5L238.78,551.43L238.19,549.65L237.34,548.1L236.22,546.75L235.54,546.18L233.81,545.46L225.16,543.41L220.19,542.8L212.08,543.96z","Artigas":"M223.13,0L220.12,0.11L214.62,1.15L213.57,1.54L210.63,3.08L209.03,3.06L206.23,1.72L204.75,1.59L200.97,4.21L196.88,9.21L193.69,14.82L192.57,19.25L191.74,24.7L188.76,29.6L184.43,33.05L179.56,34.09L178.81,33.59L176.95,31.54L175.76,30.93L174.89,31.38L173.03,33.64L171.85,34.09L169.67,33.21L168.06,31.74L166.18,30.5L163.25,30.37L161.33,31.29L157.92,34.36L156.44,35.09L154.1,34.5L151.86,30.98L149.86,29.94L146.25,30.01L139.68,31.2L135.93,30.8L131.21,27.66L128.31,18.59L124.58,14.93L121.24,15.04L119.97,16.69L120.64,20.51L122.77,27.97L121.67,34.74L118.43,40.3L88.9,67.46L84.78,72.6L82.88,78.86L83.48,85.67L86.85,92.42L89.06,95.79L92.41,103.07L93.66,106.96L95.04,113.12L96.06,117.65L96.43,120.82L96.44,120.81L100.03,115.44L100.81,114.77L101.85,114.04L103.35,113.98L107.46,114.44L109.09,114.98L111.15,116.19L120.87,123.52L123.4,125.83L124.51,127.1L127,130.57L127.74,131.37L128.72,132.22L130.52,133.37L131.92,133.86L133.24,134.11L138.54,134.09L141.61,134.52L143.22,134.97L144.44,135.48L146.89,137.37L147.8,138.27L152.73,141.79L172.59,152.4L179.74,154.72L180.9,155.42L183.14,157.29L183.21,157.34L190.11,164.25L192.97,166.28L196.59,168.2L205.61,170.91L207.11,171.05L208.1,170.89L208.98,170.62L209.78,170.26L213.84,167.15L215.28,166.36L216.27,165.98L226.14,164.74L229.74,164.95L246.75,168.05L248.89,168.15L252.44,167.15L259.65,166.45L261.51,166.01L263.15,165.34L264.52,164.6L273.32,157.22L274.72,156.34L276.43,155.75L281.44,155.09L283.2,154.53L283.95,154.08L284.59,153.54L286.73,150.84L287.38,150.28L288.87,149.39L292.24,147.99L292.91,147.61L294.21,146.52L294.75,145.82L295.63,144.23L296.73,141.62L297.59,140.01L298.11,139.31L298.7,138.67L299.76,138.14L301.24,137.79L303.96,137.52L305.46,137.73L306.65,138.02L314.98,141.09L338.79,146.33L339.78,146.71L342.23,148.22L345.31,150.9L346.38,152.24L348.63,155.89L350.35,157.94L354.18,161.24L355.29,162.49L356.8,164.58L357.99,165.79L363.58,170.16L363.72,170.27L362.95,169.02L362.92,165.24L363.82,157.24L363.95,145.78L364.57,141.99L367.19,137.24L367.93,132.06L366.98,126.82L364.57,122L354.75,113.99L352.49,111.16L347.52,101.43L346.53,99.97L345.23,98.72L342.33,96.83L340.66,95.41L340,93.72L339.61,91.88L338.75,89.97L334.02,84.28L331.02,81.4L326.09,78.92L317.31,71.47L310.4,67.56L308.39,65.8L306.22,62.87L302.59,56.72L300.1,54.15L292.11,49.03L289.6,46.71L287.73,45.2L282.18,38.81L280.85,36.64L280.04,35.67L278.42,34.65L276.95,34.45L275.52,34.48L273.99,34.09L271.6,32.58L271.43,31.45L271.91,29.64L271.41,26.12L270.03,23.77L267.77,21.58L265.24,19.84L260.58,17.6L251.25,11.18L249.81,9.37L247.03,4.68L241.61,0.9L235.92,1.06L230.35,2.02L223.13,0z","San José":"M296.89,673.16L280.48,664.77L275.86,663.64L269.79,668.67L266.71,670.49L263.27,671.87L252.99,674.46L252.35,674.78L251.92,675.08L249.42,677.24L243.19,684.85L241.97,685.66L240.22,686.56L236.52,688.02L234.45,688.53L232.74,688.7L211.07,684.48L204.65,684.11L206.66,688.53L207.91,693.93L208.59,695.51L209.3,696.6L210.06,697.11L212.6,698.42L213.67,699.23L218.56,705.05L224.1,713.88L224.94,715.79L225.04,716.98L225.02,717.53L224.83,718.04L224.53,718.5L223.49,719.77L216.83,725.21L216.16,725.64L215.05,726.2L208.64,728.06L206.26,729.36L202.67,731.96L201.98,732.89L201.4,734.23L200.79,736.62L200.72,738.11L200.9,739.31L201.3,740.14L201.76,740.91L204.72,744.44L205.32,745.46L205.24,746.72L204.14,750.48L203.4,751.9L202.5,752.99L201.66,754.93L201.48,756.93L201.62,760.44L201.42,762.16L201,763.39L200.42,764.08L191.2,772.1L193.52,772.59L198.31,774.78L201.02,777.12L203.84,780.35L204.76,781.18L206.95,782.7L207.93,783.96L207.7,786.45L209.9,788.46L213.94,791L216.7,793.18L219.82,796.27L223.38,800.35L228.35,803.96L230.68,806.19L232.7,810.67L235.22,812.51L247.01,817.68L259.27,819.24L269.34,822.08L272.02,823.9L274.65,825.15L280.26,828.71L282.59,829.83L285.01,830.18L288.23,827.96L293.53,827.72L299.03,828.59L306.93,831.8L309.87,833.05L311.6,835.02L312.44,834.17L312.87,833.5L313.13,831.98L313.15,830.66L311.66,824.18L310.58,822.37L308.3,819.64L302.91,814.9L298.06,812.04L297.36,811.47L296.85,810.52L296.55,809.2L296.33,804.2L295.5,799.12L295.68,797.88L296.15,796.65L297.23,795.26L298.21,794.57L300.01,793.69L300.73,793.2L301.38,792.61L301.94,791.9L302.93,790.3L304.05,788.89L306.58,786.45L306.92,785.31L306.91,783.85L306.2,781.38L305.65,780.13L305.14,779.24L305.03,778.45L305.05,777.12L306.02,772.76L306.09,769.33L304.97,767L304.22,765.9L295.96,756.93L295.61,756.05L295.63,754.9L296.25,753.35L296.96,752.43L297.77,751.86L300.66,750.29L301.31,749.72L301.86,749.01L302.29,748.16L302.61,746.44L303.27,734.44L303.1,732.69L302.38,729.98L299.63,723L299.38,722.06L299.35,720.96L299.73,719.58L300.17,718.54L303.43,712.77L303.78,711.82L304.01,710.3L304.1,708.31L303.48,700.84L298.94,679.06L296.89,673.16z","Colonia":"M69.93,666.4L68.39,666.19L67.22,665.88L66.56,665.52L66.15,665.22L65.6,664.74L65.11,664.1L64.22,662.56L63.87,661.7L63.3,659.9L62.57,658.22L62.15,657.46L61.21,656.22L60.42,655.39L43.5,651.01L40.91,650.7L38.51,651.42L24.51,661.16L11,666.84L8.9,667.45L4.12,668.31L4.03,668.32L4.02,668.32L4.86,673.14L5.96,676.84L8.04,680.33L10.5,682.55L16.14,685.98L18.88,688.36L31.58,706.88L33.31,710.72L35.05,717.53L36.93,719.67L40.99,720.5L44.47,720.7L48.45,721.44L52.16,723.01L54.8,725.57L57.14,731.5L58.88,734.28L63.81,736.66L74.94,749.94L77.93,754.92L81.7,759.03L81.32,766.33L84.04,770.73L88.24,772.04L89.5,774.78L88.04,776.23L92.96,776.99L97.35,776.46L101.72,776.84L105.56,774.48L108.29,774.85L116.69,771.59L122.71,768.87L127.08,767.96L130.91,768.15L135.64,773.08L140.93,770.71L145.13,768.7L148.96,769.06L150.78,771.43L154.61,769.06L161.54,768.86L164.28,771.23L172.5,770.66L185.84,770.98L191.2,772.1L200.42,764.08L201,763.39L201.42,762.16L201.62,760.44L201.48,756.93L201.66,754.93L202.5,752.99L203.4,751.9L204.14,750.48L205.24,746.72L205.32,745.46L204.72,744.44L201.76,740.91L201.3,740.14L200.9,739.31L200.72,738.11L200.79,736.62L201.4,734.23L201.98,732.89L202.67,731.96L206.26,729.36L208.64,728.06L215.05,726.2L216.16,725.64L216.83,725.21L223.49,719.77L224.53,718.5L224.83,718.04L225.02,717.53L225.04,716.98L224.94,715.79L224.1,713.88L218.56,705.05L213.67,699.23L212.6,698.42L210.06,697.11L209.3,696.6L208.59,695.51L207.91,693.93L206.66,688.53L204.65,684.11L189.02,681.65L176.62,681.66L172.38,681.1L171.56,680.65L168.73,678.44L166.17,676.01L163.34,674.3L160.11,672.79L157.35,672.02L131.5,679.08L122.43,679.97L118.21,679.62L97.74,672.52L96.28,671.46L95.57,670.78L94.6,669.55L94.8,669.77L94.55,669.44L94.25,668.94L93.44,668.14L92.36,667.31L90.32,666.26L88.81,665.84L77.08,665.47L72.6,666.28L69.93,666.4z","Rocha":"M739.45,634.88L735.23,627.49L735.66,611.39L739.08,581.74L735.76,554.77L735.65,541.54L738.08,533.33L737.98,533.35L723.76,536.68L712.85,541.39L700.91,544.86L700.07,545.6L698.49,547.53L697.77,549.6L697.32,551.66L696.53,553.55L694.94,555.23L691.36,556.79L689.3,558L686.6,560.97L681.89,567.58L678.39,569.92L673.27,571.41L671.68,572.97L667.88,580.94L664.85,584.49L661.32,587.41L657.67,589.64L649.76,591.64L647.99,593.29L647.35,594.39L646.63,595.24L645.77,595.9L644.72,596.44L641.12,597.04L637.59,597.1L634.94,598.31L631.72,609.43L626.08,614.55L614.04,621.6L610.83,625.17L609.43,627.97L608.76,631.7L610.18,641.96L609.94,643.51L609.28,645.47L605.97,650.94L605,652.18L604.42,653.29L603.88,654.77L603.38,657.68L603.11,663.09L602.72,665.19L602.09,666.31L597.54,671.59L593.89,677.43L597.08,708L596.99,708.89L596.58,710.86L596.26,711.84L594.56,715.31L594.22,716.25L593.94,717.26L592.4,727.25L592.77,738.41L593.32,741.5L593.66,745.65L593.09,756.58L592.33,761.65L591.95,762.27L591.58,762.57L590.93,762.75L590.11,762.57L589.27,762.24L588.23,762.24L587.2,762.74L586.1,765.02L585.71,767.22L585.49,770.76L585.67,772.54L585.97,773.87L587.01,775.31L587.49,776.45L587.81,778.08L588.13,782.89L588.38,784.25L588.87,785L590.15,786.58L590.78,787.77L591.42,789.95L591.52,791.45L591.37,792.75L591.1,793.79L590.39,795.66L588.09,799.72L587.56,800.98L586.31,805.78L585.89,809.79L586.24,817.09L586.59,819.15L588.57,825.91L588.64,826.91L588.52,827.76L588.14,828.5L586.98,830.06L586.35,831.13L585.78,832.96L585.71,834.37L585.84,835.36L586.56,837.31L586.6,837.46L620.24,819.36L623,817.04L624.19,814.73L622.83,810.7L620.06,808.36L617.82,807.87L618.04,809.3L615.6,809.7L614.49,807.78L614.52,805.3L615.44,804.09L617.74,803.26L620.54,801.29L622.99,798.78L624.19,796.5L618.6,794.01L616.92,792.76L619.87,792.84L624.16,793.89L628.22,795.64L630.42,797.86L630.05,798.63L628.53,803.07L628.28,805.33L628.64,806.89L629.36,808.27L630.31,809.4L631.36,810.32L628.78,812.66L627.87,813.85L627.26,815.39L630.69,815.13L644.32,812.04L645.13,810.01L645.06,807.2L645.69,804.09L647.51,801.63L670.36,779.19L681.45,771.32L695.32,763.51L701.46,761.59L701.64,758.33L699.21,751.71L702.45,741.26L702.79,739.3L704.19,737.44L709.54,726.81L712.15,723.71L720.19,717.53L727.5,708.08L730.01,705.77L735.26,702.1L736.69,699.51L737.48,691.23L740.35,682.18L743.34,667.18L745.22,660.91L748.54,654.94L753.96,648.25L756.72,645.75L759.31,643.97L754.48,644.26L752.63,642.22L751.55,639.06L750.11,636.11L747.67,634.38L745.2,634.36L742.52,634.88L739.45,634.88z","Montevideo":"M333.5,829.66L332.67,829.55L331.41,829.21L329.28,828.05L328.33,827.37L327.67,826.68L325.92,823.67L325.39,822.97L324.2,821.66L323.35,821.12L322.26,820.69L320.65,820.43L319.36,820.4L316.63,821.22L311.66,824.18L313.15,830.66L313.13,831.98L312.87,833.5L312.44,834.17L311.6,835.02L312.09,835.59L308.26,836.55L305.73,839.14L303.17,841.36L303.52,844.07L305.85,846.21L314.87,851.55L319.59,855.61L323.09,855.12L326.41,855.62L327.83,855.61L330.81,853.18L331.7,850.41L334.09,850.75L335.76,852.19L335.58,854.24L334.33,855.89L337.1,856.95L339.69,857.46L342.87,862.01L343.8,858.2L345.93,856.82L350.5,854.19L355.83,854.66L360.52,851.88L359.42,850.21L358.87,848.39L358.36,844.97L358.36,841.49L358.48,840.32L358.68,839.32L360.25,835.57L360.83,833.58L360.89,832.48L360.44,831.6L359.53,831.06L357.53,831.16L356.27,831.46L355.02,831.58L353.93,831.35L352.66,830.34L352.03,829.47L351.58,828.69L351.27,828.33L350.62,827.88L349.77,827.56L348.97,827.06L348.28,826.49L347.41,824.83L347.07,823.99L346.42,822.73L345.58,822.49L344.21,822.46L341.23,823.42L339.78,824.24L338.8,825.17L337.76,826.75L337.2,827.48L336.56,828.1L335.86,828.64L335.07,829.07L333.5,829.66z","Maldonado":"M522.44,867.91L525.34,867.27L529.17,862.75L532.18,861.65L535.32,861.1L561.31,848.53L567.69,846.55L570.75,845.12L575.6,841.03L584.91,838.36L586.6,837.46L586.56,837.31L585.84,835.36L585.71,834.37L585.78,832.96L586.35,831.13L586.98,830.06L588.14,828.5L588.52,827.76L588.64,826.91L588.57,825.91L586.59,819.15L586.24,817.09L585.89,809.79L586.31,805.78L587.56,800.98L588.09,799.72L590.39,795.66L591.1,793.79L591.37,792.75L591.52,791.45L591.42,789.95L590.78,787.77L590.15,786.58L588.87,785L588.38,784.25L588.13,782.89L587.81,778.08L587.49,776.45L587.01,775.31L585.97,773.87L585.67,772.54L585.49,770.76L585.71,767.22L586.1,765.02L587.2,762.74L588.23,762.24L589.27,762.24L590.11,762.57L590.93,762.75L591.58,762.57L591.95,762.27L592.33,761.65L593.09,756.58L593.66,745.65L593.32,741.5L592.77,738.41L592.4,727.25L593.94,717.26L594.22,716.25L594.56,715.31L596.26,711.84L596.58,710.86L596.99,708.89L597.08,708L593.89,677.43L587.64,682.17L585.94,684.67L585.7,685.74L585.54,686.87L584.28,690.94L582.36,695.08L581.17,696.86L580.1,698.01L576.62,699.38L569.25,700.33L567.77,700.85L565.97,701.73L562.78,703.82L561.37,705.14L560.46,706.3L560.12,707.27L559.47,708.73L555.13,715.34L552.9,720.33L549.68,725.92L549.23,727.35L549.3,727.92L549.7,729.25L549.83,729.84L549.92,730.6L549.91,731.56L549.76,732.58L549.48,733.58L549.01,737.28L548.47,739.08L547.74,740.21L546.77,741.11L545.36,742.12L544.57,743.07L544.11,744.16L541.45,753.18L541.05,755.38L540.76,759.27L540.24,761.09L539.57,762.04L538.71,762.63L536.03,764.02L533.78,765.93L532.38,766.82L531.13,767.3L528.36,767.75L523.71,770.19L521.89,770.79L518.67,771.15L516.63,772.31L513.86,774.36L505.63,782.22L503.78,783.63L502.86,783.94L500.79,784.25L496.13,783.88L493.93,783.94L492.92,784.1L491.09,784.73L474.07,799.18L472.97,799.89L469.42,801.6L465.5,802.59L445.26,803.72L447.53,808.88L449.1,810.83L451.31,812.55L453.17,814.32L453.91,815.63L454.23,816.89L453.46,821.38L453.37,822.63L453.47,824.16L453.91,825.14L454.46,825.91L455.58,827.08L458.53,831.46L459.8,833.93L460.07,835.32L460.19,836.73L465.51,839.63L473.27,850.13L477.21,854.05L482.98,855.16L496.77,851.9L503.92,851.55L507.18,852.25L508.55,852.9L510.07,854.05L511.06,855.67L510.92,856.83L511.28,857.54L517.2,858.32L519.87,859.69L521.9,861.73L523.47,864.15L523.46,864.9L523.14,866.06L522.44,867.91z","Lavalleja":"M592.33,591.49L590.57,591.28L580.37,588.05L579.56,587.6L577.59,585.86L576.71,585.48L575.73,585.17L563.54,583.21L559.03,581.94L553.87,578.44L549.75,573.97L548.88,573.36L547.7,572.88L545.78,572.41L543.5,571.55L542.37,571.34L540.87,571.47L537.04,572.94L530.32,576.39L529.14,576.69L527.65,576.77L525.04,576.36L523.72,575.81L522.72,575.16L522.06,574.57L521.22,574.14L518.27,573.27L516.84,572.46L516.4,572.29L515.6,572.35L507.79,573.72L504.88,575.02L497.54,579.39L498.51,580.77L499.31,582.28L499.62,583.19L499.8,584.19L499.95,587.49L499.76,589.83L499.3,591.26L498.55,592.81L496.77,595.04L495.82,595.99L495.01,596.6L489.88,598.46L488.32,599.32L487.06,600.21L486.65,600.6L486.59,600.69L486.47,600.8L486.14,601.22L485.4,602.47L484.4,604.61L481.73,612.11L480.97,613.26L479.53,614.81L478.5,615.66L477.57,616.29L475.88,617.01L471.13,618.22L469.42,618.92L468.7,619.43L468.01,620.43L467.43,621.85L466.89,624.66L466.84,626.29L467.02,627.57L467.35,628.43L467.75,629.24L471.52,635.26L471.92,636.07L472.23,636.97L472.43,637.97L472.51,639.05L472.49,640.14L472.05,644.89L471.54,647.09L466.43,658.79L465.86,660.61L465.45,666.56L464.97,667.85L464.14,669.15L462.27,670.87L459.29,672.86L457.94,674.01L457.36,674.69L456.1,676.94L454.23,681.78L452.64,684.06L450.9,685.94L449.87,687.29L449.13,688.51L448.56,690.81L448.57,690.83L448.63,692.19L448.58,693.19L448.41,694.27L448.13,695.25L447.46,696.35L446.51,697.48L439.25,703.8L437.47,705.78L436.74,706.94L435.92,708.48L434.66,711.54L433.66,714.86L433.01,716.22L431.95,717.7L427.76,722.13L423.39,728.43L427.47,744.86L429.47,750.8L435.71,762.5L436.28,764.19L436.5,765.72L436.39,766.88L434.59,775.92L434.48,777.52L434.62,781.49L434.96,782.24L435.77,783.65L441.96,791.25L444.44,795.99L445.28,798.64L445.26,803.72L465.5,802.59L469.42,801.6L472.97,799.89L474.07,799.18L491.09,784.73L492.92,784.1L493.93,783.94L496.13,783.88L500.79,784.25L502.86,783.94L503.78,783.63L505.63,782.22L513.86,774.36L516.63,772.31L518.67,771.15L521.89,770.79L523.71,770.19L528.36,767.75L531.13,767.3L532.38,766.82L533.78,765.93L536.03,764.02L538.71,762.63L539.57,762.04L540.24,761.09L540.76,759.27L541.05,755.38L541.45,753.18L544.11,744.16L544.57,743.07L545.36,742.12L546.77,741.11L547.74,740.21L548.47,739.08L549.01,737.28L549.48,733.58L549.76,732.58L549.91,731.56L549.92,730.6L549.83,729.84L549.7,729.25L549.3,727.92L549.23,727.35L549.68,725.92L552.9,720.33L555.13,715.34L559.47,708.73L560.12,707.27L560.46,706.3L561.37,705.14L562.78,703.82L565.97,701.73L567.77,700.85L569.25,700.33L576.62,699.38L580.1,698.01L581.17,696.86L582.36,695.08L584.28,690.94L585.54,686.87L585.7,685.74L585.94,684.67L587.64,682.17L593.89,677.43L597.54,671.59L602.09,666.31L602.72,665.19L603.11,663.09L603.38,657.68L603.88,654.77L604.42,653.29L605,652.18L605.97,650.94L609.28,645.47L609.94,643.51L610.18,641.96L608.76,631.7L609.43,627.97L610.83,625.17L614.04,621.6L626.08,614.55L631.72,609.43L634.94,598.31L637.59,597.1L641.12,597.04L644.72,596.44L645.77,595.9L646.63,595.24L647.35,594.39L643.63,592.58L639.68,590.01L634.27,587.81L631.07,585.98L629.76,584.86L627.44,582.3L625.2,578.46L623.69,575.13L623.21,574.41L622.51,573.85L621.66,573.46L620.28,573.3L618.56,573.38L614.19,574.44L613.02,574.96L608.16,578.8L607.38,579.22L605.67,579.96L604.86,580.42L604.19,581.02L603.68,581.77L603.35,582.71L602.91,584.74L602.13,586.47L601.61,587.21L601.05,587.88L600.38,588.47L599.66,588.94L593.69,591.4L592.33,591.49z","Florida":"M497.54,579.39L494.56,575.58L494.2,574.39L493.98,572.55L494.25,571.41L494.67,570.46L495.19,569.71L495.79,569.05L498.01,567.54L499.01,566.33L500.11,564.49L501.79,560.19L502.35,557.92L502.58,556.17L501.1,548.06L500.95,541.87L499.58,532.12L491.97,536.32L489.43,538.06L481.19,545.96L479.15,547.42L477.52,548.21L476.45,548.13L475.49,547.85L473.01,546.5L472,546.18L470.66,546.11L467.35,547.74L463.95,549.99L455.78,554.22L454.51,555.54L451.54,559.39L422.9,575.67L419.51,577.05L418.4,577.08L412.85,576.09L411.5,576.03L409.66,576.27L408.6,576.77L407.86,577.49L407.34,578.24L406.37,579.32L404.94,580.59L401,583.16L391.79,587.38L386.77,588.98L385.66,589.14L383.49,589.01L382.46,588.77L381.54,588.44L379.09,587.07L378.14,586.78L377.04,586.67L375.95,586.69L368.09,588.25L363.02,588.7L361.62,589.25L360.82,589.94L360.46,590.92L360.08,592.98L359.59,594.07L358.74,595.09L355.62,597.42L354.18,598.73L353.07,599.19L351.93,599.3L344.63,597.07L340.46,596.6L331.96,597.26L330.88,597.08L329.92,596.74L329.09,596.3L328.43,595.73L327.91,595.02L327.49,594.23L326.37,590.59L326.02,589.76L325.56,589L324.97,588.36L324.25,587.86L323.26,587.59L322.09,587.6L315.11,588.39L314.01,588.27L312.99,587.99L311.23,587.21L308.97,585.69L308.3,585.12L306.99,583.78L306.1,583.22L304.6,582.92L303.8,583.36L303.37,584.23L303.3,585.28L303.35,586.39L303.86,590.62L303.94,595.13L303.58,596.37L302.74,597.59L300.8,599.16L299.41,599.79L298.2,600.1L286.35,599.82L288.67,604.56L297.21,635.93L299.45,639.36L302.04,644.46L302.69,646.37L303.02,647.98L302.19,664.8L302.02,665.97L301.73,667L301.39,667.96L300.98,668.81L300.5,669.61L299.97,670.33L298.71,671.65L296.89,673.16L298.94,679.06L303.48,700.84L304.1,708.31L304.01,710.3L303.78,711.82L303.43,712.77L300.17,718.54L299.73,719.58L299.35,720.96L299.38,722.06L299.63,723L302.38,729.98L303.1,732.69L303.27,734.44L302.61,746.44L302.29,748.16L301.86,749.01L301.31,749.72L300.66,750.29L297.77,751.86L296.96,752.43L296.25,753.35L295.63,754.9L295.61,756.05L295.96,756.93L304.22,765.9L304.97,767L306.09,769.33L308.7,760.1L310.23,757.31L311.75,756.39L313.69,755.58L316.21,754.93L320.69,754.61L322.89,754.7L324.37,754.95L326.07,755.54L332.7,759.24L334.44,759.44L336.95,759.27L344.4,757.61L345.94,756.89L347.08,755.47L348.4,752.93L350.32,747.07L350.73,746.18L351.65,745.12L353.08,743.92L366.48,735.07L367.92,734.92L369.93,735.07L373.02,735.99L380.95,739.9L382.18,740.13L383.92,740.17L387.31,739.72L389.01,739.25L390.29,738.76L400.49,732.48L404.63,731.08L423.39,728.43L427.76,722.13L431.95,717.7L433.01,716.22L433.66,714.86L434.66,711.54L435.92,708.48L436.74,706.94L437.47,705.78L439.25,703.8L446.51,697.48L447.46,696.35L448.13,695.25L448.41,694.27L448.58,693.19L448.63,692.19L448.57,690.83L448.56,690.81L449.13,688.51L449.87,687.29L450.9,685.94L452.64,684.06L454.23,681.78L456.1,676.94L457.36,674.69L457.94,674.01L459.29,672.86L462.27,670.87L464.14,669.15L464.97,667.85L465.45,666.56L465.86,660.61L466.43,658.79L471.54,647.09L472.05,644.89L472.49,640.14L472.51,639.05L472.43,637.97L472.23,636.97L471.92,636.07L471.52,635.26L467.75,629.24L467.35,628.43L467.02,627.57L466.84,626.29L466.89,624.66L467.43,621.85L468.01,620.43L468.7,619.43L469.42,618.92L471.13,618.22L475.88,617.01L477.57,616.29L478.5,615.66L479.53,614.81L480.97,613.26L481.73,612.11L484.4,604.61L485.4,602.47L486.14,601.22L486.47,600.8L486.59,600.69L486.65,600.6L487.06,600.21L488.32,599.32L489.88,598.46L495.01,596.6L495.82,595.99L496.77,595.04L498.55,592.81L499.3,591.26L499.76,589.83L499.95,587.49L499.8,584.19L499.62,583.19L499.31,582.28L498.51,580.77L497.54,579.39z","Canelones":"M445.26,803.72L445.28,798.64L444.44,795.99L441.96,791.25L435.77,783.65L434.96,782.24L434.62,781.49L434.48,777.52L434.59,775.92L436.39,766.88L436.5,765.72L436.28,764.19L435.71,762.5L429.47,750.8L427.47,744.86L423.39,728.43L404.63,731.08L400.49,732.48L390.29,738.76L389.01,739.25L387.31,739.72L383.92,740.17L382.18,740.13L380.95,739.9L373.02,735.99L369.93,735.07L367.92,734.92L366.48,735.07L353.08,743.92L351.65,745.12L350.73,746.18L350.32,747.07L348.4,752.93L347.08,755.47L345.94,756.89L344.4,757.61L336.95,759.27L334.44,759.44L332.7,759.24L326.07,755.54L324.37,754.95L322.89,754.7L320.69,754.61L316.21,754.93L313.69,755.58L311.75,756.39L310.23,757.31L308.7,760.1L306.09,769.33L306.02,772.76L305.05,777.12L305.03,778.45L305.14,779.24L305.65,780.13L306.2,781.38L306.91,783.85L306.92,785.31L306.58,786.45L304.05,788.89L302.93,790.3L301.94,791.9L301.38,792.61L300.73,793.2L300.01,793.69L298.21,794.57L297.23,795.26L296.15,796.65L295.68,797.88L295.5,799.12L296.33,804.2L296.55,809.2L296.85,810.52L297.36,811.47L298.06,812.04L302.91,814.9L308.3,819.64L310.58,822.37L311.66,824.18L316.63,821.22L319.36,820.4L320.65,820.43L322.26,820.69L323.35,821.12L324.2,821.66L325.39,822.97L325.92,823.67L327.67,826.68L328.33,827.37L329.28,828.05L331.41,829.21L332.67,829.55L333.5,829.66L335.07,829.07L335.86,828.64L336.56,828.1L337.2,827.48L337.76,826.75L338.8,825.17L339.78,824.24L341.23,823.42L344.21,822.46L345.58,822.49L346.42,822.73L347.07,823.99L347.41,824.83L348.28,826.49L348.97,827.06L349.77,827.56L350.62,827.88L351.27,828.33L351.58,828.69L352.03,829.47L352.66,830.34L353.93,831.35L355.02,831.58L356.27,831.46L357.53,831.16L359.53,831.06L360.44,831.6L360.89,832.48L360.83,833.58L360.25,835.57L358.68,839.32L358.48,840.32L358.36,841.49L358.36,844.97L358.87,848.39L359.42,850.21L360.52,851.88L365.67,848.83L373.11,843.4L382.9,836.84L387.45,834.94L397.46,831.48L402.79,833.04L412.24,829.77L419.25,832.75L425.99,831.17L432.08,833.98L439.81,836.03L446.02,835.37L455.96,836.2L459.71,836.47L460.19,836.73L460.07,835.32L459.8,833.93L458.53,831.46L455.58,827.08L454.46,825.91L453.91,825.14L453.47,824.16L453.37,822.63L453.46,821.38L454.23,816.89L453.91,815.63L453.17,814.32L451.31,812.55L449.1,810.83L447.53,808.88L445.26,803.72z","Treinta y Tres":"M691.09,469.17L689.59,469.02L688.38,468.75L687.53,468.34L685.99,467.36L676.48,459.59L674.93,458.68L674.01,458.32L672.64,458.37L670.94,458.79L666.77,461.22L666.01,461.83L665.03,463.01L661.78,465.89L661.24,466.57L660.82,467.34L660.69,468.26L660.88,469.13L661.23,469.94L662.11,471.48L662.49,472.33L662.7,473.25L662.33,474.19L661.48,474.9L659.4,475.05L658.2,474.74L657.2,474.27L656.53,473.7L648.4,468.15L647.58,467.75L646.68,467.47L645.67,467.43L642.5,467.67L641.36,467.62L640.29,467.46L639.31,467.18L638.53,466.72L637.09,465.69L636.22,465.3L632.03,464.8L628.95,463.75L623.26,462.99L622.29,462.7L621.46,462.29L620.76,461.76L619.5,460.56L618.79,460.04L617.29,460.18L615.07,461.09L607.63,465.3L604.52,466.28L596.11,466.85L594,466.53L592.91,466.63L591.96,467.15L591.07,468.62L590.32,470.91L589.93,471.79L589.14,472.53L588.02,473.12L585.85,473.47L584.53,473.33L583.42,473.06L582.48,473.06L581.64,473.49L580.89,474.53L579.85,476.32L578.8,477.75L577.92,478.46L576.71,479L574.42,479.44L572.98,479.38L571.74,479.18L569.02,478.08L566.97,477.61L564.96,477.55L563.6,477.78L556.64,480.66L554.26,481.17L549.41,481.12L545.18,481.57L543.28,482.05L534.46,486.57L531.9,488.8L529.58,491.4L528.27,492.53L527.5,492.97L522.37,495.07L520.6,496.35L519.42,497.58L518.5,498.3L515.16,500.24L514.38,500.88L513.44,501.98L512.66,503.25L512.13,504.33L512.04,505.64L512.36,507.16L514.53,510.95L514.76,512.18L514.74,515.43L513.33,518.22L512.85,518.94L511.78,520.13L510.45,521.28L502.06,526.74L500.77,528.35L499.58,532.12L500.95,541.87L501.1,548.06L502.58,556.17L502.35,557.92L501.79,560.19L500.11,564.49L499.01,566.33L498.01,567.54L495.79,569.05L495.19,569.71L494.67,570.46L494.25,571.41L493.98,572.55L494.2,574.39L494.56,575.58L497.54,579.39L504.88,575.02L507.79,573.72L515.6,572.35L516.4,572.29L516.84,572.46L518.27,573.27L521.22,574.14L522.06,574.57L522.72,575.16L523.72,575.81L525.04,576.36L527.65,576.77L529.14,576.69L530.32,576.39L537.04,572.94L540.87,571.47L542.37,571.34L543.5,571.55L545.78,572.41L547.7,572.88L548.88,573.36L549.75,573.97L553.87,578.44L559.03,581.94L563.54,583.21L575.73,585.17L576.71,585.48L577.59,585.86L579.56,587.6L580.37,588.05L590.57,591.28L592.33,591.49L593.69,591.4L599.66,588.94L600.38,588.47L601.05,587.88L601.61,587.21L602.13,586.47L602.91,584.74L603.35,582.71L603.68,581.77L604.19,581.02L604.86,580.42L605.67,579.96L607.38,579.22L608.16,578.8L613.02,574.96L614.19,574.44L618.56,573.38L620.28,573.3L621.66,573.46L622.51,573.85L623.21,574.41L623.69,575.13L625.2,578.46L627.44,582.3L629.76,584.86L631.07,585.98L634.27,587.81L639.68,590.01L643.63,592.58L647.35,594.39L647.99,593.29L649.76,591.64L657.67,589.64L661.32,587.41L664.85,584.49L667.88,580.94L671.68,572.97L673.27,571.41L678.39,569.92L681.89,567.58L686.6,560.97L689.3,558L691.36,556.79L694.94,555.23L696.53,553.55L697.32,551.66L697.77,549.6L698.49,547.53L700.07,545.6L700.91,544.86L712.85,541.39L723.76,536.68L737.98,533.35L738.08,533.33L739.43,528.75L739.44,528.73L739.45,528.72L743.68,523L748.81,518.49L767.08,506.25L768.73,504.29L769.73,501.02L770.12,494.38L771.35,491.15L775.55,486.63L785.59,479.25L788.74,475.23L788.66,475.21L770.6,471.41L766.85,470.96L765.65,471.07L764.14,471.37L761.67,472.88L760.47,473.27L759.18,473.36L757.22,473.12L756.01,472.72L755.06,472.2L753.09,470.49L751.93,470.13L750.29,470L747.45,470.19L745.94,469.94L744.93,469.47L743.91,468.06L743.31,467.42L742.62,466.9L741.94,466.55L741.19,466.36L725.06,468.31L721.47,468.17L716.12,467.17L691.09,469.17z","Tacuarembó":"M425.88,298.89L424.82,298.75L423.64,298.15L422.49,297.06L420.87,294.66L419.49,292.07L418.87,290.34L418.79,289.33L419.12,286.15L418.98,285.22L418.64,284.42L417.75,282.93L417.38,282.11L417.18,281.18L417.12,280.08L417.3,277.8L417.79,275.7L419.04,271.94L419.22,270.9L419.24,269.84L419.03,268.91L418.39,267.2L417.05,261.48L416.43,259.72L415.58,258.2L414.61,257.39L413.24,256.51L410.37,255.25L405.43,253.65L404.37,253.12L403.28,252.33L398.26,247.64L397.61,246.85L397.19,246.14L396.67,245.03L396.62,244.94L396.32,244.32L394.06,237.48L393.94,236.48L394.17,233.13L394.05,230.98L393.81,230.05L393.19,228.33L391.64,225.16L391.05,224.35L390.27,223.54L387.74,221.58L376.9,217.01L369.74,212.94L357.47,203.14L356.65,202.71L354.46,202.14L351.62,202.13L350.59,202.35L348.07,203.35L346.16,205.11L342.58,210.65L341.7,213.94L340.34,216.96L339.22,223.63L338.77,225.36L338.21,226.56L337.52,227.07L335.68,228.96L334.2,231.01L333.24,232.07L332.32,232.83L331.53,233.22L328.74,234.22L327.67,234.9L326.88,236.04L324.35,241.4L323.66,242.42L318.77,247.13L318.06,248.37L313.62,260.71L313.19,262.51L313.49,263.32L313.89,264.09L314.92,265.47L315.78,267L316.36,268.74L316.7,270.7L317.15,278.2L317.5,280.14L318.03,281.94L318.32,284.36L318.05,289.23L322.96,295.16L323.68,296.71L324.32,298.45L324.37,299.6L324.14,303.44L324.3,307.59L324.66,308.99L325.1,310.07L328.68,314.55L329.24,315.62L329.55,316.73L329.45,317.99L329.09,318.87L328.55,319.39L327.9,319.61L326.62,319.83L325.03,320.39L324.27,320.83L323.6,321.38L323.11,322.63L322.76,324.42L322.82,331.95L322.73,333.17L322.72,333.2L322.09,340.7L321.09,344.4L320.32,346.18L318.6,349.32L317.89,351.4L313.57,371.09L312.47,374.21L307.94,379.53L302.91,384.25L297.34,388.35L292.91,392.43L290.4,396.32L282.39,420.47L281.7,428.59L276.97,448.45L276.35,451.07L273.37,454.61L271.88,457.27L271.32,460.58L271.32,462.79L271.69,466.33L270.2,472.31L267.6,477.63L266.28,482.96L270.75,485.62L273.47,484.93L276.33,482.74L278.85,481.59L282.48,480.95L285.48,480.87L288.06,480.95L291.88,480.43L295.7,480.73L298.79,482.55L302.02,485.84L305.28,486.15L306.86,482.96L307.93,481.2L312.05,477.88L316.91,478.3L321.97,479.38L327.71,479.62L332.55,479.35L333.48,474.1L336.11,469.47L338.88,465.69L340.86,462.04L347.45,461.03L353.71,458.7L358.99,458.37L364.2,457.41L368.3,452.64L372.51,448.45L374.63,445.12L377.21,442.19L380.77,440.24L384,440.07L387.66,444.23L391.71,445.61L394.92,443.35L397.34,441.01L398.08,438.03L398.85,435.92L400.31,434.29L400.22,431.82L399.01,428.53L399.34,426.4L401.06,425.45L403.99,425.76L407.2,428.53L409.67,430.3L412.42,430.08L414.86,428.89L416.84,423.75L418.75,421.25L421.12,420.97L424.33,422.37L427.75,423.28L431.59,423.69L434.99,423.36L438.11,422.37L440.11,420.03L440.71,417.06L441.48,414.45L441.83,411.98L443.2,410.1L445.55,408.89L448.15,409.64L449.47,410.88L449.49,410.88L449.73,413.7L450.02,414.65L450.61,415.61L451.72,416.66L452.64,416.79L453.53,416.63L454.61,416.84L459.88,419.9L460.49,420.69L461.14,421.33L462.33,421.58L466.98,420.72L480.3,414.51L485.48,414.18L495.24,418.08L500.36,419.15L505.62,418.36L510.24,416.24L514.18,413.18L517.35,409.55L520.4,404.36L522.7,402.03L528.03,400.41L529.27,398.83L530.3,396.84L531.68,395L533.21,393.93L536.35,392.44L537.82,391.37L540.29,388.15L543.47,380.85L545.6,377.28L546.18,375.33L545.57,373.36L544.58,371.39L544.06,369.46L544.29,367.79L544.85,366.02L546.11,363.41L549.57,359.49L550.77,357.1L551.23,353.02L552.87,351.18L556.56,352.45L562.58,356.04L564.81,355.79L568.05,354.89L565.82,352.45L564.82,350.8L562.98,346.7L561.08,343.79L555.56,338.33L553.11,334.76L546.87,327.59L544.26,322.97L542.02,320.42L537.93,317.12L537.34,316.49L534.37,312.25L533.8,311.62L533.15,311.05L529.77,309.32L523.26,306.89L521.43,306.46L509.9,305.44L506.88,304.46L501.18,301.87L498.86,301.37L494.19,301.16L488.01,301.88L478.74,301.14L464.11,297.45L459.77,296.98L457.58,297.1L453.84,298.04L440.71,298.95L436.53,298.45L432.41,297.48L431.32,297.45L430.34,297.63L427.88,298.67L426.92,298.86L425.88,298.89z","Rivera":"M503.15,214.53L500.87,214.1L497.9,212.21L490.8,205.7L488,203.96L482.11,201.67L479.59,200.12L477.25,197.32L475.93,194.15L473.91,186.87L472.19,184.17L467.21,180.89L465.54,179.26L464.5,176.26L463.98,170L463.17,167.12L460.96,163.81L449.87,151.24L442.89,144.97L439.56,140.85L437.13,138.83L431.68,135.67L427.48,130.76L424.32,129.89L421.15,130.63L418.81,132.96L418.07,136.06L418.6,143.27L418.35,146.6L416.39,148.4L413.02,148.13L409.35,147.37L406.48,147.72L404.53,150.03L402.94,156.03L401.73,158.74L399.54,160.84L391.4,166.32L390.51,167.44L389.95,168.46L389.28,169.4L388.08,170.32L386.63,170.7L383.04,170.74L378.37,171.7L368.5,171.06L364.79,171.61L360.79,185.36L359.77,187.91L357.92,191.57L356.37,193.04L354.48,194.2L344.08,197.25L342.07,198.22L339.95,199.68L338.87,201.07L338.25,202.29L338.09,203.3L338.05,204.36L338.39,205.41L338.94,206.34L341.27,208.87L342.58,210.65L346.16,205.11L348.07,203.35L350.59,202.35L351.62,202.13L354.46,202.14L356.65,202.71L357.47,203.14L369.74,212.94L376.9,217.01L387.74,221.58L390.27,223.54L391.05,224.35L391.64,225.16L393.19,228.33L393.81,230.05L394.05,230.98L394.17,233.13L393.94,236.48L394.06,237.48L396.32,244.32L396.62,244.94L396.67,245.03L397.19,246.14L397.61,246.85L398.26,247.64L403.28,252.33L404.37,253.12L405.43,253.65L410.37,255.25L413.24,256.51L414.61,257.39L415.58,258.2L416.43,259.72L417.05,261.48L418.39,267.2L419.03,268.91L419.24,269.84L419.22,270.9L419.04,271.94L417.79,275.7L417.3,277.8L417.12,280.08L417.18,281.18L417.38,282.11L417.75,282.93L418.64,284.42L418.98,285.22L419.12,286.15L418.79,289.33L418.87,290.34L419.49,292.07L420.87,294.66L422.49,297.06L423.64,298.15L424.82,298.75L425.88,298.89L426.92,298.86L427.88,298.67L430.34,297.63L431.32,297.45L432.41,297.48L436.53,298.45L440.71,298.95L453.84,298.04L457.58,297.1L459.77,296.98L464.11,297.45L478.74,301.14L488.01,301.88L494.19,301.16L498.86,301.37L501.18,301.87L506.88,304.46L509.9,305.44L521.43,306.46L523.26,306.89L529.77,309.32L533.15,311.05L533.8,311.62L534.37,312.25L537.34,316.49L537.93,317.12L542.02,320.42L544.26,322.97L546.87,327.59L553.11,334.76L555.56,338.33L561.08,343.79L562.98,346.7L564.82,350.8L565.82,352.45L568.05,354.89L571.21,354.04L574.36,353.63L577.81,352.55L579.97,349.92L580.48,346.75L578.96,343.96L580.46,341.82L584.28,338.84L585.2,336.6L584.68,333.64L582.79,332.89L580.3,332.5L577.94,330.57L583.06,323.21L584.9,318.05L586.99,314.22L590.6,305.31L591.34,302.17L590.63,297.9L588.01,290.11L588.18,285.85L588.97,284.16L590.31,282.17L591.76,280.52L592.84,279.84L593.29,279.13L595.35,274.91L596.08,273.95L596.13,273.89L594.61,269.99L594.37,262.83L593.74,259.74L591.96,256.52L589.77,254.17L581.86,247.77L580.14,245.41L577.49,239.88L575.54,237.9L573.27,237.18L568.1,237.19L543.26,233.6L538.74,231.8L536.73,230.49L534.81,228.51L533.06,226.2L531.19,224.24L525.11,221.36L520.79,217L516.93,211.9L514.51,207.69L511.83,204.36L509.89,205.03L507.07,210.69L505.1,213.45L503.15,214.53z","Durazno":"M449.47,410.88L448.15,409.64L445.55,408.89L443.2,410.1L441.83,411.98L441.48,414.45L440.71,417.06L440.11,420.03L438.11,422.37L434.99,423.36L431.59,423.69L427.75,423.28L424.33,422.37L421.12,420.97L418.75,421.25L416.84,423.75L414.86,428.89L412.42,430.08L409.67,430.3L407.2,428.53L403.99,425.76L401.06,425.45L399.34,426.4L399.01,428.53L400.22,431.82L400.31,434.29L398.85,435.92L398.08,438.03L397.34,441.01L394.92,443.35L391.71,445.61L387.66,444.23L384,440.07L380.77,440.24L377.21,442.19L374.63,445.12L372.51,448.45L368.3,452.64L364.2,457.41L358.99,458.37L353.71,458.7L347.45,461.03L340.86,462.04L338.88,465.69L336.11,469.47L333.48,474.1L332.55,479.35L327.71,479.62L321.97,479.38L316.91,478.3L312.05,477.88L307.93,481.2L306.86,482.96L305.28,486.15L302.02,485.84L298.79,482.55L295.7,480.73L291.88,480.43L288.06,480.95L285.48,480.87L282.48,480.95L278.85,481.59L276.33,482.74L273.47,484.93L270.75,485.62L266.28,482.96L263.42,482.03L260.7,482.96L259,485.15L256.04,486.49L251.6,486.65L248.97,487.83L246.94,489.74L245.62,491.15L243.95,495.04L243.97,496.24L244.03,499.08L242.1,499.69L239.28,499.19L236.71,499.91L235.88,501.54L235.97,503.33L236.71,506.67L236.07,508.7L234.62,508.24L232.15,506L231.34,505.52L230.32,504.5L229.05,503.62L227.5,503.56L225.76,504.83L225.73,506.34L226.34,507.73L226.47,508.56L224.35,509.01L221.05,509.2L218.53,509.82L218.79,511.56L220.95,514.27L220.94,515.52L219.08,515.88L215.67,515.88L212.74,515.3L206.62,512.69L203.85,512.11L201.26,512.8L198.54,514.51L196.03,516.68L194.08,518.77L192.91,519.47L190.29,519.87L189.52,520.66L189.46,522.63L190.53,523.66L192.09,523.79L193.52,523.1L196.78,524.43L196.42,526.56L197.25,531.93L197.25,532.99L204.31,540.03L210.44,543.55L212.08,543.96L220.19,542.8L225.16,543.41L233.81,545.46L235.54,546.18L236.22,546.75L237.34,548.1L238.19,549.65L238.78,551.43L239.22,554.5L239.67,555.68L240.48,556.89L242.31,558.61L243.67,559.34L244.99,559.78L250.84,560.06L255.82,561.28L264.13,564.55L265.73,565.55L266.26,566.23L269.23,571.72L278.5,581.94L279.17,582.89L280.16,584.03L280.98,585.3L281.44,586.31L281.94,587.98L282.09,588.98L282.35,593.32L282.5,594.32L283.49,596.44L286.35,599.82L298.2,600.1L299.41,599.79L300.8,599.16L302.74,597.59L303.58,596.37L303.94,595.13L303.86,590.62L303.35,586.39L303.3,585.28L303.37,584.23L303.8,583.36L304.6,582.92L306.1,583.22L306.99,583.78L308.3,585.12L308.97,585.69L311.23,587.21L312.99,587.99L314.01,588.27L315.11,588.39L322.09,587.6L323.26,587.59L324.25,587.86L324.97,588.36L325.56,589L326.02,589.76L326.37,590.59L327.49,594.23L327.91,595.02L328.43,595.73L329.09,596.3L329.92,596.74L330.88,597.08L331.96,597.26L340.46,596.6L344.63,597.07L351.93,599.3L353.07,599.19L354.18,598.73L355.62,597.42L358.74,595.09L359.59,594.07L360.08,592.98L360.46,590.92L360.82,589.94L361.62,589.25L363.02,588.7L368.09,588.25L375.95,586.69L377.04,586.67L378.14,586.78L379.09,587.07L381.54,588.44L382.46,588.77L383.49,589.01L385.66,589.14L386.77,588.98L391.79,587.38L401,583.16L404.94,580.59L406.37,579.32L407.34,578.24L407.86,577.49L408.6,576.77L409.66,576.27L411.5,576.03L412.85,576.09L418.4,577.08L419.51,577.05L422.9,575.67L451.54,559.39L454.51,555.54L455.78,554.22L463.95,549.99L467.35,547.74L470.66,546.11L472,546.18L473.01,546.5L475.49,547.85L476.45,548.13L477.52,548.21L479.15,547.42L481.19,545.96L489.43,538.06L491.97,536.32L499.58,532.12L500.77,528.35L502.06,526.74L510.45,521.28L511.78,520.13L512.85,518.94L513.33,518.22L514.74,515.43L507.03,514.3L496.26,514.74L493.89,514.55L492.32,514.12L491.73,513.5L490.05,511.03L490.03,510.98L490,510.95L489.6,510.5L475.32,501.3L473.34,499.56L470.52,496.27L468.88,493.39L468.13,491.45L467.77,489.52L467.83,488.43L468.68,484.21L468.91,480.82L468.82,479.8L468.58,478.88L468,477.69L465.49,473.88L464.8,472.4L464.53,471.07L464.78,470.16L465.2,469.36L465.85,468.78L466.65,468.4L468.62,468.01L469.43,467.65L469.97,466.98L470.23,466.03L470.24,465.01L470.04,463.93L466.18,454.87L465.92,453.83L465.95,451.69L466.49,449.73L468.51,444.12L470.66,434.77L470.8,432.56L470.73,430.41L470.04,426.53L466.98,420.72L462.33,421.58L461.14,421.33L460.49,420.69L459.88,419.9L454.61,416.84L453.53,416.63L452.64,416.79L451.72,416.66L450.61,415.61L450.02,414.65L449.73,413.7L449.49,410.88L449.47,410.88z","Cerro Largo":"M644.26,317.22L640.77,314.76L633.39,307.82L625.07,301.95L614.77,292.41L610.19,287.05L605.66,282.77L600.74,279.18L596.66,275.23L596.13,273.89L596.08,273.95L595.35,274.91L593.29,279.13L592.84,279.84L591.76,280.52L590.31,282.17L588.97,284.16L588.18,285.85L588.01,290.11L590.63,297.9L591.34,302.17L590.6,305.31L586.99,314.22L584.9,318.05L583.06,323.21L577.94,330.57L580.3,332.5L582.79,332.89L584.68,333.64L585.2,336.6L584.28,338.84L580.46,341.82L578.96,343.96L580.48,346.75L579.97,349.92L577.81,352.55L574.36,353.63L571.21,354.04L568.05,354.89L564.81,355.79L562.58,356.04L556.56,352.45L552.87,351.18L551.23,353.02L550.77,357.1L549.57,359.49L546.11,363.41L544.85,366.02L544.29,367.79L544.06,369.46L544.58,371.39L545.57,373.36L546.18,375.33L545.6,377.28L543.47,380.85L540.29,388.15L537.82,391.37L536.35,392.44L533.21,393.93L531.68,395L530.3,396.84L529.27,398.83L528.03,400.41L522.7,402.03L520.4,404.36L517.35,409.55L514.18,413.18L510.24,416.24L505.62,418.36L500.36,419.15L495.24,418.08L485.48,414.18L480.3,414.51L466.98,420.72L470.04,426.53L470.73,430.41L470.8,432.56L470.66,434.77L468.51,444.12L466.49,449.73L465.95,451.69L465.92,453.83L466.18,454.87L470.04,463.93L470.24,465.01L470.23,466.03L469.97,466.98L469.43,467.65L468.62,468.01L466.65,468.4L465.85,468.78L465.2,469.36L464.78,470.16L464.53,471.07L464.8,472.4L465.49,473.88L468,477.69L468.58,478.88L468.82,479.8L468.91,480.82L468.68,484.21L467.83,488.43L467.77,489.52L468.13,491.45L468.88,493.39L470.52,496.27L473.34,499.56L475.32,501.3L489.6,510.5L490,510.95L490.03,510.98L490.05,511.03L491.73,513.5L492.32,514.12L493.89,514.55L496.26,514.74L507.03,514.3L514.74,515.43L514.76,512.18L514.53,510.95L512.36,507.16L512.04,505.64L512.13,504.33L512.66,503.25L513.44,501.98L514.38,500.88L515.16,500.24L518.5,498.3L519.42,497.58L520.6,496.35L522.37,495.07L527.5,492.97L528.27,492.53L529.58,491.4L531.9,488.8L534.46,486.57L543.28,482.05L545.18,481.57L549.41,481.12L554.26,481.17L556.64,480.66L563.6,477.78L564.96,477.55L566.97,477.61L569.02,478.08L571.74,479.18L572.98,479.38L574.42,479.44L576.71,479L577.92,478.46L578.8,477.75L579.85,476.32L580.89,474.53L581.64,473.49L582.48,473.06L583.42,473.06L584.53,473.33L585.85,473.47L588.02,473.12L589.14,472.53L589.93,471.79L590.32,470.91L591.07,468.62L591.96,467.15L592.91,466.63L594,466.53L596.11,466.85L604.52,466.28L607.63,465.3L615.07,461.09L617.29,460.18L618.79,460.04L619.5,460.56L620.76,461.76L621.46,462.29L622.29,462.7L623.26,462.99L628.95,463.75L632.03,464.8L636.22,465.3L637.09,465.69L638.53,466.72L639.31,467.18L640.29,467.46L641.36,467.62L642.5,467.67L645.67,467.43L646.68,467.47L647.58,467.75L648.4,468.15L656.53,473.7L657.2,474.27L658.2,474.74L659.4,475.05L661.48,474.9L662.33,474.19L662.7,473.25L662.49,472.33L662.11,471.48L661.23,469.94L660.88,469.13L660.69,468.26L660.82,467.34L661.24,466.57L661.78,465.89L665.03,463.01L666.01,461.83L666.77,461.22L670.94,458.79L672.64,458.37L674.01,458.32L674.93,458.68L676.48,459.59L685.99,467.36L687.53,468.34L688.38,468.75L689.59,469.02L691.09,469.17L716.12,467.17L721.47,468.17L725.06,468.31L741.19,466.36L741.94,466.55L742.62,466.9L743.31,467.42L743.91,468.06L744.93,469.47L745.94,469.94L747.45,470.19L750.29,470L751.93,470.13L753.09,470.49L755.06,472.2L756.01,472.72L757.22,473.12L759.18,473.36L760.47,473.27L761.67,472.88L764.14,471.37L765.65,471.07L766.85,470.96L770.6,471.41L788.66,475.21L788.74,475.23L791.7,471.45L797.14,467.19L799.06,464.65L799.54,461.4L798.2,458.73L788.25,447.92L785.95,446.23L781.11,443.98L776.14,440.91L771.31,440.87L768.77,440.08L762.31,436.09L753.83,433.22L744.98,423.28L735.54,416.51L731.99,412.84L728.89,408.62L726.35,404.03L724.79,401.88L720.97,398.48L719.6,396.15L718.88,393.15L718.41,384.21L717.4,378.18L715.6,373.24L707.97,361.9L703.69,351.56L703.48,345.32L702.59,342.89L700.42,341.48L691.63,339.6L687.48,336.9L685.53,335.18L683.98,333.37L683.1,331.47L682.73,329.68L682.07,327.87L680.32,325.95L676.04,322.99L673.88,322.01L671.3,321.22L666.36,320.73L664.89,320.16L663.54,318.94L662.2,316.33L661.3,315.14L658.74,313.21L655.88,311.93L652.93,311.62L650.11,312.64L647.38,315.22L645.94,317.06L644.26,317.22z","Soriano":"M152.01,527.99L150.39,527.25L149.63,525.48L149.41,523.27L149.4,521.27L148.83,519.91L147.45,518.78L140.87,515.3L137.52,514.79L134.34,515.51L131.44,517.55L130.3,518.06L125.29,519.44L124.27,520.24L122.78,524.13L121.67,525.54L118.77,526.17L113.02,523.82L108.53,522.71L106.34,521.05L104.68,520.66L102.9,520.89L99.76,521.83L97.93,521.88L95.61,521.06L91.41,518.52L88.81,518.11L86.06,518.89L84.3,520.49L82.74,522.49L80.62,524.43L78.38,525.38L73.92,526.53L72.42,527.99L71.9,530.72L72.22,532.9L71.59,534.41L68.24,535.21L65.7,534.9L63.51,534.06L61.36,533.55L58.92,534.21L57.37,535.52L57.31,536.77L58.92,540.33L58.98,541.55L58.87,543.13L58.91,544.52L59.76,545.54L61.67,547.38L62.09,547.67L62.28,550.62L61.67,553.58L60.47,555.12L58.92,553.79L58.13,553.67L55.58,551.21L53.81,550.12L48.77,552.84L47.15,554.45L46.71,556.26L46.64,563.03L45.95,566.08L44.26,566.87L39.99,566.14L32.82,566.14L30.05,567.89L21.98,578.52L7.66,587.03L7.63,587.04L8.63,587.88L9.58,591.39L8.56,595.29L3.43,602.11L1.38,605.62L0.61,609.88L1.11,613.64L2.01,617.19L2.5,620.94L0.46,636.36L1.17,651.95L4.02,668.32L4.03,668.32L4.12,668.31L8.9,667.45L11,666.84L24.51,661.16L38.51,651.42L40.91,650.7L43.5,651.01L60.42,655.39L61.21,656.22L62.15,657.46L62.57,658.22L63.3,659.9L63.87,661.7L64.22,662.56L65.11,664.1L65.6,664.74L66.15,665.22L66.56,665.52L67.22,665.88L68.39,666.19L69.93,666.4L72.6,666.28L77.08,665.47L88.81,665.84L90.32,666.26L92.36,667.31L93.44,668.14L94.25,668.94L94.55,669.44L94.8,669.77L94.6,669.55L95.57,670.78L96.28,671.46L97.74,672.52L118.21,679.62L122.43,679.97L131.5,679.08L157.35,672.02L160.11,672.79L163.34,674.3L166.17,676.01L168.73,678.44L171.56,680.65L172.38,681.1L176.62,681.66L189.02,681.65L204.65,684.11L203.45,682.1L200.81,678.47L200.38,677.68L200.05,676.82L199.49,674.98L198.83,670.44L198.47,669.19L198.09,668.15L197.49,666.05L197.07,663.39L196.8,662.37L195.02,658.11L188.76,647.29L188.52,646.64L188.36,646.06L188.41,643.79L190.67,626.12L190.93,625.09L191.26,624.14L191.66,623.33L191.98,622.47L192.24,621.52L192.25,620.44L191.77,619.26L191.04,618.58L190.16,618.06L186.02,616.96L185.12,616.58L183.63,615.55L182.32,614.35L179.24,610.09L178.62,609.48L178.05,608.81L177.56,608.06L177.24,606.98L177.05,605.59L176.97,603.47L176.64,601.17L176.46,600.68L176.44,600.66L176.41,600.58L173.97,597.38L173.57,596.6L173.27,595.71L171.58,588L171.21,587.19L170.76,586.42L170.18,585.75L169.51,585.17L165.67,582.61L165.08,581.94L164.62,581.2L164.28,580.24L164.12,579.07L164.18,577.44L165.82,574.55L181.55,555.7L183.51,554L194.22,540.28L195.2,538.64L197.25,532.99L195.93,533.48L192.18,535.82L185.45,538.81L183.79,539.11L182.01,538.33L181.19,536.42L180.31,531.66L178.77,533.96L176.32,536.62L174.04,537.26L172.38,530.21L170.59,528.05L167.95,526.64L161.83,524.57L160.28,524.31L158.61,524.43L156.82,525.23L153.74,527.52L152.01,527.99z","Salto":"M133.24,134.11L131.92,133.86L130.52,133.37L128.72,132.22L127.74,131.37L127,130.57L124.51,127.1L123.4,125.83L120.87,123.52L111.15,116.19L109.09,114.98L107.46,114.44L103.35,113.98L101.85,114.04L100.81,114.77L100.03,115.44L96.44,120.81L96.43,120.82L96.94,125.14L97.09,132.44L96.92,134.26L96.06,138.47L95.25,141.1L93.39,141.81L89.92,141.39L83.55,143.07L80.75,144.97L79.59,148.06L80.52,150.07L86.85,159.41L88.06,167.59L85.28,173.56L81.49,179.41L79.59,187.14L80.59,194.93L80.58,199.48L79.12,201.49L76,208.13L74.9,209.27L72.42,211.23L71.39,212.39L70.01,216L69.27,223.97L67.81,227.28L65.46,229.33L59.82,232.78L56.96,235.18L55.07,240.61L58.73,245.12L60.5,246.49L60.99,246.23L63.44,244.97L65.69,244.34L68.05,244.64L70.65,245.33L72.32,245.27L73.09,245.15L73.27,245.02L73.3,244.92L73.46,243.24L73.62,242.31L74.11,241.65L74.8,241.21L80.35,239.8L81.53,239.77L83.08,240.04L87.03,241.56L96.95,247.18L98.25,248.34L98.78,248.99L99.21,249.75L101.12,255.95L101.45,256.76L101.88,257.52L102.43,258.19L103.12,258.74L103.88,259.18L104.96,259.59L127.03,264.43L137.74,269.98L142.79,273.57L144.39,274.49L147.97,275.89L151.6,276.4L155.84,276.55L158.6,277.21L160.16,277.83L160.87,278.56L164.15,283.66L165.26,284.95L167.29,286.59L170.68,288.24L182.57,291.68L184.2,292.54L189.74,296.84L191.48,297.31L204.15,298.86L206.09,299.43L207.43,299.44L208.87,299.21L210.94,298.46L212.09,297.83L213.01,297.18L213.66,296.62L214.59,296.3L215.73,296.27L222.32,298.8L225.42,299.55L227.14,299.49L240.11,296.65L241.91,296.65L244.45,297.03L245.88,297.47L246.95,297.99L249.88,299.98L250.8,300.32L251.83,300.51L258.1,300.56L259.75,300.8L260.99,301.16L268.57,306L270.48,306.62L271.52,306.78L279.25,307.06L289.89,310.31L290.85,310.41L292.48,310.37L294.94,309.93L296.93,309.27L297.75,308.64L298.48,307.84L299.23,306.35L299.52,305.51L299.94,303.53L300.88,302.2L305.46,297.29L306.78,295.5L307.6,294.01L307.89,293.01L310.14,291.31L318.05,289.23L318.32,284.36L318.03,281.94L317.5,280.14L317.15,278.2L316.7,270.7L316.36,268.74L315.78,267L314.92,265.47L313.89,264.09L313.49,263.32L313.19,262.51L313.62,260.71L318.06,248.37L318.77,247.13L323.66,242.42L324.35,241.4L326.88,236.04L327.67,234.9L328.74,234.22L331.53,233.22L332.32,232.83L333.24,232.07L334.2,231.01L335.68,228.96L337.52,227.07L338.21,226.56L338.77,225.36L339.22,223.63L340.34,216.96L341.7,213.94L342.58,210.65L341.27,208.87L338.94,206.34L338.39,205.41L338.05,204.36L338.09,203.3L338.25,202.29L338.87,201.07L339.95,199.68L342.07,198.22L344.08,197.25L354.48,194.2L356.37,193.04L357.92,191.57L359.77,187.91L360.79,185.36L364.79,171.61L364.57,171.64L363.72,170.27L363.58,170.16L357.99,165.79L356.8,164.58L355.29,162.49L354.18,161.24L350.35,157.94L348.63,155.89L346.38,152.24L345.31,150.9L342.23,148.22L339.78,146.71L338.79,146.33L314.98,141.09L306.65,138.02L305.46,137.73L303.96,137.52L301.24,137.79L299.76,138.14L298.7,138.67L298.11,139.31L297.59,140.01L296.73,141.62L295.63,144.23L294.75,145.82L294.21,146.52L292.91,147.61L292.24,147.99L288.87,149.39L287.38,150.28L286.73,150.84L284.59,153.54L283.95,154.08L283.2,154.53L281.44,155.09L276.43,155.75L274.72,156.34L273.32,157.22L264.52,164.6L263.15,165.34L261.51,166.01L259.65,166.45L252.44,167.15L248.89,168.15L246.75,168.05L229.74,164.95L226.14,164.74L216.27,165.98L215.28,166.36L213.84,167.15L209.78,170.26L208.98,170.62L208.1,170.89L207.11,171.05L205.61,170.91L196.59,168.2L192.97,166.28L190.11,164.25L183.21,157.34L183.14,157.29L180.9,155.42L179.74,154.72L172.59,152.4L152.73,141.79L147.8,138.27L146.89,137.37L144.44,135.48L143.22,134.97L141.61,134.52L138.54,134.09L133.24,134.11z"};
+const svg=document.getElementById('uymap'),sel=document.getElementById('dsel'),panel=document.getElementById('dpanel'),tab=document.getElementById('dtab');
+const fmt=n=>n.toLocaleString('es-UY',{maximumFractionDigits:1});
+const names=Object.keys(D).sort((a,b)=>a.localeCompare(b,'es'));
+for(const k in D){const t=EA.TCR[k];D[k].o=t&&t[1]?t[1][1]/1000:null}
+const pc=d=>d.g?d.g*1e6/d.p:null;
+const B=['#f2c4b8','#e8836b','#c8371e','#7d1f10'],GR='light-dark(#d6d1ca,#3a3530)';
+const M={
+p:{b:'Habitantes',t:'Cuánta gente vive en cada departamento (Censo 2023)',v:d=>d.p,s:[[60000,'Menos de 60.000'],[100000,'60.000 a 100.000'],[200000,'100.000 a 200.000'],[1e12,'Más de 200.000']]},
+g:{b:'Gasto por habitante',t:'Cuánto gastó la intendencia por cada habitante en 2024',v:pc,s:[[30000,'Menos de $30.000'],[40000,'$30.000 a $40.000'],[55000,'$40.000 a $55.000'],[1e12,'Más de $55.000']]},
+s:{b:'Parte en sueldos',t:'Qué parte del gasto de la intendencia fue a sueldos en 2024',v:d=>d.s,s:[[35,'Menos de 35%'],[50,'35% a 50%'],[1e12,'Más de 50%']]},
+o:{b:'Gastos observados',t:'Gastos que el Tribunal de Cuentas observó en 2024, en millones de pesos',v:d=>d.o,s:[[100,'Menos de $100 millones'],[500,'$100 a $500 millones'],[1e12,'Más de $500 millones']]},
+f:{b:'Funcionarios',t:'Funcionarios de la intendencia cada 10.000 habitantes (2021)',v:d=>d.f,s:[[100,'Menos de 100'],[240,'100 a 240'],[1e12,'Más de 240']]}};
+let met='p';
+const col=d=>{const v=M[met].v(d);if(v==null)return GR;const s=M[met].s,i=s.findIndex(x=>v<x[0]);return B[s.length===3?[0,2,3][i]:i]};
+const chips=document.getElementById('chips');
+for(const k in M){const b=document.createElement('button');b.type='button';b.textContent=M[k].b;b.dataset.k=k;b.setAttribute('aria-pressed',k===met);b.addEventListener('click',()=>{met=k;paint()});chips.appendChild(b)}
+function paint(){for(const b of chips.children)b.setAttribute('aria-pressed',b.dataset.k===met);for(const n of names)els[n].style.fill=col(D[n]);document.getElementById('maptitle').textContent=M[met].t;const s=M[met].s;document.getElementById('scale').innerHTML=s.map((x,i)=>'<span><i style="background:'+B[s.length===3?[0,2,3][i]:i]+'"></i>'+x[1]+'</span>').join('')+'<span><i style="background:'+GR+'"></i>Sin dato</span>'}
+const LB={"Río Negro":[152,472,279,189],"Paysandú":[165,348,294,202],"Flores":[233,615,139,156],"Artigas":[221,91,285,171],"San José":[259,749,122,171],"Colonia":[119,715,221,126],"Rocha":[666,682,174,304],"Montevideo":[333,885,58,42],"Maldonado":[538,794,152,190],"Lavalleja":[520,678,224,232],"Florida":[388,651,216,237],"Canelones":[378,790,165,123],"Treinta y Tres":[629,512,295,136],"Tacuarembó":[400,355,302,284],"Rivera":[477,242,258,225],"Durazno":[364,517,325,191],"Cerro Largo":[616,412,335,242],"Soriano":[104,604,204,169],"Salto":[212,216,310,196]},lbl={};
+const ns='http://www.w3.org/2000/svg',els={};
+for(const n of names){const p=document.createElementNS(ns,'path');p.setAttribute('d',PATHS[n]);p.setAttribute('tabindex','0');p.setAttribute('role','button');p.setAttribute('aria-label',n);
+const t=document.createElementNS(ns,'title');t.textContent=n;p.appendChild(t);
+p.addEventListener('click',()=>show(n));p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(n)}});svg.appendChild(p);els[n]=p;
+const o=document.createElement('option');o.value=n;o.textContent=n;sel.appendChild(o)}
+for(const n of names){const t=document.createElementNS(ns,'text'),[x,y]=LB[n];t.setAttribute('x',x);t.setAttribute('y',y);if(n==='Treinta y Tres'){for(const [i,w] of ['Treinta','y Tres'].entries()){const s=document.createElementNS(ns,'tspan');s.setAttribute('x',x);s.setAttribute('dy',i?'1.1em':'0');s.textContent=w;t.appendChild(s)}}else t.textContent=n;svg.appendChild(t);lbl[n]=t}
+sel.addEventListener('change',()=>show(sel.value));
+const nd='<span class="nd">Sin dato publicado</span>';
+function row(l,v,s){return '<div>'+l+(s?'<small>'+s+'</small>':'')+'</div><div>'+(v??nd)+'</div>'}
+function show(n){const d=D[n];sel.value=n;for(const k in els){els[k].classList.toggle('sel',k===n);lbl[k].classList.toggle('on',k===n)}
+const v=pc(d);let h='<h3 style="font-size:26px">'+n+'</h3><div class="dl">';
+h+=row('Habitantes',fmt(d.p),'Censo 2023');
+h+=row('Parte de la gente del país',fmt(d.p/3499451*100)+'%','vive en este departamento');
+h+=row('Gasto total de la intendencia',d.g?(d.ga?'Unos ':'')+'$ '+fmt(d.g)+' millones':null,'2024'+(d.ga?', cifra aproximada en la prensa':''));
+h+=row('Gasto por habitante',v?'$ '+fmt(Math.round(v)):null,v?'por año, cálculo de Estado Abierto':'');
+h+=row('Parte del gasto que va a sueldos',d.s?(d.sa?'Unos ':'')+fmt(d.s)+'%':(d.sm?'Unos $ '+fmt(d.sm)+' millones':null),'2024');
+h+=row('Inversión en obras por habitante',d.si?'$ '+fmt(d.si):(d.sirank?'Puesto '+d.sirank+' de 19':null),'2024'+(d.inv?', total más de $ '+fmt(d.inv)+' millones':''));
+h+=row('Resultado del año',d.r!=null?(d.r<0?'Déficit de US$ ':'Superávit de US$ ')+fmt(Math.abs(d.r))+' millones':null,'2023');
+h+=row('Funcionarios cada 10.000 habitantes',d.f?fmt(d.f):null,'diciembre de 2021');
+{const t=EA.tcrRow(n);h+=row('Gastos observados por el Tribunal de Cuentas',t[1],'2024, gastos hechos aunque el Tribunal objetó');h+=row('Gastos observados un año antes',t[0],'2023')}
+h+=row('Auspicios de ANCAP',d.a||'<span class="nd">Ninguno en la lista</span>','2024');
+panel.innerHTML=h+'</div>'+EA.cards(n)+'<p class="src">Tribunal de Cuentas: <a href="https://www.tcr.gub.uy/documentos/memoria_anual_2024.pdf">Memoria anual 2024</a> y <a href="https://www.tcr.gub.uy/documentos/memoria_anual_2023.pdf">2023</a>. Fuentes: gasto, sueldos e inversión de la OPP según <a href="https://www.montevideo.com.uy/Noticias/Con-Artigas-en-podio--que-tanto-dinero-destinaron-intendencias-a-sueldos-e-inversiones--uc950384">Montevideo Portal</a> (enero de 2026); población del <a href="https://www5.ine.gub.uy/documents/CENSO%202023/Poblaci%C3%B3n%20estimada,%20crecimiento%20intercensal%20y%20estructura%20por%20sexo%20y%20edad.pdf">INE, Censo 2023</a>; resultado 2023 según <a href="https://www.busqueda.com.uy/economia/intendencias-tuvieron-2023-su-mayor-deficit-presupuestal-conjunto-17-anos-canelones-explico-la-mitad-n5396439">Búsqueda</a>; funcionarios según <a href="https://www.carasycaretas.com.uy/politica/solo-tres-intendencias-se-sostienen-su-recaudacion-n54035">Caras y Caretas</a> (dato de 2021); auspicios de <a href="https://www.ancap.com.uy/2239/1/inversion-publicidad.html">ANCAP</a>. Ojo: los datos son de años distintos. Consultado el 16/12/2026.</p>'}
+tab.innerHTML=names.map(n=>{const d=D[n],v=pc(d);return '<tr><td>'+n+'</td><td class="r">'+fmt(d.p)+'</td><td class="r">'+(d.g?(d.ga?'≈ ':'')+'$ '+fmt(d.g)+' mill.':'Sin dato')+'</td><td class="r">'+(v?'$ '+fmt(Math.round(v)):'Sin dato')+'</td></tr>'}).join('');
+paint();show('Canelones');
+{const cdep=document.getElementById('cdep'),cdir=document.getElementById('cdir'),ctab=document.getElementById('ctab'),L=EA.L;
+for(const n of names){const o=document.createElement('option');o.value=n;o.textContent=n;cdep.appendChild(o)}
+const deps=new Set(L.map(x=>x.dep)),nd=L.filter(x=>x.dir).length;
+document.getElementById('csum').innerHTML='<div class="card"><b class="k">'+L.length+'</b>compras revisadas</div><div class="card"><b class="k">'+deps.size+'</b>intendencias con compras</div><div class="card"><b class="k">'+nd+'</b>compras directas, sin licitación</div>';
+const draw=()=>{const r=L.filter(x=>(!cdep.value||x.dep===cdep.value)&&(!cdir.checked||x.dir));ctab.innerHTML=r.length?r.map(EA.row).join(''):'<tr><td colspan="7">No hay compras con ese filtro.</td></tr>'};
+cdep.addEventListener('change',draw);cdir.addEventListener('change',draw);
+sel.addEventListener('change',()=>{cdep.value=sel.value;draw()});
+draw();}
+}
+</script>
+</body>
+</html>

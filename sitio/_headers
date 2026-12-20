@@ -1,0 +1,10 @@
+# Netlify: los datos abiertos se pueden leer desde cualquier sitio web
+/datos/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+
+/datos/*.csv
+  Content-Type: text/csv; charset=utf-8
+
+/datos/*.json
+  Content-Type: application/json; charset=utf-8

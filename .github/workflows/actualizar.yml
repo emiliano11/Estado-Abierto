@@ -1,0 +1,42 @@
+name: Actualizar compras cada semana
+
+on:
+  schedule:
+    - cron: "0 9 * * 1"   # lunes 9:00 UTC = 6:00 de Uruguay
+  workflow_dispatch:       # botón "Run workflow" para correrlo a mano
+
+permissions:
+  contents: write   # para guardar los datos nuevos en el repositorio
+  issues: write     # para avisar si salió una fuente nueva
+
+concurrency: actualizar
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Bajar compras nuevas y rearmar la página
+        run: python3 scripts/actualizar.py
+
+      - name: Guardar los cambios (Netlify publica solo al ver el cambio)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos sitio
+          if git diff --cached --quiet; then
+            echo "No hubo cambios esta semana."
+          else
+            git commit -m "Compras de la semana: $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Avisar si salió una fuente nueva
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -s datos/avisos-nuevos.txt ]; then
+            gh issue create --title "Hay datos nuevos para cargar en Estado Abierto" --body-file datos/avisos-nuevos.txt
+          fi

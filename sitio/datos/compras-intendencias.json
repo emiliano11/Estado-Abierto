@@ -1,0 +1,7 @@
+{
+ "compras": [],
+ "fuente": "ARCE, datos abiertos Open Contracting (comprasestatales.gub.uy/ocds)",
+ "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
+ "nota": "Montos = suma de cantidad x precio unitario, sin impuestos. Armado automático, puede tener errores.",
+ "revisado": "pendiente (la primera revisión corre al conectar GitHub)"
+}

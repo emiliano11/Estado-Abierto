@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compras de la semana · Estado Abierto</title>
+<meta name="description" content="Las compras nuevas de las intendencias de Uruguay, publicadas por ARCE: qué compraron, a qué empresa y por cuánto. Se actualiza solo cada lunes.">
+<meta property="og:title" content="Compras de la semana de las intendencias">
+<meta property="og:description" content="Qué compraron las intendencias, a qué empresa y por cuánto. Se actualiza solo cada lunes con los datos abiertos de ARCE.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://estadoabierto.uy/semana/">
+<meta property="og:site_name" content="Estado Abierto">
+<link rel="canonical" href="https://estadoabierto.uy/semana/">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f2ee,#141311);--ink:light-dark(#141210,#ece8e2);--mute:light-dark(#5b554e,#a8a199);--panel:light-dark(#ffffff,#1f1c19);--line:light-dark(#d8d3cb,#38332e);--acc:light-dark(#b8321b,#ff7a5f)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.top{font-size:14px;background:light-dark(#fff,#111);border-bottom:1px solid var(--line);padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.top a{color:inherit}.top a:first-child{font-weight:700;text-decoration:none}
+.in{max-width:900px;margin:0 auto;padding:0 18px}
+header{padding:34px 0 10px}
+.tag{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);font-weight:700}
+h1{font-size:clamp(28px,6vw,44px);line-height:1.1;margin:8px 0 10px}
+.lead{color:var(--mute);margin:0 0 6px;font-size:18px}
+.rev{font-size:14px;color:var(--mute)}
+.note{border-left:4px solid var(--acc);background:var(--panel);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;font-size:15px}
+.note p{margin:0}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0}
+.res div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
+.res b{display:block;font-size:24px}
+.res span{color:var(--mute);font-size:14px}
+.fil{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:14px 0}
+select{font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:inherit}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.card h3{margin:0 0 4px;font-size:17px}
+.meta{color:var(--mute);font-size:14px}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;border:1px solid var(--acc);color:var(--acc);margin-left:6px}
+.card ul{margin:8px 0 6px;padding-left:20px;font-size:15px}
+.card a{color:var(--acc)}
+.mas{font:inherit;margin:14px 0 30px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:inherit;cursor:pointer}
+footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--mute);font-size:14px}
+footer a{color:var(--acc)}
+</style>
+</head>
+<body>
+<div class="top" role="navigation" aria-label="Estado Abierto"><a href="/">Estado Abierto</a><a href="/gasto/">En qué gasta el Estado</a><a href="/intendencias/">Intendencias a revisar</a><a href="/semana/" aria-current="page">Compras de la semana</a><a href="/datos/">Datos abiertos</a></div>
+<header class="in">
+ <span class="tag">Se actualiza solo cada lunes</span>
+ <h1>Compras nuevas de las intendencias</h1>
+ <p class="lead">Lo que las intendencias y juntas departamentales compraron en los últimos 120 días, según lo que publican en ARCE: qué, a qué empresa y por cuánto.</p>
+ <p class="rev">Datos revisados el pendiente (la primera revisión corre al conectar GitHub).</p>
+</header>
+<main class="in">
+ <div class="note" role="note"><p><b>Esta lista la arma un programa automático.</b> Cada lunes baja los datos abiertos de compras estatales (ARCE) y se queda con las de gobiernos departamentales. No revisa a mano cada compra: si algo no cierra, la ficha oficial manda. Los montos son la suma de cantidad por precio unitario, <b>sin impuestos</b>. Quién firmó cada gasto no está acá, porque sale de actas escaneadas que revisamos a mano en <a href="/gasto/">la página del mapa</a>. Si ves un error, escribí a <a href="mailto:centralabsuy@gmail.com">centralabsuy@gmail.com</a>.</p></div>
+ <div class="res" id="res"></div>
+ <div class="fil">
+  <label>Departamento <select id="dep"><option value="">Todos</option></select></label>
+  <label><input type="checkbox" id="dir"> Solo compras directas</label>
+ </div>
+ <div id="lista"></div>
+ <button class="mas" id="mas" hidden>Ver más</button>
+</main>
+<footer class="in">Fuente: Agencia Reguladora de Compras Estatales (ARCE), datos abiertos en el estándar Open Contracting. Licencia de los datos de origen: Licencia de Datos Abiertos de Uruguay. Los datos armados están en <a href="/datos/compras-intendencias.json">compras-intendencias.json</a> (CC BY 4.0). Estado Abierto es un proyecto de Centra Labs, de código abierto.</footer>
+<script id="datos" type="application/json">[]</script>
+<script>
+(()=>{
+const C=JSON.parse(document.getElementById("datos").textContent);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const MON={UYU:"$",USD:"US$",UYI:"UI",EUR:"€"};
+const plata=(m)=>Object.entries(m||{}).map(([k,v])=>(MON[k]||k)+" "+Number(v).toLocaleString("es-UY",{maximumFractionDigits:0})).join(" + ")||"sin monto publicado";
+const fecha=s=>s?s.split("-").reverse().join("/"):"";
+const dep=document.getElementById("dep"),dir=document.getElementById("dir"),lista=document.getElementById("lista"),mas=document.getElementById("mas");
+[...new Set(C.map(c=>c.departamento))].sort((a,b)=>a.localeCompare(b,"es")).forEach(d=>{const o=document.createElement("option");o.value=o.textContent=d;dep.appendChild(o)});
+let cuantos=30;
+function pintar(){
+ const f=C.filter(c=>(!dep.value||c.departamento===dep.value)&&(!dir.checked||c.directa));
+ const tot={};f.forEach(c=>c.adjudicaciones.forEach(a=>Object.entries(a.montos_sin_impuestos||{}).forEach(([k,v])=>tot[k]=(tot[k]||0)+v)));
+ const nd=f.filter(c=>c.directa).length;
+ document.getElementById("res").innerHTML=
+  `<div><b>${f.length}</b><span>compras publicadas</span></div>`+
+  `<div><b>${f.length?Math.round(100*nd/f.length):0}%</b><span>fueron compras directas</span></div>`+
+  `<div><b>${new Set(f.map(c=>c.departamento)).size}</b><span>departamentos</span></div>`+
+  `<div><b style="font-size:17px">${esc(plata(tot))}</b><span>en total, sin impuestos</span></div>`;
+ if(!f.length){lista.innerHTML='<p class="meta">No hay compras publicadas con ese filtro en este período.</p>';mas.hidden=true;return}
+ lista.innerHTML=f.slice(0,cuantos).map(c=>{
+  const ad=c.adjudicaciones.map(a=>{
+   const arts=(a.articulos||[]).slice(0,4).map(x=>`<li>${esc(x.descripcion||"Artículo sin descripción")}: ${esc(x.cantidad)} ${esc(x.unidad)}${x.precio_unitario!=null?` a ${esc(MON[x.moneda]||x.moneda)} ${Number(x.precio_unitario).toLocaleString("es-UY")} c/u`:""}</li>`).join("");
+   const resto=(a.articulos||[]).length>4?`<li>y ${a.articulos.length-4} artículos más (ver ficha)</li>`:"";
+   return `<p style="margin:8px 0 0"><b>${esc(a.empresa||"Empresa no informada")}</b> · ${esc(plata(a.montos_sin_impuestos))}</p><ul>${arts}${resto}</ul>`}).join("");
+  return `<article class="card"><h3>${esc(c.tipo_comprador)} de ${esc(c.departamento)}${c.directa?'<span class="pill">Compra directa</span>':""}</h3>
+  <div class="meta">${esc(c.procedimiento||"")}${c.titulo?" · "+esc(c.titulo):""} · publicada el ${esc(fecha(c.publicada))}</div>${ad}
+  <a href="${esc(c.ficha)}" rel="noopener">Ver la ficha oficial en ARCE</a></article>`}).join("");
+ mas.hidden=f.length<=cuantos;
+}
+dep.onchange=dir.onchange=()=>{cuantos=30;pintar()};
+mas.onclick=()=>{cuantos+=30;pintar()};
+pintar();
+})();
+</script>
+</body>
+</html>

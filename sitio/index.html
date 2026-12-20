@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estado Abierto · Datos públicos del Estado uruguayo, explicados</title>
+<meta name="description" content="Estado Abierto explica con datos públicos y fuentes a la vista en qué gasta el Estado uruguayo y qué revisar en las intendencias. Un proyecto de Centra Labs.">
+<meta property="og:title" content="Estado Abierto">
+<meta property="og:description" content="Datos públicos del Estado uruguayo, explicados con su fuente al lado.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://estadoabierto.uy/">
+<meta property="og:site_name" content="Estado Abierto">
+<link rel="canonical" href="https://estadoabierto.uy/">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f2ee,#141311);--ink:light-dark(#141210,#ece8e2);--mute:light-dark(#5b554e,#a8a199);--panel:light-dark(#ffffff,#1f1c19);--line:light-dark(#d8d3cb,#38332e);--acc:light-dark(#b8321b,#ff7a5f)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.in{max-width:880px;margin:0 auto;padding:0 20px}
+header{padding:56px 0 28px}
+.tag{display:inline-block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);font-weight:700}
+h1{font-size:clamp(34px,7vw,56px);line-height:1.05;margin:10px 0 14px}
+.lead{font-size:clamp(18px,2.6vw,21px);color:var(--mute);max-width:40em;margin:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:30px 0}
+a.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;color:inherit;text-decoration:none}
+a.card:hover,a.card:focus-visible{border-color:var(--acc)}
+.card h2{margin:0 0 8px;font-size:22px}
+.card p{margin:0 0 14px;color:var(--mute)}
+.card span{color:var(--acc);font-weight:700}
+.note{border-left:4px solid var(--acc);background:var(--panel);padding:14px 18px;border-radius:0 10px 10px 0;margin:10px 0 34px}
+.note p{margin:0}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);font-size:15px}
+footer a,.note a{color:var(--acc)}
+</style>
+</head>
+<body>
+<header class="in">
+ <span class="tag">Un proyecto de Centra Labs</span>
+ <h1>Estado Abierto</h1>
+ <p class="lead">Datos públicos del Estado uruguayo, explicados en palabras simples y con la fuente al lado de cada cifra.</p>
+</header>
+<main class="in">
+ <div class="cards">
+  <a class="card" href="/gasto/">
+   <h2>En qué gasta el Estado uruguayo</h2>
+   <p>Cuánto entra, cuánto sale, de dónde viene la plata y a qué se destina. Con mapa por departamento y una calculadora.</p>
+   <span>Ver la página →</span>
+  </a>
+  <a class="card" href="/intendencias/">
+   <h2>Intendencias a revisar</h2>
+   <p>Gastos que observó el Tribunal de Cuentas, compras artículo por artículo y obras públicas, con preguntas listas para hacer.</p>
+   <span>Ver la página →</span>
+  </a>
+  <a class="card" href="/semana/">
+   <h2>Compras de la semana</h2>
+   <p>Lo que compraron las intendencias en los últimos meses, a qué empresa y por cuánto. Se actualiza solo cada lunes con los datos abiertos de ARCE.</p>
+   <span>Ver la página →</span>
+  </a>
+  <a class="card" href="/datos/">
+   <h2>Datos abiertos</h2>
+   <p>Todas las compras de las intendencias que vamos guardando, para descargar gratis en CSV o JSON, por departamento y por mes.</p>
+   <span>Ver los datos →</span>
+  </a>
+ </div>
+ <div class="note" role="note">
+  <p><b>Lo arma una IA.</b> Una inteligencia artificial (Claude, de Anthropic) lee las fuentes públicas, hace las cuentas y escribe los textos. Puede equivocarse, por eso cada dato tiene su fuente para que lo compruebes. Si ves un error, escribí a <a href="mailto:centralabsuy@gmail.com">centralabsuy@gmail.com</a>.</p>
+ </div>
+</main>
+<footer class="in">
+ Estado Abierto es un proyecto independiente de Centra Labs, de código abierto. Redes: @estadoabiertouy.
+</footer>
+</body>
+</html>

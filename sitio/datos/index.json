@@ -1,0 +1,206 @@
+{
+ "articulos_csv": "/datos/articulos.csv",
+ "base": "https://estadoabierto.uy",
+ "campos_articulos_csv": {
+  "cantidad": "Cantidad",
+  "compra_directa": "si o no",
+  "comprador": "Organismo que compró",
+  "departamento": "Departamento",
+  "descripcion": "Artículo",
+  "empresa": "Empresa adjudicada",
+  "ficha": "Enlace a la ficha oficial",
+  "id_compra": "Número de la compra en ARCE",
+  "moneda": "Moneda del precio",
+  "precio_unitario": "Precio unitario sin impuestos",
+  "publicada": "Fecha de publicación (AAAA-MM-DD)",
+  "subtotal": "Cantidad x precio unitario",
+  "unidad": "Unidad"
+ },
+ "campos_compras_csv": {
+  "articulos": "Cantidad de artículos adjudicados a esa empresa",
+  "compra_directa": "si o no (ARCE no manda llamado en las compras directas)",
+  "comprador": "Nombre del organismo tal como figura en ARCE",
+  "departamento": "Departamento del organismo que compró",
+  "empresa": "Empresa o empresas adjudicadas",
+  "fecha_adjudicacion": "Fecha de la adjudicación (AAAA-MM-DD)",
+  "ficha": "Enlace a la ficha oficial de la compra en ARCE",
+  "guid": "Identificador del aviso de ARCE",
+  "id_compra": "Número de la compra en ARCE",
+  "monto_usd": "Suma en dólares, sin impuestos",
+  "monto_uyu": "Suma en pesos uruguayos, sin impuestos",
+  "otros_montos": "Montos en otras monedas, como MONEDA:monto separados por ;",
+  "procedimiento": "Tipo de procedimiento según ARCE",
+  "publicada": "Fecha en que ARCE publicó la adjudicación (AAAA-MM-DD)",
+  "tipo_comprador": "Intendencia o Junta Departamental",
+  "titulo": "Objeto de la compra"
+ },
+ "contacto": "centralabsuy@gmail.com",
+ "desde": null,
+ "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
+ "hasta": null,
+ "intendencias": [
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/artigas.csv",
+   "departamento": "Artigas",
+   "json": "/datos/intendencias/artigas.json",
+   "monto_uyu": 0
+  },
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/canelones.csv",
+   "departamento": "Canelones",
+   "json": "/datos/intendencias/canelones.json",
+   "monto_uyu": 0
+  },
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/cerro-largo.csv",
+   "departamento": "Cerro Largo",
+   "json": "/datos/intendencias/cerro-largo.json",
+   "monto_uyu": 0
+  },
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/colonia.csv",
+   "departamento": "Colonia",
+   "json": "/datos/intendencias/colonia.json",
+   "monto_uyu": 0
+  },
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/durazno.csv",
+   "departamento": "Durazno",
+   "json": "/datos/intendencias/durazno.json",
+   "monto_uyu": 0
+  },
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/flores.csv",
+   "departamento": "Flores",
+   "json": "/datos/intendencias/flores.json",
+   "monto_uyu": 0
+  },
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/florida.csv",
+   "departamento": "Florida",
+   "json": "/datos/intendencias/florida.json",
+   "monto_uyu": 0
+  },
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/lavalleja.csv",
+   "departamento": "Lavalleja",
+   "json": "/datos/intendencias/lavalleja.json",
+   "monto_uyu": 0
+  },
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/maldonado.csv",
+   "departamento": "Maldonado",
+   "json": "/datos/intendencias/maldonado.json",
+   "monto_uyu": 0
+  },
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/montevideo.csv",
+   "departamento": "Montevideo",
+   "json": "/datos/intendencias/montevideo.json",
+   "monto_uyu": 0
+  },
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/paysandu.csv",
+   "departamento": "Paysandú",
+   "json": "/datos/intendencias/paysandu.json",
+   "monto_uyu": 0
+  },
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/rio-negro.csv",
+   "departamento": "Río Negro",
+   "json": "/datos/intendencias/rio-negro.json",
+   "monto_uyu": 0
+  },
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/rivera.csv",
+   "departamento": "Rivera",
+   "json": "/datos/intendencias/rivera.json",
+   "monto_uyu": 0
+  },
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/rocha.csv",
+   "departamento": "Rocha",
+   "json": "/datos/intendencias/rocha.json",
+   "monto_uyu": 0
+  },
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/salto.csv",
+   "departamento": "Salto",
+   "json": "/datos/intendencias/salto.json",
+   "monto_uyu": 0
+  },
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/san-jose.csv",
+   "departamento": "San José",
+   "json": "/datos/intendencias/san-jose.json",
+   "monto_uyu": 0
+  },
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/soriano.csv",
+   "departamento": "Soriano",
+   "json": "/datos/intendencias/soriano.json",
+   "monto_uyu": 0
+  },
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/tacuarembo.csv",
+   "departamento": "Tacuarembó",
+   "json": "/datos/intendencias/tacuarembo.json",
+   "monto_uyu": 0
+  },
+  {
+   "compras": 0,
+   "compras_directas": 0,
+   "csv": "/datos/intendencias/treinta-y-tres.csv",
+   "departamento": "Treinta y Tres",
+   "json": "/datos/intendencias/treinta-y-tres.json",
+   "monto_uyu": 0
+  }
+ ],
+ "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
+ "meses": [],
+ "nombre": "Estado Abierto: compras de las intendencias y juntas departamentales de Uruguay",
+ "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",
+ "revisado": "20/12/2026",
+ "todas": {
+  "compras": 0,
+  "csv": "/datos/compras.csv",
+  "json": "/datos/compras.json"
+ },
+ "ultimos_120_dias": "/datos/compras-intendencias.json"
+}
