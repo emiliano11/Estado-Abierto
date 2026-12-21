@@ -13,10 +13,15 @@
 <meta property="og:site_name" content="Estado Abierto">
 <link rel="canonical" href="https://estadoabierto.uy/datos/">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f4f2ee,#141311);--ink:light-dark(#141210,#ece8e2);--mute:light-dark(#5b554e,#a8a199);--panel:light-dark(#ffffff,#1f1c19);--line:light-dark(#d8d3cb,#38332e);--acc:light-dark(#b8321b,#ff7a5f)}
+/* Colores claro y oscuro que entienden también los navegadores viejos de celular */
+:root{--ld1:#f4f2ee;--ld2:#141210;--ld3:#5b554e;--ld4:#ffffff;--ld5:#d8d3cb;--ld6:#b8321b;--ld7:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ld1:#141311;--ld2:#ece8e2;--ld3:#a8a199;--ld4:#1f1c19;--ld5:#38332e;--ld6:#ff7a5f;--ld7:#111}}
+:root[data-theme=dark]{--ld1:#141311;--ld2:#ece8e2;--ld3:#a8a199;--ld4:#1f1c19;--ld5:#38332e;--ld6:#ff7a5f;--ld7:#111}
+
+:root{color-scheme:light dark;--bg:var(--ld1);--ink:var(--ld2);--mute:var(--ld3);--panel:var(--ld4);--line:var(--ld5);--acc:var(--ld6)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.top{font-size:14px;background:light-dark(#fff,#111);border-bottom:1px solid var(--line);padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.top{font-size:14px;background:var(--ld7);border-bottom:1px solid var(--line);padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px}
 .top a{color:inherit}.top a:first-child{font-weight:700;text-decoration:none}
 .in{max-width:900px;margin:0 auto;padding:0 18px}
 header{padding:34px 0 10px}
@@ -45,7 +50,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--mute);fo
 </style>
 </head>
 <body>
-<div class="top" role="navigation" aria-label="Estado Abierto"><a href="/">Estado Abierto</a><a href="/gasto/">En qué gasta el Estado</a><a href="/intendencias/">Intendencias a revisar</a><a href="/semana/">Compras de la semana</a><a href="/datos/" aria-current="page">Datos abiertos</a></div>
+<div class="top" role="navigation" aria-label="Estado Abierto"><a href="/">Estado Abierto</a><a href="/gasto/">En qué gasta el Estado</a><a href="/intendencias/">Intendencias a revisar</a><a href="/semana/">Compras de la semana</a><a href="/pedidos/">Pedidos</a><a href="/datos/" aria-current="page">Datos abiertos</a></div>
 <header class="in">
  <span class="tag">Gratis, sin registrarse · Se actualiza cada lunes</span>
  <h1>Datos abiertos de las compras de las intendencias</h1>
