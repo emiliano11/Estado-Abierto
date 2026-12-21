@@ -14,7 +14,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "RODRIGUEZ BELSAGUI ANA VALERIA",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-17",
      "montos_sin_impuestos": {
       "UYU": 40000.0
@@ -23,11 +23,11 @@
    ],
    "comprador": "Junta Departamental de Maldonado",
    "departamento": "Maldonado",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390885",
    "guid": "adjudicacion-1390885",
    "id": "1390885",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-30",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -60,11 +60,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390844",
    "guid": "adjudicacion-1390844",
    "id": "1390844",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-30",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -97,11 +97,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390830",
    "guid": "adjudicacion-1390830",
    "id": "1390830",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-30",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -134,11 +134,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386610",
    "guid": "adjudicacion-1386610",
    "id": "1386610",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-30",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -155,7 +155,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "ZENI STRIPPE ANA BEATRIZ",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-27",
      "montos_sin_impuestos": {
       "UYU": 90000.0
@@ -164,11 +164,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1385356",
    "guid": "adjudicacion-1385356",
    "id": "1385356",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-30",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -185,7 +185,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "HELGUERA GILENE BAUTISTA",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-10",
      "montos_sin_impuestos": {
       "UYU": 643992.0
@@ -194,11 +194,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390409",
    "guid": "adjudicacion-1390409",
    "id": "1390409",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-27",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -224,11 +224,11 @@
    ],
    "comprador": "Junta Departamental de Montevideo",
    "departamento": "Montevideo",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390408",
    "guid": "adjudicacion-1390408",
    "id": "1390408",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-27",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -254,11 +254,11 @@
    ],
    "comprador": "Junta Departamental de Montevideo",
    "departamento": "Montevideo",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390400",
    "guid": "adjudicacion-1390400",
    "id": "1390400",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-27",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -284,11 +284,11 @@
    ],
    "comprador": "Junta Departamental de Montevideo",
    "departamento": "Montevideo",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390396",
    "guid": "adjudicacion-1390396",
    "id": "1390396",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-27",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -305,7 +305,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "THUL BORLANDELLI SANTIAGO ALFONSO",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-20",
      "montos_sin_impuestos": {
       "UYU": 327868.85
@@ -314,11 +314,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390327",
    "guid": "adjudicacion-1390327",
    "id": "1390327",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-27",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -372,11 +372,11 @@
    ],
    "comprador": "Junta Departamental de Treinta y Tres",
    "departamento": "Treinta y Tres",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390228",
    "guid": "adjudicacion-1390228",
    "id": "1390228",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-27",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -393,7 +393,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "NOCEDO SILVA ROBERTO",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-25",
      "montos_sin_impuestos": {
       "UYU": 13636.36
@@ -402,11 +402,11 @@
    ],
    "comprador": "Junta Departamental de Treinta y Tres",
    "departamento": "Treinta y Tres",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390202",
    "guid": "adjudicacion-1390202",
    "id": "1390202",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-27",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -423,7 +423,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "GOICOECHEA PIMIENTA OSCAR MARIANO",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-16",
      "montos_sin_impuestos": {
       "UYU": 14000.0
@@ -432,11 +432,11 @@
    ],
    "comprador": "Junta Departamental de Treinta y Tres",
    "departamento": "Treinta y Tres",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390196",
    "guid": "adjudicacion-1390196",
    "id": "1390196",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-27",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -467,7 +467,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "ALPUY GONZALEZ ADRIANA RAQUEL",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-20",
      "montos_sin_impuestos": {
       "UYU": 711229.0
@@ -476,11 +476,11 @@
    ],
    "comprador": "Intendencia de Flores",
    "departamento": "Flores",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1382685",
    "guid": "adjudicacion-1382685",
    "id": "1382685",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-26",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -963,7 +963,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "CASALES LIGORI ELIZABETH RITA",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-26",
      "montos_sin_impuestos": {
       "UYU": 16550.0
@@ -1079,7 +1079,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "CANALDA GUGLIELMO ESTEFANIA DANIELA",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-26",
      "montos_sin_impuestos": {
       "UYU": 500.0
@@ -1088,11 +1088,11 @@
    ],
    "comprador": "Junta Departamental de Montevideo",
    "departamento": "Montevideo",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1379893",
    "guid": "adjudicacion-1379893",
    "id": "1379893",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-26",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -1533,11 +1533,11 @@
    ],
    "comprador": "Junta Departamental de Montevideo",
    "departamento": "Montevideo",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1379861",
    "guid": "adjudicacion-1379861",
    "id": "1379861",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-26",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -1554,7 +1554,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "CASSERES LINO ALBERTO",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-25",
      "montos_sin_impuestos": {
       "UYU": 284396.0
@@ -1563,11 +1563,11 @@
    ],
    "comprador": "Intendencia de Treinta y Tres",
    "departamento": "Treinta y Tres",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1378674",
    "guid": "adjudicacion-1378674",
    "id": "1378674",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-26",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1593,11 +1593,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1371338",
    "guid": "adjudicacion-1371338",
    "id": "1371338",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-26",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1630,11 +1630,11 @@
    ],
    "comprador": "Intendencia de Tacuarembó",
    "departamento": "Tacuarembó",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1346416",
    "guid": "adjudicacion-1346416",
    "id": "1346416",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-26",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1667,11 +1667,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1389690",
    "guid": "adjudicacion-1389690",
    "id": "1389690",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1769,7 +1769,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "BUGAIOV AZURICA ALVARO MARTIN",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-19",
      "montos_sin_impuestos": {
       "UYU": 63932.5
@@ -1799,7 +1799,7 @@
        "unidad": "KG"
       }
      ],
-     "empresa": "SPATZNER BOGDANOWICZ EDUARDO JOSEPH",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-19",
      "montos_sin_impuestos": {
       "UYU": 257502.0
@@ -1808,11 +1808,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1379958",
    "guid": "adjudicacion-1379958",
    "id": "1379958",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1838,11 +1838,11 @@
    ],
    "comprador": "Intendencia de Flores",
    "departamento": "Flores",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1378600",
    "guid": "adjudicacion-1378600",
    "id": "1378600",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1868,11 +1868,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375345",
    "guid": "adjudicacion-1375345",
    "id": "1375345",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1905,11 +1905,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1374791",
    "guid": "adjudicacion-1374791",
    "id": "1374791",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1942,11 +1942,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1371676",
    "guid": "adjudicacion-1371676",
    "id": "1371676",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1963,7 +1963,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "GIMENEZ BARRAGAN DARWIN GUZMAN",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-10-16",
      "montos_sin_impuestos": {
       "UYU": 1131147.59
@@ -1972,11 +1972,11 @@
    ],
    "comprador": "Intendencia de Flores",
    "departamento": "Flores",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1371448",
    "guid": "adjudicacion-1371448",
    "id": "1371448",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2053,11 +2053,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1371426",
    "guid": "adjudicacion-1371426",
    "id": "1371426",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2125,11 +2125,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1367108",
    "guid": "adjudicacion-1367108",
    "id": "1367108",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2146,7 +2146,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "NOCEDO SILVA ROBERTO",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-20",
      "montos_sin_impuestos": {
       "UYU": 13636.36
@@ -2155,11 +2155,11 @@
    ],
    "comprador": "Junta Departamental de Treinta y Tres",
    "departamento": "Treinta y Tres",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1389208",
    "guid": "adjudicacion-1389208",
    "id": "1389208",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-24",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -2176,7 +2176,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "GONZALEZ SANTANA LUIS ALBERTO",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-16",
      "montos_sin_impuestos": {
       "UYU": 13636.36
@@ -2185,11 +2185,11 @@
    ],
    "comprador": "Junta Departamental de Treinta y Tres",
    "departamento": "Treinta y Tres",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1389181",
    "guid": "adjudicacion-1389181",
    "id": "1389181",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-24",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -2213,7 +2213,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "SELLANES FERRADA SERGIO ARIEL",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-18",
      "montos_sin_impuestos": {
       "UYU": 4225.14
@@ -2222,11 +2222,11 @@
    ],
    "comprador": "Junta Departamental de Treinta y Tres",
    "departamento": "Treinta y Tres",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1389011",
    "guid": "adjudicacion-1389011",
    "id": "1389011",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-24",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -2250,7 +2250,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "COLOMBO SANCHEZ PABLO ANDRES",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-23",
      "montos_sin_impuestos": {
       "UYU": 270158.0
@@ -2312,11 +2312,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1384754",
    "guid": "adjudicacion-1384754",
    "id": "1384754",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2354,7 +2354,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "COLOMBO SANCHEZ PABLO ANDRES",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-20",
      "montos_sin_impuestos": {
       "UYU": 132000.0
@@ -2379,11 +2379,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1384027",
    "guid": "adjudicacion-1384027",
    "id": "1384027",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2409,11 +2409,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1383411",
    "guid": "adjudicacion-1383411",
    "id": "1383411",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2439,11 +2439,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1383370",
    "guid": "adjudicacion-1383370",
    "id": "1383370",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2469,11 +2469,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1381483",
    "guid": "adjudicacion-1381483",
    "id": "1381483",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2499,11 +2499,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1381216",
    "guid": "adjudicacion-1381216",
    "id": "1381216",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2529,11 +2529,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1381123",
    "guid": "adjudicacion-1381123",
    "id": "1381123",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2649,11 +2649,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1379784",
    "guid": "adjudicacion-1379784",
    "id": "1379784",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2670,7 +2670,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "QUINTANA MILANO GUSTAVO ENZO",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-09",
      "montos_sin_impuestos": {
       "UYU": 495999.96
@@ -2679,11 +2679,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1379681",
    "guid": "adjudicacion-1379681",
    "id": "1379681",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2709,11 +2709,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1377094",
    "guid": "adjudicacion-1377094",
    "id": "1377094",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2755,11 +2755,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1377026",
    "guid": "adjudicacion-1377026",
    "id": "1377026",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2785,11 +2785,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375301",
    "guid": "adjudicacion-1375301",
    "id": "1375301",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2815,11 +2815,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375294",
    "guid": "adjudicacion-1375294",
    "id": "1375294",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2859,11 +2859,11 @@
    ],
    "comprador": "Intendencia de Florida",
    "departamento": "Florida",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1368759",
    "guid": "adjudicacion-1368759",
    "id": "1368759",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2889,11 +2889,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1369095",
    "guid": "adjudicacion-1369095",
    "id": "1369095",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-23",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2919,11 +2919,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1388651",
    "guid": "adjudicacion-1388651",
    "id": "1388651",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-20",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2956,11 +2956,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1374389",
    "guid": "adjudicacion-1374389",
    "id": "1374389",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-20",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2984,7 +2984,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "HUBER RUETALO OSVALDO JOSE",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-13",
      "montos_sin_impuestos": {
       "UYU": 3962750.0
@@ -2993,11 +2993,11 @@
    ],
    "comprador": "Intendencia de Río Negro",
    "departamento": "Río Negro",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1366309",
    "guid": "adjudicacion-1366309",
    "id": "1366309",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-20",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3023,11 +3023,11 @@
    ],
    "comprador": "Intendencia de Artigas",
    "departamento": "Artigas",
-   "directa": true,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1361017",
    "guid": "adjudicacion-1361017",
    "id": "1361017",
-   "procedimiento": "Compra directa",
+   "procedimiento": "Licitación Abreviada 11/2026",
    "publicada": "2026-11-20",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3053,11 +3053,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1357300",
    "guid": "adjudicacion-1357300",
    "id": "1357300",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-20",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3090,11 +3090,11 @@
    ],
    "comprador": "Junta Departamental de Montevideo",
    "departamento": "Montevideo",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1388325",
    "guid": "adjudicacion-1388325",
    "id": "1388325",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-19",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -3120,11 +3120,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1388185",
    "guid": "adjudicacion-1388185",
    "id": "1388185",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-19",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3150,11 +3150,11 @@
    ],
    "comprador": "Junta Departamental de Treinta y Tres",
    "departamento": "Treinta y Tres",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387966",
    "guid": "adjudicacion-1387966",
    "id": "1387966",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-19",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -3187,11 +3187,11 @@
    ],
    "comprador": "Intendencia de Florida",
    "departamento": "Florida",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1378648",
    "guid": "adjudicacion-1378648",
    "id": "1378648",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-19",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3208,7 +3208,7 @@
        "unidad": "M3"
       }
      ],
-     "empresa": "RAMIREZ SIRI MARIA GENOVEVA AGUSTINA",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-12",
      "montos_sin_impuestos": {
       "UYU": 4015515.0
@@ -3217,11 +3217,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1372961",
    "guid": "adjudicacion-1372961",
    "id": "1372961",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-19",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3238,7 +3238,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "RAVAZZANI ODDONE ALEJANDRO RAFAEL",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-10",
      "montos_sin_impuestos": {
       "UYU": 280860.66
@@ -3247,11 +3247,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387906",
    "guid": "adjudicacion-1387906",
    "id": "1387906",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-18",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3268,7 +3268,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "GONZALEZ SANTANA LUIS ALBERTO",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-13",
      "montos_sin_impuestos": {
       "UYU": 13636.36
@@ -3277,11 +3277,11 @@
    ],
    "comprador": "Junta Departamental de Treinta y Tres",
    "departamento": "Treinta y Tres",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387584",
    "guid": "adjudicacion-1387584",
    "id": "1387584",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-18",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -3328,11 +3328,11 @@
    ],
    "comprador": "Intendencia de Río Negro",
    "departamento": "Río Negro",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1370043",
    "guid": "adjudicacion-1370043",
    "id": "1370043",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-18",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3358,11 +3358,11 @@
    ],
    "comprador": "Junta Departamental de Montevideo",
    "departamento": "Montevideo",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387570",
    "guid": "adjudicacion-1387570",
    "id": "1387570",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-17",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -3388,11 +3388,11 @@
    ],
    "comprador": "Junta Departamental de Montevideo",
    "departamento": "Montevideo",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387559",
    "guid": "adjudicacion-1387559",
    "id": "1387559",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-17",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -3418,11 +3418,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387321",
    "guid": "adjudicacion-1387321",
    "id": "1387321",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-17",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3439,7 +3439,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "SOSA PABLO",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-12",
      "montos_sin_impuestos": {
       "UYU": 10711.48
@@ -3448,11 +3448,11 @@
    ],
    "comprador": "Junta Departamental de Treinta y Tres",
    "departamento": "Treinta y Tres",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387258",
    "guid": "adjudicacion-1387258",
    "id": "1387258",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-17",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -3469,7 +3469,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "NOCEDO SILVA ROBERTO",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-12",
      "montos_sin_impuestos": {
       "UYU": 13636.36
@@ -3478,11 +3478,11 @@
    ],
    "comprador": "Junta Departamental de Treinta y Tres",
    "departamento": "Treinta y Tres",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387236",
    "guid": "adjudicacion-1387236",
    "id": "1387236",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-17",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -3508,11 +3508,11 @@
    ],
    "comprador": "Junta Departamental de Treinta y Tres",
    "departamento": "Treinta y Tres",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387202",
    "guid": "adjudicacion-1387202",
    "id": "1387202",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-17",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
@@ -3538,11 +3538,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1367324",
    "guid": "adjudicacion-1367324",
    "id": "1367324",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-17",
    "tipo_comprador": "Intendencia",
    "titulo": ""

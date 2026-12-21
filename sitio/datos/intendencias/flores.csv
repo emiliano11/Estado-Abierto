@@ -1,6 +1,6 @@
 ﻿id_compra,publicada,departamento,tipo_comprador,comprador,compra_directa,procedimiento,titulo,empresa,fecha_adjudicacion,monto_uyu,monto_usd,otros_montos,articulos,ficha,guid
-1382743,2026-12-12,Flores,Intendencia,Intendencia de Flores,si,Compra directa,,RIVERMIND S A,2026-11-19,136710,,,2,https://www.comprasestatales.gub.uy/consultas/detalle/id/1382743,adjudicacion-1382743
-1382743,2026-12-12,Flores,Intendencia,Intendencia de Flores,si,Compra directa,,ALPUY GONZALEZ ADRIANA RAQUEL,2026-11-19,112253.61,,,1,https://www.comprasestatales.gub.uy/consultas/detalle/id/1382743,adjudicacion-1382743
-1382685,2026-11-26,Flores,Intendencia,Intendencia de Flores,si,Compra directa,,ALPUY GONZALEZ ADRIANA RAQUEL,2026-11-20,711229,,,3,https://www.comprasestatales.gub.uy/consultas/detalle/id/1382685,adjudicacion-1382685
-1378600,2026-11-25,Flores,Intendencia,Intendencia de Flores,si,Compra directa,,BAMILIR SOCIEDAD ANONIMA,2026-11-09,9728556.9,,,1,https://www.comprasestatales.gub.uy/consultas/detalle/id/1378600,adjudicacion-1378600
-1371448,2026-11-25,Flores,Intendencia,Intendencia de Flores,si,Compra directa,,GIMENEZ BARRAGAN DARWIN GUZMAN,2026-10-16,1131147.59,,,1,https://www.comprasestatales.gub.uy/consultas/detalle/id/1371448,adjudicacion-1371448
+1382743,2026-12-12,Flores,Intendencia,Intendencia de Flores,,,,RIVERMIND S A,2026-11-19,136710,,,2,https://www.comprasestatales.gub.uy/consultas/detalle/id/1382743,adjudicacion-1382743
+1382743,2026-12-12,Flores,Intendencia,Intendencia de Flores,,,,Proveedor unipersonal,2026-11-19,112253.61,,,1,https://www.comprasestatales.gub.uy/consultas/detalle/id/1382743,adjudicacion-1382743
+1382685,2026-11-26,Flores,Intendencia,Intendencia de Flores,,,,Proveedor unipersonal,2026-11-20,711229,,,3,https://www.comprasestatales.gub.uy/consultas/detalle/id/1382685,adjudicacion-1382685
+1378600,2026-11-25,Flores,Intendencia,Intendencia de Flores,,,,BAMILIR SOCIEDAD ANONIMA,2026-11-09,9728556.9,,,1,https://www.comprasestatales.gub.uy/consultas/detalle/id/1378600,adjudicacion-1378600
+1371448,2026-11-25,Flores,Intendencia,Intendencia de Flores,,,,Proveedor unipersonal,2026-10-16,1131147.59,,,1,https://www.comprasestatales.gub.uy/consultas/detalle/id/1371448,adjudicacion-1371448

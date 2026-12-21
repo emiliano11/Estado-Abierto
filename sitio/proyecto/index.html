@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El proyecto · Estado Abierto</title>
+<meta name="claude:search" content="Página de transparencia de Estado Abierto: qué es el proyecto, sus reglas, cómo se hace cada dato, qué hace la inteligencia artificial, el historial de correcciones, el derecho a respuesta, la privacidad y las cuentas. Es la página de quiénes somos y metodología de un observatorio ciudadano uruguayo.">
+<meta name="description" content="Reglas, metodología, correcciones, privacidad y cuentas de Estado Abierto.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1c24);--sea:light-dark(#bfe3ee,#12303c);--ink:light-dark(#13242e,#e8eef0);--soft:light-dark(#4a5b64,#a9bac2);--line:light-dark(#cfdde2,#24414d);--panel:light-dark(#fff,#10252f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}p,li{max-width:66ch}p{margin:0 0 12px}
+h1{font-size:clamp(32px,4.6vw,50px);line-height:1.05;margin:0 0 12px;font-weight:800}h2{font-size:clamp(23px,2.6vw,30px);line-height:1.15;margin:0;font-weight:800}h3{font-size:19px;margin:0 0 4px}
+.top{font:14px/1.4 system-ui,sans-serif;background:var(--panel);border-bottom:1px solid var(--line);padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px}.top a:first-child{font-weight:700;text-decoration:none}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1100px;margin:0 auto}.sea{background:var(--sea)}
+section.s{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:10px 40px;padding:28px 0;border-top:1px solid var(--line)}section.s:first-child{border:0;padding-top:0}
+@media(max-width:760px){section.s{grid-template-columns:minmax(0,1fr)}}
+ul{margin:0;padding-left:20px}li{margin-bottom:6px}time{font-weight:600}footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+a:focus-visible{outline:3px solid #b8321b;outline-offset:2px}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Estado Abierto"><a href="/">Estado Abierto</a><a href="/pando/">Pando</a><a href="/gasto/">En qué gasta el Estado</a><a href="/intendencias/">Intendencias a revisar</a><a href="/semana/">Compras de la semana</a><a href="/pedidos/">Pedidos</a><a href="/datos/">Datos abiertos</a><a href="/proyecto/" aria-current="page">El proyecto</a></nav>
+<header class="band sea"><div class="in"><h1>Pedimos datos públicos. Contamos los plazos.</h1><p>Estado Abierto explica en qué se gasta la plata pública en Uruguay y sigue qué contestan los organismos. Es gratis, independiente, apartidario y de código abierto.</p></div></header>
+<main class="band"><div class="in">
+<section class="s"><h2>Quiénes somos</h2><div><p>Es un proyecto de Centra Labs, hecho en Uruguay. Lo lleva una persona con ayuda de una inteligencia artificial. No representa a ningún partido ni organismo.</p><p>La cara es el proyecto y no una persona. Los pedidos a las intendencias sí llevan nombre y documento, porque la ley lo exige.</p></div></section>
+<section class="s" id="correcciones"><h2>Correcciones</h2><div><h3><time datetime="2026-12-21">21/12/2026</time>. Compras marcadas como directas sin serlo</h3><p>La primera versión de la lista semanal decía que las 184 compras eran directas, es decir, sin licitación. Era falso: el programa sacaba esa conclusión de un dato que ARCE no publica en ninguna adjudicación. De 7 compras revisadas una por una, 6 eran licitaciones.</p><p>Quitamos la marca de todas. Ahora el procedimiento sale del título de la ficha oficial y, si no se pudo leer, dice «sin confirmar».</p><h3><time datetime="2026-12-21">21/12/2026</time>. Período mal indicado</h3><p>La misma página decía «últimos 120 días» y los datos empezaban el 17/11/2026. Ahora muestra la fecha real de inicio.</p></div></section>
+<section class="s"><h2>Reglas</h2><div><ul><li>Cada cifra lleva su fuente. Si no hay dato, decimos «sin datos».</li><li>«A revisar» quiere decir que hay que preguntar. No es una acusación.</li><li>No hablamos de delitos sin un fallo judicial.</li><li>Una coincidencia entre un gasto y un reclamo sirve para hacer una pregunta, no para sacar una conclusión.</li><li>Una respuesta no es una solución: se cuentan por separado.</li><li>Quien vende como persona figura como «Proveedor unipersonal». El filtro es automático y puede fallar.</li></ul></div></section>
+<section class="s"><h2>De dónde salen los datos</h2><div><p>Compras: datos abiertos de ARCE, una vez por semana, con el enlace a cada ficha. Gastos observados: memorias del Tribunal de Cuentas. Gasto nacional: MEF y DGI. Cada página lista sus fuentes y la fecha de consulta.</p><p>El código y su historial son públicos, así que cualquiera puede ver qué cambió y cuándo.</p></div></section>
+<section class="s"><h2>Qué hace la inteligencia artificial</h2><div><p>Claude, de Anthropic, lee las fuentes, hace las cuentas y escribe los textos y el código. Puede equivocarse, y el primer error de la lista de correcciones es un ejemplo. La descarga semanal es un programa común, sin inteligencia artificial.</p><p>Hoy no hay otras inteligencias artificiales conectadas.</p></div></section>
+<section class="s"><h2>Derecho a respuesta</h2><div><p>Si sos parte de un organismo o de una empresa y algo está mal o le falta contexto, escribí a <a href="mailto:estadoabiertouy@gmail.com">estadoabiertouy@gmail.com</a> con el enlace y la fuente. Las correcciones se publican en esta página.</p></div></section>
+<section class="s"><h2>Privacidad</h2><div><p>El sitio no tiene cuentas de usuario ni formularios que manden datos. En la demostración de Pando, lo que escribís queda en tu navegador y podés borrarlo.</p><p>Las letras se cargan desde Google Fonts y el sitio se aloja en Netlify. Esos servicios reciben tu dirección IP, como en cualquier visita.</p></div></section>
+<section class="s"><h2>Cuentas</h2><div><p>Sin datos cargados todavía. Acá van a ir los gastos del proyecto y las donaciones, si las hay, con fecha y monto.</p></div></section>
+</div></main>
+<footer class="band"><div class="in">Código con licencia MIT. Datos armados por Estado Abierto con licencia CC BY 4.0.</div></footer>
+</body>
+</html>

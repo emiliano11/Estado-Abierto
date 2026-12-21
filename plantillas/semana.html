@@ -44,19 +44,19 @@ footer a{color:var(--acc)}
 </style>
 </head>
 <body>
-<div class="top" role="navigation" aria-label="Estado Abierto"><a href="/">Estado Abierto</a><a href="/gasto/">En qué gasta el Estado</a><a href="/intendencias/">Intendencias a revisar</a><a href="/semana/" aria-current="page">Compras de la semana</a><a href="/datos/">Datos abiertos</a></div>
+<div class="top" role="navigation" aria-label="Estado Abierto"><a href="/">Estado Abierto</a><a href="/pando/">Pando</a><a href="/gasto/">En qué gasta el Estado</a><a href="/intendencias/">Intendencias a revisar</a><a href="/semana/" aria-current="page">Compras de la semana</a><a href="/pedidos/">Pedidos</a><a href="/datos/">Datos abiertos</a><a href="/proyecto/">El proyecto</a></div>
 <header class="in">
  <span class="tag">Se actualiza solo cada lunes</span>
  <h1>Compras nuevas de las intendencias</h1>
- <p class="lead">Lo que las intendencias y juntas departamentales compraron en los últimos __DIAS__ días, según lo que publican en ARCE: qué, a qué empresa y por cuánto.</p>
+ <p class="lead">Lo que las intendencias y juntas departamentales compraron desde el __DESDE__, según lo que publican en ARCE: qué, a qué empresa y por cuánto.</p>
  <p class="rev">Datos revisados el __REVISADO__.</p>
 </header>
 <main class="in">
- <div class="note" role="note"><p><b>Esta lista la arma un programa automático.</b> Cada lunes baja los datos abiertos de compras estatales (ARCE) y se queda con las de gobiernos departamentales. No revisa a mano cada compra: si algo no cierra, la ficha oficial manda. Los montos son la suma de cantidad por precio unitario, <b>sin impuestos</b>. Quién firmó cada gasto no está acá, porque sale de actas escaneadas que revisamos a mano en <a href="/gasto/">la página del mapa</a>. Si ves un error, escribí a <a href="mailto:estadoabiertouy@gmail.com">estadoabiertouy@gmail.com</a>.</p></div>
+ <div class="note" role="note"><p><b>Esta lista la arma un programa automático.</b> Cada lunes baja los datos abiertos de compras estatales (ARCE) y se queda con las de gobiernos departamentales. No revisa a mano cada compra: si algo no cierra, la ficha oficial manda. Los montos son la suma de cantidad por precio unitario, <b>sin impuestos</b>. El procedimiento (licitación, compra directa u otro) se lee en la ficha oficial; si todavía no lo leímos, dice «sin confirmar». Quién firmó cada gasto no está acá, porque sale de actas escaneadas que revisamos a mano en <a href="/gasto/">la página del mapa</a>. Si ves un error, escribí a <a href="mailto:estadoabiertouy@gmail.com">estadoabiertouy@gmail.com</a>.</p></div>
  <div class="res" id="res"></div>
  <div class="fil">
   <label>Departamento <select id="dep"><option value="">Todos</option></select></label>
-  <label><input type="checkbox" id="dir"> Solo compras directas</label>
+  <label><input type="checkbox" id="dir"> Solo compras directas confirmadas</label>
  </div>
  <div id="lista"></div>
  <button class="mas" id="mas" hidden>Ver más</button>
@@ -74,12 +74,12 @@ const dep=document.getElementById("dep"),dir=document.getElementById("dir"),list
 [...new Set(C.map(c=>c.departamento))].sort((a,b)=>a.localeCompare(b,"es")).forEach(d=>{const o=document.createElement("option");o.value=o.textContent=d;dep.appendChild(o)});
 let cuantos=30;
 function pintar(){
- const f=C.filter(c=>(!dep.value||c.departamento===dep.value)&&(!dir.checked||c.directa));
+ const f=C.filter(c=>(!dep.value||c.departamento===dep.value)&&(!dir.checked||c.directa===true));
  const tot={};f.forEach(c=>c.adjudicaciones.forEach(a=>Object.entries(a.montos_sin_impuestos||{}).forEach(([k,v])=>tot[k]=(tot[k]||0)+v)));
- const nd=f.filter(c=>c.directa).length;
+ const nd=f.filter(c=>c.directa===true).length,nc=f.filter(c=>c.directa==null).length;
  document.getElementById("res").innerHTML=
   `<div><b>${f.length}</b><span>compras publicadas</span></div>`+
-  `<div><b>${f.length?Math.round(100*nd/f.length):0}%</b><span>fueron compras directas</span></div>`+
+  `<div><b>${nd}</b><span>compras directas confirmadas${nc?`; ${nc} sin confirmar`:""}</span></div>`+
   `<div><b>${new Set(f.map(c=>c.departamento)).size}</b><span>departamentos</span></div>`+
   `<div><b style="font-size:17px">${esc(plata(tot))}</b><span>en total, sin impuestos</span></div>`;
  if(!f.length){lista.innerHTML='<p class="meta">No hay compras publicadas con ese filtro en este período.</p>';mas.hidden=true;return}
@@ -88,8 +88,8 @@ function pintar(){
    const arts=(a.articulos||[]).slice(0,4).map(x=>`<li>${esc(x.descripcion||"Artículo sin descripción")}: ${esc(x.cantidad)} ${esc(x.unidad)}${x.precio_unitario!=null?` a ${esc(MON[x.moneda]||x.moneda)} ${Number(x.precio_unitario).toLocaleString("es-UY")} c/u`:""}</li>`).join("");
    const resto=(a.articulos||[]).length>4?`<li>y ${a.articulos.length-4} artículos más (ver ficha)</li>`:"";
    return `<p style="margin:8px 0 0"><b>${esc(a.empresa||"Empresa no informada")}</b> · ${esc(plata(a.montos_sin_impuestos))}</p><ul>${arts}${resto}</ul>`}).join("");
-  return `<article class="card"><h3>${esc(c.tipo_comprador)} de ${esc(c.departamento)}${c.directa?'<span class="pill">Compra directa</span>':""}</h3>
-  <div class="meta">${esc(c.procedimiento||"")}${c.titulo?" · "+esc(c.titulo):""} · publicada el ${esc(fecha(c.publicada))}</div>${ad}
+  return `<article class="card"><h3>${esc(c.tipo_comprador)} de ${esc(c.departamento)}${c.directa===true?'<span class="pill">Compra directa</span>':""}</h3>
+  <div class="meta">${esc(c.procedimiento||"Procedimiento sin confirmar: mirá la ficha")}${c.titulo?" · "+esc(c.titulo):""} · publicada el ${esc(fecha(c.publicada))}</div>${ad}
   <a href="${esc(c.ficha)}" rel="noopener">Ver la ficha oficial en ARCE</a></article>`}).join("");
  mas.hidden=f.length<=cuantos;
 }

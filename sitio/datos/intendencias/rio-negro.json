@@ -23,11 +23,11 @@
    ],
    "comprador": "Intendencia de Río Negro",
    "departamento": "Río Negro",
-   "directa": true,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375281",
    "guid": "adjudicacion-1375281",
    "id": "1375281",
-   "procedimiento": "Compra directa",
+   "procedimiento": "Licitación Abreviada 26/2026",
    "publicada": "2026-12-15",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -69,11 +69,11 @@
    ],
    "comprador": "Intendencia de Río Negro",
    "departamento": "Río Negro",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375252",
    "guid": "adjudicacion-1375252",
    "id": "1375252",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-12-15",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -99,11 +99,11 @@
    ],
    "comprador": "Intendencia de Río Negro",
    "departamento": "Río Negro",
-   "directa": true,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1360264",
    "guid": "adjudicacion-1360264",
    "id": "1360264",
-   "procedimiento": "Compra directa",
+   "procedimiento": "Licitación Pública 1/2026",
    "publicada": "2026-12-15",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -136,7 +136,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "ALFONSO ROMERO ROBERTO CARLOS Y SIERRA ARRUA PABLO FERMIN",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-12",
      "montos_sin_impuestos": {
       "UYU": 229508.2
@@ -145,11 +145,11 @@
    ],
    "comprador": "Intendencia de Río Negro",
    "departamento": "Río Negro",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1365644",
    "guid": "adjudicacion-1365644",
    "id": "1365644",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-12-07",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -173,7 +173,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "HUBER RUETALO OSVALDO JOSE",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-13",
      "montos_sin_impuestos": {
       "UYU": 3962750.0
@@ -182,11 +182,11 @@
    ],
    "comprador": "Intendencia de Río Negro",
    "departamento": "Río Negro",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1366309",
    "guid": "adjudicacion-1366309",
    "id": "1366309",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-20",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -233,11 +233,11 @@
    ],
    "comprador": "Intendencia de Río Negro",
    "departamento": "Río Negro",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1370043",
    "guid": "adjudicacion-1370043",
    "id": "1370043",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-18",
    "tipo_comprador": "Intendencia",
    "titulo": ""

@@ -23,11 +23,11 @@
    ],
    "comprador": "Intendencia de Tacuarembó",
    "departamento": "Tacuarembó",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1382893",
    "guid": "adjudicacion-1382893",
    "id": "1382893",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-12-21",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -149,7 +149,7 @@
        "unidad": "L"
       }
      ],
-     "empresa": "PEREIRA NASR GABRIEL ESTEBAN",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-16",
      "montos_sin_impuestos": {
       "UYU": 1153525.25
@@ -165,7 +165,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "WILKINS OTORMIN BRIAN JAVIER",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-16",
      "montos_sin_impuestos": {
       "UYU": 22950.8
@@ -271,7 +271,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "MONTONE ESQUERRA MARIO SEBASTIAN",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-16",
      "montos_sin_impuestos": {
       "UYU": 5737.6
@@ -280,11 +280,11 @@
    ],
    "comprador": "Intendencia de Tacuarembó",
    "departamento": "Tacuarembó",
-   "directa": true,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1373648",
    "guid": "adjudicacion-1373648",
    "id": "1373648",
-   "procedimiento": "Compra directa",
+   "procedimiento": "Licitación Abreviada 33/2026",
    "publicada": "2026-12-15",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -340,11 +340,11 @@
    ],
    "comprador": "Intendencia de Tacuarembó",
    "departamento": "Tacuarembó",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1359581",
    "guid": "adjudicacion-1359581",
    "id": "1359581",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-12-11",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -370,11 +370,11 @@
    ],
    "comprador": "Intendencia de Tacuarembó",
    "departamento": "Tacuarembó",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1357801",
    "guid": "adjudicacion-1357801",
    "id": "1357801",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-12-08",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -426,7 +426,7 @@
        "unidad": "UNIDAD"
       }
      ],
-     "empresa": "MODERNEL PRESA BEATRIZ ELIZABETH Y MODERNEL PRESA CARLOS DANIEL",
+     "empresa": "Proveedor unipersonal",
      "fecha": "2026-11-05",
      "montos_sin_impuestos": {
       "UYU": 1443439.05
@@ -435,11 +435,11 @@
    ],
    "comprador": "Intendencia de Tacuarembó",
    "departamento": "Tacuarembó",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1376883",
    "guid": "adjudicacion-1376883",
    "id": "1376883",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-12-02",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -472,11 +472,11 @@
    ],
    "comprador": "Intendencia de Tacuarembó",
    "departamento": "Tacuarembó",
-   "directa": true,
+   "directa": null,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1346416",
    "guid": "adjudicacion-1346416",
    "id": "1346416",
-   "procedimiento": "Compra directa",
+   "procedimiento": "",
    "publicada": "2026-11-26",
    "tipo_comprador": "Intendencia",
    "titulo": ""

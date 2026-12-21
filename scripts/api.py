@@ -32,8 +32,8 @@ CAMPOS_COMPRAS = [
     ("departamento", "Departamento del organismo que compró"),
     ("tipo_comprador", "Intendencia o Junta Departamental"),
     ("comprador", "Nombre del organismo tal como figura en ARCE"),
-    ("compra_directa", "si o no (ARCE no manda llamado en las compras directas)"),
-    ("procedimiento", "Tipo de procedimiento según ARCE"),
+    ("compra_directa", "si, no, o vacío si todavía no se pudo confirmar en la ficha oficial"),
+    ("procedimiento", "Procedimiento según el título de la ficha oficial (vacío = sin confirmar)"),
     ("titulo", "Objeto de la compra"),
     ("empresa", "Empresa o empresas adjudicadas"),
     ("fecha_adjudicacion", "Fecha de la adjudicación (AAAA-MM-DD)"),
@@ -49,7 +49,7 @@ CAMPOS_ARTICULOS = [
     ("publicada", "Fecha de publicación (AAAA-MM-DD)"),
     ("departamento", "Departamento"),
     ("comprador", "Organismo que compró"),
-    ("compra_directa", "si o no"),
+    ("compra_directa", "si, no, o vacío si no está confirmado"),
     ("empresa", "Empresa adjudicada"),
     ("descripcion", "Artículo"),
     ("cantidad", "Cantidad"),
@@ -64,6 +64,27 @@ CAMPOS_ARTICULOS = [
 def slug(texto):
     s = "".join(c for c in unicodedata.normalize("NFD", texto) if unicodedata.category(c) != "Mn").lower()
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+# ---------- privacidad ----------
+UNIPERSONAL = "Proveedor unipersonal"
+_EMPRESA = re.compile(r"\b(S\.? ?A\.? ?S?|S\.? ?R\.? ?L\.?|S\.? ?C\.?|S\.? ?G\.?|LTDA|LIMITADA|SOCIEDAD|COOP\w*|"
+                      r"CIA|COMPA\w+|ASOC\w*|FUNDACION|INC|CONSORCIO|HNOS|HERMANOS|SUCESION|INSTITUTO|CENTRO|"
+                      r"IGLESIA|BANCO|ADMINISTRACION|UNIVERSIDAD|CLUB|INTENDENCIA|MINISTERIO|UTE|OSE|ANTEL|ANCAP|Y OTROS|"
+                      r"GROUP|GRUPO|URUGUAY|SERVICIOS|INGENIERIA|COMERCIAL)\b")
+
+
+def es_persona(nombre):
+    """Aproximación: 2 a 10 palabras solo con letras y sin ninguna palabra típica de empresa."""
+    n = "".join(c for c in unicodedata.normalize("NFD", nombre or "") if unicodedata.category(c) != "Mn").upper()
+    return bool(re.fullmatch(r"[A-Z']+( [A-Z']+){1,9}", n.strip())) and not _EMPRESA.search(n)
+
+
+def para_publicar(compras):
+    """Copia sin nombres de personas: quien vende como unipersonal figura como tal. La ficha oficial sigue enlazada."""
+    return [dict(c, adjudicaciones=[
+        dict(a, empresa=UNIPERSONAL if es_persona(a.get("empresa")) else a.get("empresa"))
+        for a in c.get("adjudicaciones") or []]) for c in compras]
 
 
 def _guardar(ruta, texto):
@@ -143,7 +164,7 @@ def filas_compras(compras):
             yield {
                 "id_compra": c.get("id"), "publicada": c.get("publicada"), "departamento": c.get("departamento"),
                 "tipo_comprador": c.get("tipo_comprador"), "comprador": c.get("comprador"),
-                "compra_directa": bool(c.get("directa")), "procedimiento": c.get("procedimiento"),
+                "compra_directa": c.get("directa"), "procedimiento": c.get("procedimiento"),
                 "titulo": c.get("titulo"), "empresa": a.get("empresa"), "fecha_adjudicacion": a.get("fecha"),
                 "monto_uyu": montos.get("UYU"), "monto_usd": montos.get("USD"), "otros_montos": otros,
                 "articulos": len(a.get("articulos") or []), "ficha": c.get("ficha"), "guid": c.get("guid"),
@@ -158,7 +179,7 @@ def filas_articulos(compras):
                 sub = round(cant * pu, 2) if isinstance(cant, (int, float)) and isinstance(pu, (int, float)) else None
                 yield {
                     "id_compra": c.get("id"), "publicada": c.get("publicada"), "departamento": c.get("departamento"),
-                    "comprador": c.get("comprador"), "compra_directa": bool(c.get("directa")),
+                    "comprador": c.get("comprador"), "compra_directa": c.get("directa"),
                     "empresa": a.get("empresa"), "descripcion": it.get("descripcion"), "cantidad": cant,
                     "unidad": it.get("unidad"), "precio_unitario": pu, "moneda": it.get("moneda"),
                     "subtotal": sub, "ficha": c.get("ficha"),
@@ -182,7 +203,7 @@ def _total(compras, moneda):
 
 # ---------- exportar ----------
 def exportar(carpeta_datos, carpeta_sitio, plantilla, revisado, deptos):
-    compras = leer_archivo(carpeta_datos)
+    compras = para_publicar(leer_archivo(carpeta_datos))
     salida = os.path.join(carpeta_sitio, "datos")
     # se borran los archivos generados la vez anterior (nunca compras-intendencias.json ni otras cosas)
     for sub in ("intendencias", "meses"):
@@ -207,7 +228,8 @@ def exportar(carpeta_datos, carpeta_sitio, plantilla, revisado, deptos):
         lista = [c for c in compras if c.get("departamento") == d]
         info = escribir("intendencias/" + slug(d), lista, "compras de %s (intendencia y junta)" % d)
         info.update({"departamento": d, "monto_uyu": _total(lista, "UYU"),
-                     "compras_directas": sum(1 for c in lista if c.get("directa"))})
+                     "compras_directas": sum(1 for c in lista if c.get("directa") is True),
+                     "procedimiento_sin_confirmar": sum(1 for c in lista if c.get("directa") is None)})
         por_depto.append(info)
 
     meses = sorted({(c.get("publicada") or "")[:7] for c in compras
@@ -253,9 +275,9 @@ def _armar_pagina(salida, plantilla, ind):
     e = html.escape
     filas_d = []
     for d in ind["intendencias"]:
-        filas_d.append('<tr><td>%s</td><td class="n">%s</td><td class="n">%s</td><td class="n">%s</td>'
+        filas_d.append('<tr><td>%s</td><td class="n">%s</td><td class="n">%s</td><td class="n">%s</td><td class="n">%s</td>'
                        '<td><a href="%s">CSV</a> · <a href="%s">JSON</a></td></tr>' % (
-                           e(d["departamento"]), _num(d["compras"]), _num(d["compras_directas"]),
+                           e(d["departamento"]), _num(d["compras"]), _num(d["compras_directas"]), _num(d["procedimiento_sin_confirmar"]),
                            _num(d["monto_uyu"]), e(d["csv"]), e(d["json"])))
     filas_m = []
     for m in ind["meses"]:

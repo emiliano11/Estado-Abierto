@@ -132,6 +132,49 @@ def guardar_json(nombre, obj, carpeta=DATOS):
 
 
 # ---------- ARCE ----------
+PROCEDIMIENTOS = ("Licitación Pública", "Licitación Abreviada", "Concurso de Precios", "Compra Directa",
+                  "Compra por Excepción", "Procedimiento Especial", "Convenio Marco", "Pregón", "Remate")
+MAX_FICHAS = 600          # tope de fichas a leer por corrida para completar el procedimiento
+
+
+def procedimiento_de_ficha(texto):
+    """Lee el procedimiento del título de la ficha oficial ("ARCE | Licitación Abreviada 41/2026").
+
+    Devuelve (procedimiento, directa). Si no lo reconoce devuelve ("", None): nunca adivina.
+    """
+    m = re.search(r"<title[^>]*>(.*?)</title>", texto, re.S | re.I)
+    titulo = re.sub(r"\s+", " ", html.unescape(m.group(1))).strip() if m else ""
+    titulo = titulo.split("|", 1)[-1].strip()
+    for p in PROCEDIMIENTOS:
+        if sin_tildes(titulo).startswith(sin_tildes(p)):
+            # una compra directa por excepción también es directa
+            return titulo[:120], sin_tildes(p) in ("compra directa", "compra por excepcion")
+    return "", None
+
+
+def completar_procedimientos(compras):
+    """Completa el procedimiento de las compras que todavía no lo tienen, leyendo su ficha."""
+    faltan = [c for c in compras if not c.get("procedimiento")][:MAX_FICHAS]
+
+    def uno(c):
+        texto = bajar(c["ficha"]).decode("utf-8", "replace")
+        return procedimiento_de_ficha(texto)
+
+    listas = 0
+    with cf.ThreadPoolExecutor(max_workers=HILOS) as ex:
+        futuros = {ex.submit(uno, c): c for c in faltan}
+        for fu in cf.as_completed(futuros):
+            try:
+                proc, directa = fu.result()
+            except Exception as e:
+                print("No pude leer la ficha", futuros[fu]["ficha"], "->", e)
+                continue
+            if proc:
+                futuros[fu].update(procedimiento=proc, directa=directa)
+                listas += 1
+    print("Procedimientos completados desde la ficha:", listas, "de", len(faltan))
+
+
 def avisos_del_mes(anio, mes):
     """Lista de (release_id, id_compra, fecha_pub) de adjudicaciones en el RSS mensual."""
     xml = bajar(RSS_MES.format(a=anio, m=mes), timeout=180)
@@ -185,9 +228,10 @@ def leer_release(aviso):
         "departamento": dep[0],
         "tipo_comprador": dep[1],
         "publicada": (aviso.get("pub") or r.get("date") or "")[:10],
-        # ARCE no manda el bloque "tender" en las compras directas
-        "directa": not tender,
-        "procedimiento": (tender or {}).get("procurementMethodDetails") or ("Compra directa" if not tender else ""),
+        # Las adjudicaciones de ARCE no traen el bloque "tender" en NINGÚN procedimiento, así que su
+        # falta no dice nada. El procedimiento se lee después en la ficha oficial. None = sin confirmar.
+        "directa": None,
+        "procedimiento": "",
         "titulo": (tender or {}).get("title") or "",
         "adjudicaciones": [],
     }
@@ -254,11 +298,13 @@ def revisar_fuentes(fuentes, hoy):
 def armar_pagina(compras, revisado, avisos_activos):
     with open(PLANTILLA, encoding="utf-8") as f:
         t = f.read()
+    compras = api.para_publicar(compras)
     datos = json.dumps(compras, ensure_ascii=False, separators=(",", ":"))
     datos = datos.replace("</", "<\\/")  # que ningún texto cierre la etiqueta <script>
     t = t.replace("__DATOS__", datos)
     t = t.replace("__REVISADO__", html.escape(revisado))
-    t = t.replace("__DIAS__", str(DIAS_A_MOSTRAR))
+    desde = min((c["publicada"] for c in compras if c.get("publicada")), default="")
+    t = t.replace("__DESDE__", "/".join(reversed(desde.split("-"))) if desde else "la primera revisión")
     carpeta = os.path.join(SITIO, "semana")
     os.makedirs(carpeta, exist_ok=True)
     with open(os.path.join(carpeta, "index.html"), "w", encoding="utf-8") as f:
@@ -333,6 +379,7 @@ def main():
     por_guid = {c["guid"]: c for c in compras}
     for c in nuevas:
         por_guid[c["guid"]] = c
+    completar_procedimientos(list(por_guid.values()))
     # el archivo histórico guarda todo, sin el recorte de 120 días de la página
     api.actualizar_archivo(DATOS, list(por_guid.values()))
     corte = (ahora - dt.timedelta(days=DIAS_A_MOSTRAR)).date().isoformat()

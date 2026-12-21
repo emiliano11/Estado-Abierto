@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pando · Estado Abierto</title>
+<meta name="claude:search" content="Piloto de Estado Abierto para la ciudad de Pando, Canelones: un mapa por zonas con reclamos de ejemplo, filtros por estado y tema, la línea de tiempo de cada caso, un formulario para preparar un reclamo y un generador de pedidos de información pública. Los reclamos son datos ficticios de demostración, separados de los datos oficiales. Es un observatorio ciudadano, parecido a FixMyStreet.">
+<meta name="description" content="Demostración del observatorio ciudadano de Pando: qué falta, quién responde y qué se resolvió.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1c24);--sea:light-dark(#bfe3ee,#12303c);--ink:light-dark(#13242e,#e8eef0);--soft:light-dark(#4a5b64,#a9bac2);--line:light-dark(#cfdde2,#24414d);--panel:light-dark(#fff,#10252f);--navy:#13242e;--red:light-dark(#b8321b,#ff8a70);
+--pend:light-dark(#c8371e,#ff7a5f);--gest:light-dark(#9a5b00,#f0b14a);--resp:light-dark(#1d6fa5,#6bbcf0);--sol:light-dark(#1d7a46,#5fd08f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}p{max-width:68ch;margin:0 0 12px}
+h1{font-size:clamp(32px,4.6vw,50px);line-height:1.05;margin:0 0 12px;font-weight:800}
+h2{font-size:clamp(24px,3vw,34px);line-height:1.1;margin:0 0 10px;font-weight:800}
+h3{font-size:19px;line-height:1.25;margin:0 0 6px;font-weight:800}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1240px;margin:0 auto}
+.top{font:14px/1.4 system-ui,sans-serif;background:var(--panel);border-bottom:1px solid var(--line);padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.top a:first-child{font-weight:700;text-decoration:none}
+button,select,input,textarea{font:inherit;color:inherit}
+button{min-height:44px;padding:8px 16px;border-radius:22px;border:2px solid var(--ink);background:transparent;font-weight:600;cursor:pointer}
+button[aria-pressed=true],button.main{background:var(--ink);color:var(--bg)}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px}.soft{color:var(--soft);font-size:14px}
+.demo{background:var(--navy);color:#fff;padding:12px max(5vw,16px)}.demo p{margin:0 auto;max-width:1240px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Estado Abierto"><a href="/">Estado Abierto</a><a href="/pando/" aria-current="page">Pando</a><a href="/gasto/">En qué gasta el Estado</a><a href="/intendencias/">Intendencias a revisar</a><a href="/semana/">Compras de la semana</a><a href="/pedidos/">Pedidos</a><a href="/datos/">Datos abiertos</a><a href="/proyecto/">El proyecto</a></nav>
+<div class="demo" role="note"><p><b>Demostración: los reclamos y las zonas de esta página son inventados.</b> No describen problemas reales de Pando ni respuestas de ningún organismo. Los datos reales están aparte, <a href="#real">más abajo</a>.</p></div>
+
+<style>
+.hero{background:var(--sea)}
+.hg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start}
+@media(max-width:860px){.hg{grid-template-columns:minmax(0,1fr)}}
+.mapa{background:var(--panel);border-radius:14px;padding:14px}
+.mapa svg{display:block;width:100%;height:auto;max-height:540px}
+.migas{margin-bottom:8px}.migas button{border-width:1px;padding:6px 14px}
+#mapa path{fill:var(--sea);stroke:var(--panel);stroke-width:2;cursor:default}
+#mapa path.can{fill:light-dark(#4aa3c4,#2f7f9d);cursor:pointer}
+#mapa .z{fill:var(--sea);stroke:var(--panel);stroke-width:5;cursor:pointer}
+#mapa .z.on{stroke:var(--ink)}#mapa text{fill:var(--ink);font-weight:600;pointer-events:none}
+#mapa .p{cursor:pointer;stroke:var(--panel);stroke-width:2.5}#mapa .p.on{stroke:var(--ink);stroke-width:5}
+.cifras{display:flex;flex-wrap:wrap;gap:12px 28px;margin:16px 0}.cifras div{flex:1 1 110px}
+.cifras b{display:block;font-size:36px;font-weight:800;line-height:1.1}
+.capas{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.capas button{border-width:1px;padding:6px 12px;font-size:15px;display:flex;align-items:center;gap:8px}
+.capas i{width:14px;height:14px;border-radius:50%;border:2px solid var(--panel)}
+.s-pend{--c:var(--pend)}.s-gest{--c:var(--gest)}.s-resp{--c:var(--resp)}.s-sol{--c:var(--sol)}
+.capas i,.est::before{background:var(--c)}.est{font-weight:600;font-size:15px;display:inline-flex;gap:8px;align-items:center}.est::before{content:"";width:12px;height:12px;border-radius:50%}
+#caso{background:var(--panel);border-radius:14px;padding:18px}
+.linea{list-style:none;margin:14px 0;padding:0}.linea li{display:grid;grid-template-columns:16px 6.2em minmax(0,1fr);gap:10px;padding-bottom:12px;position:relative}
+.linea li::before{content:"";width:12px;height:12px;border-radius:50%;margin-top:6px;border:2px solid var(--ink);background:var(--ink)}
+.linea li.no::before{background:transparent;border-color:var(--soft)}.linea li.no{color:var(--soft)}
+.linea li:not(:last-child)::after{content:"";position:absolute;left:5px;top:20px;bottom:-4px;width:2px;background:var(--line)}
+</style>
+<section class="band hero"><div class="in hg">
+ <div>
+  <h1>Pando: qué falta, quién responde y qué se resolvió</h1>
+  <p>Tocá una zona o un punto para ver el caso y cada paso que dio.</p>
+  <div class="mapa">
+   <div class="row migas" role="group" aria-label="Nivel del mapa"><button id="n-uy">Uruguay</button><button id="n-can">Canelones</button><button id="n-pan">Pando</button></div>
+   <svg id="mapa" role="group" aria-label="Mapa"></svg>
+   <p class="soft" id="mnota" style="margin:8px 0 0"></p>
+  </div>
+  <div class="capas" id="capas" role="group" aria-label="Capas del mapa"></div>
+ </div>
+ <div>
+  <div class="cifras" id="cifras"></div>
+  <div id="caso" aria-live="polite"></div>
+ </div>
+</div></section>
+
+<style>
+.dos{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:860px){.dos{grid-template-columns:minmax(0,1fr)}}
+.fil{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.fil label{flex:1 1 180px}
+label{font-weight:600;font-size:14px;display:grid;gap:4px}
+input,select,textarea{width:100%;min-height:44px;font-size:16px;font-weight:400;padding:8px 12px;border-radius:10px;border:1px solid var(--soft);background:var(--panel)}
+.lista{display:grid;gap:0}.it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 4px;font-weight:400}
+.it b{font-size:17px}.it .n{grid-row:span 2;text-align:right;font-size:14px;color:var(--soft)}.it .n strong{display:block;font-size:24px;line-height:1.1;color:var(--ink)}
+.barra{margin:0 0 12px}.barra div{display:flex;justify-content:space-between;gap:10px}.barra i{display:block;height:12px;border-radius:3px;background:light-dark(#4aa3c4,#2f7f9d);margin-top:3px}
+</style>
+<section class="band"><div class="in dos">
+ <div>
+  <h2>Casos</h2>
+  <div class="fil"><label>Buscar<input id="q" type="search" placeholder="Ej.: luz, vereda"></label><label>Tema<select id="f-tema"><option value="">Todos</option></select></label><label>Ordenar por<select id="f-ord"><option value="af">Más personas afectadas</option><option value="fe">Más recientes</option></select></label></div>
+  <p class="soft" id="cuenta"></p>
+  <div class="lista" id="lista"></div>
+ </div>
+ <div>
+  <h2>Qué se repite más</h2>
+  <div id="barras"></div>
+  <p class="soft">Es participación voluntaria. No es un censo ni una muestra: una zona con más casos puede tener más problemas, o solo más gente avisando.</p>
+ </div>
+</div></section>
+
+<section class="band hero" id="avisar"><div class="in dos">
+ <div>
+  <h2>Prepará tu reclamo</h2>
+  <p>El reclamo que cuenta es el que recibe la Intendencia. Esta página te arma el texto para el canal oficial, y después sigue si contestan y si lo arreglan.</p>
+  <form id="form" autocomplete="off">
+   <div class="fil"><label>Tema<select id="r-tema"></select></label><label>Zona<select id="r-zona"></select></label><label>Desde cuándo<input id="r-fecha" type="date"></label></div>
+   <label>Lugar de referencia<input id="r-lugar" maxlength="90" placeholder="Ej.: esquina, plaza o parada"></label>
+   <label style="margin-top:10px">Qué pasa<textarea id="r-que" rows="3" maxlength="400" placeholder="Contá lo que se ve, sin nombrar personas"></textarea></label>
+   <p id="r-av" role="alert" style="margin:10px 0;font-weight:600"></p>
+   <div id="r-sim"></div>
+   <button class="main" type="submit">Armar el texto</button>
+  </form>
+ </div>
+ <div id="salida">
+  <h3>Dónde se presenta</h3>
+  <p>La Intendencia de Canelones atiende por el teléfono <b>1828</b>, y también se puede ir al municipio. Un ejemplo: <a href="https://www.gub.uy/tramites/desobstruccion-reparacion-bocas-tormenta-canelones">el trámite de bocas de tormenta</a>.</p>
+  <p>Guardá el número de reclamo. Sin ese número no se puede comprobar cuánto tardan.</p>
+  <p class="soft">En esta demostración nada se envía ni se guarda en un servidor. Lo que escribís queda solo en tu navegador.</p>
+ </div>
+</div></section>
+
+<style>
+.hechos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:0 36px;margin:18px 0}
+.hechos div{border-top:3px solid var(--ink);padding:12px 0 22px}.hechos b{display:block;font-size:30px;font-weight:800;line-height:1.1}
+pre{white-space:pre-wrap;font:15px/1.5 Overpass,system-ui,sans-serif;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;margin:12px 0;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+</style>
+<section class="band" id="real"><div class="in">
+ <h2>Lo que sí sabemos hoy, con fuente</h2>
+ <p>Estos datos son reales y del departamento. No los atribuimos a la ciudad, porque ningún documento que hayamos leído los separa.</p>
+ <div class="hechos">
+  <div><b>Sin datos</b>Presupuesto y compras de la ciudad de Pando. No encontramos una fuente que los separe del departamento.</div>
+  <div><b>$ 580,9 millones</b>en gastos observados y reiterados de la Intendencia de Canelones en 2024: 75 gastos. <a href="https://www.tcr.gub.uy/documentos/memoria_anual_2024.pdf">Tribunal de Cuentas</a></div>
+  <div><b>0 compras</b>de Canelones en nuestra descarga automática del 21/12/2026. Es una falla nuestra a resolver, no una falta de compras. <a href="/semana/">Ver la lista</a></div>
+ </div>
+ <div class="dos">
+  <div>
+   <h3>Convertí un tema en un pedido de información</h3>
+   <p>Para saber si el gasto llega adonde hace falta, primero hay que tener el gasto por ciudad. Elegí un tema y sale el pedido escrito, según la Ley 18.381.</p>
+   <label style="max-width:320px">Tema<select id="p-tema"></select></label>
+   <pre id="p-txt"></pre>
+   <button class="main" id="p-cop">Copiar el pedido</button> <span id="p-ok" role="status"></span>
+  </div>
+  <div>
+   <h3>Antes de mandarlo</h3>
+   <p>La ley pide identificación, domicilio y un medio de contacto. La intendencia tiene 20 días hábiles, que puede extender otros 20 por escrito.</p>
+   <p>No está confirmado a qué mail de Canelones van estos pedidos. Conviene preguntarlo al 1828 antes de mandarlo.</p>
+   <p><a href="https://www.impo.com.uy/bases/leyes/18381-2008">Leer la ley</a> · <a href="/pedidos/">Ver los pedidos de Estado Abierto</a></p>
+  </div>
+ </div>
+</div></section>
+<footer class="band"><div class="in">Estado Abierto es un proyecto independiente de Centra Labs, de código abierto. Lo arma una IA (Claude) y puede tener errores: <a href="mailto:estadoabiertouy@gmail.com">estadoabiertouy@gmail.com</a>. La ubicación de Pando en el mapa del país es aproximada.</div></footer>
+
+<script src="/mapa-uy.js"></script>
+<script src="/pando/demo.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const {TEMAS,ZONAS,CASOS}=window.DEMO_PANDO,EST={pend:"Sin respuesta",gest:"Reclamo presentado",resp:"Con respuesta, sin arreglo",sol:"Arreglo comprobado"};
+const PASOS=["Aviso recibido","Evidencia revisada","Reclamo presentado al organismo","Respuesta del organismo","Arreglo comprobado en el lugar"];
+const K="ea-pando-demo";let U={af:{},sg:{},mios:[]};
+try{const g=JSON.parse(localStorage.getItem(K));if(g)U={...U,...g}}catch{}
+const guardar=()=>{try{localStorage.setItem(K,JSON.stringify(U))}catch{}};
+const f=s=>s?s.split("-").reverse().join("/"):"",dias=(a,b)=>Math.round((Date.parse(b)-Date.parse(a))/864e5);
+const todos=()=>[...U.mios,...CASOS],afect=c=>c.afecta+(U.af[c.id]?1:0);
+let nivel="pan",sel=CASOS[0].id,zona="",capas={pend:1,gest:1,resp:1,sol:1,calor:0};
+const visibles=()=>todos().filter(c=>capas[c.estado]&&(!zona||c.zona===zona));
+
+function mapa(){
+ const m=$("mapa");["uy","can","pan"].forEach(n=>$("n-"+n).setAttribute("aria-pressed",n===nivel));
+ if(nivel==="pan"){
+  m.setAttribute("viewBox","0 0 600 420");
+  const n=Object.fromEntries(ZONAS.map(z=>[z.id,todos().filter(c=>c.zona===z.id&&c.estado!=="sol").length])),mx=Math.max(1,...Object.values(n));
+  m.innerHTML=ZONAS.map(z=>`<path class="z${zona===z.id?" on":""}" data-z="${z.id}" tabindex="0" role="button" aria-label="${z.nombre}: ${n[z.id]} casos abiertos" d="${z.d}"${capas.calor?` style="fill:color-mix(in srgb,var(--pend) ${Math.round(n[z.id]/mx*70)}%,var(--sea))"`:""}/><text x="${z.tx}" y="${z.ty}" font-size="17">${z.nombre}</text>`).join("")+
+   visibles().map(c=>`<circle class="p s-${c.estado}${c.id===sel?" on":""}" data-c="${esc(c.id)}" tabindex="0" role="button" aria-label="${esc(c.titulo)}" cx="${c.x}" cy="${c.y}" r="${9+Math.min(11,Math.sqrt(afect(c))*1.5)}" fill="var(--c)"/>`).join("");
+  $("mnota").textContent="Plano esquemático con zonas inventadas: no son barrios ni calles reales. Cada punto crece con la cantidad de personas afectadas.";
+ }else{
+  m.setAttribute("viewBox",nivel==="uy"?"-10 -10 820 890":"280 715 200 150");
+  const r=nivel==="uy"?9:3;
+  m.innerHTML=Object.entries(window.MAPA_UY).map(([d,p])=>`<path d="${p}" ${d==="Canelones"?'class="can" data-n="1" tabindex="0" role="button" aria-label="Canelones"':""} style="stroke-width:${nivel==="uy"?2:.7}"/>`).join("")+
+   `<circle class="p s-pend" data-n="1" tabindex="0" role="button" aria-label="Pando" cx="370" cy="821" r="${r}" fill="var(--c)" style="stroke-width:${r/4}"/><text x="${370+r*1.6}" y="${821+r*.6}" font-size="${nivel==="uy"?26:8}">Pando</text>`;
+  $("mnota").textContent="Pando es la única ciudad del piloto. Tocá Canelones o el punto para entrar.";
+ }
+}
+function cifras(){
+ const t=todos(),n=k=>t.filter(c=>k.includes(c.estado)).length,d=CASOS.filter(c=>c.estado==="sol").map(c=>dias(c.pasos[0][0],c.pasos.at(-1)[0])).sort((a,b)=>a-b);
+ $("cifras").innerHTML=[[n(["pend","gest"]),"esperan respuesta"],[n(["resp"]),"respondidos, sin arreglar"],[n(["sol"]),"con arreglo comprobado"],[d[Math.floor(d.length/2)]+" días","tardó el arreglo del medio"]].map(([b,s])=>`<div><b>${b}</b>${s}</div>`).join("");
+ $("capas").innerHTML=Object.entries(EST).map(([k,v])=>`<button id="c-${k}" class="s-${k}" data-k="${k}" aria-pressed="${!!capas[k]}"><i></i>${v}</button>`).join("")+`<button id="c-calor" data-k="calor" aria-pressed="${!!capas.calor}">Concentración por zona</button>`;
+}
+function caso(){
+ const c=todos().find(x=>x.id===sel);if(!c){$("caso").innerHTML="<p>Elegí un caso en el mapa.</p>";return}
+ $("caso").innerHTML=`<span class="est s-${c.estado}">${EST[c.estado]}</span><h3 style="font-size:24px;margin-top:8px">${esc(c.titulo)}</h3>
+ <p class="soft">${esc(TEMAS[c.tema].n)} · ${esc(ZONAS.find(z=>z.id===c.zona).nombre)} · ${c.mio?"tu aviso, solo en este navegador":"caso de demostración"}</p><p>${esc(c.texto)}</p>
+ <ol class="linea">${PASOS.map((p,i)=>{const s=c.pasos[i];return`<li class="${s?"":"no"}"><span>${s?f(s[0]):"Pendiente"}</span><span><b>${p}</b>${s&&s[1]?"<br>"+esc(s[1]):""}</span></li>`}).join("")}</ol>
+ <p><b>${afect(c)}</b> ${afect(c)===1?"persona dice":"personas dicen"} que también le afecta.</p>
+ <div class="row"><button id="b-af" aria-pressed="${!!U.af[c.id]}">A mí también me afecta</button><button id="b-sg" aria-pressed="${!!U.sg[c.id]}">${U.sg[c.id]?"Siguiendo":"Seguir el caso"}</button><button id="b-co">Copiar para compartir</button>${c.mio?'<button id="b-bo">Borrar mi aviso</button>':""}</div><p id="b-ok" role="status" class="soft" style="margin:8px 0 0"></p>`;
+ $("b-af").onclick=()=>{U.af[c.id]=!U.af[c.id];guardar();todo()};
+ $("b-sg").onclick=()=>{U.sg[c.id]=!U.sg[c.id];guardar();todo()};
+ $("b-co").onclick=()=>copiar(`[DEMOSTRACIÓN] ${c.titulo}\nEstado: ${EST[c.estado]}\nestadoabierto.uy/pando\n#Pando #Canelones #EstadoAbiertoUY`,$("b-ok"));
+ if(c.mio)$("b-bo").onclick=()=>{U.mios=U.mios.filter(x=>x.id!==c.id);sel=CASOS[0].id;guardar();todo()};
+}
+async function copiar(t,o){try{await navigator.clipboard.writeText(t);o.textContent="Copiado."}catch{o.textContent="No se pudo copiar solo. Seleccioná el texto y copialo a mano."}}
+function lista(){
+ const q=$("q").value.toLowerCase(),t=$("f-tema").value,o=$("f-ord").value;
+ const r=visibles().filter(c=>(!t||c.tema===t)&&(c.titulo+c.texto).toLowerCase().includes(q)).sort((a,b)=>o==="af"?afect(b)-afect(a):b.pasos[0][0].localeCompare(a.pasos[0][0]));
+ $("cuenta").textContent=`${r.length} ${r.length===1?"caso":"casos"}${zona?" en "+ZONAS.find(z=>z.id===zona).nombre+" (tocá la zona de nuevo para ver todas)":""}. Datos de demostración.`;
+ $("lista").innerHTML=r.map(c=>`<button class="it" data-c="${esc(c.id)}"><b>${esc(c.titulo)}</b><span class="n"><strong>${afect(c)}</strong>afectados</span><span class="est s-${c.estado}">${EST[c.estado]}</span></button>`).join("")||"<p>No hay casos con esos filtros.</p>";
+ const n={};todos().forEach(c=>n[c.tema]=(n[c.tema]||0)+afect(c));const mx=Math.max(...Object.values(n));
+ $("barras").innerHTML=Object.entries(n).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="barra"><div><span>${TEMAS[k].n}</span><b>${v}</b></div><i style="width:${v/mx*100}%"></i></div>`).join("");
+}
+const todo=()=>{mapa();cifras();caso();lista()};
+const ir=id=>{sel=id;todo()};
+const toco=e=>{const p=e.target.closest("[data-c],[data-z],[data-n]");if(!p)return;if(p.dataset.c)ir(p.dataset.c);else if(p.dataset.z){zona=zona===p.dataset.z?"":p.dataset.z;todo()}else{nivel=nivel==="uy"?"can":"pan";todo()}};
+$("mapa").addEventListener("click",toco);$("mapa").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();toco(e)}});
+$("lista").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(b){nivel="pan";ir(b.dataset.c);$("caso").scrollIntoView({block:"center"})}});
+$("capas").addEventListener("click",e=>{const b=e.target.closest("button");if(b){capas[b.dataset.k]=!capas[b.dataset.k];todo();$("c-"+b.dataset.k).focus()}});
+[["uy","uy"],["can","can"],["pan","pan"]].forEach(([i,n])=>$("n-"+i).onclick=()=>{nivel=n;mapa()});
+["q","f-tema","f-ord"].forEach(i=>$(i).addEventListener("input",lista));
+const op=Object.entries(TEMAS).map(([k,v])=>`<option value="${k}">${v.n}</option>`).join("");
+$("f-tema").insertAdjacentHTML("beforeend",op);$("r-tema").innerHTML=op;$("p-tema").innerHTML=op;$("r-zona").innerHTML=ZONAS.map(z=>`<option value="${z.id}">${z.nombre}</option>`).join("");
+
+// reclamo: datos personales y duplicados se revisan antes de armar nada
+const privado=t=>/\b\d[\d.\- ]{6,}\d\b/.test(t)?"un número que parece cédula o teléfono":/\S+@\S+\.\S+/.test(t)?"un mail":/\b(robó|roban|ladr[oó]n|corrupt\w*|chorro|coimer\w*|delincuente\w*)\b/i.test(t)?"una acusación":"";
+function parecidos(){
+ const r=todos().filter(c=>c.tema===$("r-tema").value&&c.zona===$("r-zona").value&&c.estado!=="sol");
+ $("r-sim").innerHTML=r.length?`<p><b>Ya hay algo parecido.</b> Si es lo mismo, sumate a ese caso: pesa más uno con mucha gente que varios sueltos.</p><div class="row" style="margin-bottom:12px">${r.map(c=>`<button type="button" data-c="${esc(c.id)}">${esc(c.titulo)}</button>`).join("")}</div>`:"";
+}
+$("r-tema").addEventListener("input",parecidos);$("r-zona").addEventListener("input",parecidos);
+$("r-sim").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(b){nivel="pan";ir(b.dataset.c);$("caso").scrollIntoView({block:"center"})}});
+$("form").addEventListener("submit",e=>{e.preventDefault();
+ const que=$("r-que").value.trim(),lug=$("r-lugar").value.trim(),av=$("r-av"),p=privado(que+" "+lug);
+ if(que.length<10||!lug){av.textContent="Falta el lugar de referencia o contar un poco más qué pasa.";return}
+ if(p){av.textContent=`El texto tiene ${p}. Sacalo: acá se cuentan problemas del lugar, no de personas.`;return}
+ av.textContent="";const t=$("r-tema").value,z=ZONAS.find(z=>z.id===$("r-zona").value),h=new Date(),hoy=[h.getFullYear(),h.getMonth()+1,h.getDate()].map(x=>String(x).padStart(2,"0")).join("-");
+ const id="m"+Date.now();U.mios.unshift({id,mio:1,titulo:`${TEMAS[t].n}: ${lug}`,texto:que,tema:t,zona:z.id,x:z.tx+30+Math.round(Math.random()*30),y:z.ty+35,estado:"pend",afecta:1,pasos:[[hoy,"Sin verificar."]]});
+ guardar();sel=id;zona="";todo();
+ const txt=`Quiero presentar un reclamo por ${TEMAS[t].n.toLowerCase()} en Pando, Canelones.\nLugar: ${lug}.${$("r-fecha").value?`\nDesde: ${f($("r-fecha").value)}.`:""}\nQué pasa: ${que}\nPido el número de reclamo y el plazo previsto para resolverlo.`;
+ $("salida").innerHTML=`<h3>Tu texto para el 1828 o el municipio</h3><pre>${esc(txt)}</pre><button class="main" id="s-cop">Copiar el texto</button><p id="s-ok" role="status" style="margin:8px 0"></p><p>También quedó en el mapa como «sin verificar», solo en este navegador. Estado Abierto no lo mandó a nadie.</p>`;
+ $("s-cop").onclick=()=>copiar(txt,$("s-ok"));$("form").reset();$("r-sim").innerHTML="";$("salida").scrollIntoView({block:"nearest"});
+});
+const pedido=()=>`A la Intendencia de Canelones:\n\nAl amparo de la Ley 18.381 de acceso a la información pública, solicito, para la ciudad de Pando y por año, de 2020 a 2025:\n\n1. ${TEMAS[$("p-tema").value].p}\n2. Los reclamos recibidos por este tema, la fecha de cada uno y la fecha en que se resolvió, sin datos personales.\n3. Las empresas contratadas, el procedimiento de compra y el monto de cada contrato.\n\nSi la información no está separada por ciudad, solicito la del Municipio de Pando y que se indique de qué forma está registrada.\n\nPrefiero recibirla en planilla y por correo electrónico.\n\nNombre y documento:\nDomicilio:\nCorreo o teléfono:`;
+const vp=()=>{$("p-txt").textContent=pedido();$("p-ok").textContent=""};$("p-tema").addEventListener("input",vp);$("p-cop").onclick=()=>copiar(pedido(),$("p-ok"));
+vp();parecidos();todo();
+}
+</script>
+</body>
+</html>

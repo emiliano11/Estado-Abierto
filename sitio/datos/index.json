@@ -3,7 +3,7 @@
  "base": "https://estadoabierto.uy",
  "campos_articulos_csv": {
   "cantidad": "Cantidad",
-  "compra_directa": "si o no",
+  "compra_directa": "si, no, o vacío si no está confirmado",
   "comprador": "Organismo que compró",
   "departamento": "Departamento",
   "descripcion": "Artículo",
@@ -18,7 +18,7 @@
  },
  "campos_compras_csv": {
   "articulos": "Cantidad de artículos adjudicados a esa empresa",
-  "compra_directa": "si o no (ARCE no manda llamado en las compras directas)",
+  "compra_directa": "si, no, o vacío si todavía no se pudo confirmar en la ficha oficial",
   "comprador": "Nombre del organismo tal como figura en ARCE",
   "departamento": "Departamento del organismo que compró",
   "empresa": "Empresa o empresas adjudicadas",
@@ -29,7 +29,7 @@
   "monto_usd": "Suma en dólares, sin impuestos",
   "monto_uyu": "Suma en pesos uruguayos, sin impuestos",
   "otros_montos": "Montos en otras monedas, como MONEDA:monto separados por ;",
-  "procedimiento": "Tipo de procedimiento según ARCE",
+  "procedimiento": "Procedimiento según el título de la ficha oficial (vacío = sin confirmar)",
   "publicada": "Fecha en que ARCE publicó la adjudicación (AAAA-MM-DD)",
   "tipo_comprador": "Intendencia o Junta Departamental",
   "titulo": "Objeto de la compra"
@@ -41,11 +41,12 @@
  "intendencias": [
   {
    "compras": 1,
-   "compras_directas": 1,
+   "compras_directas": 0,
    "csv": "/datos/intendencias/artigas.csv",
    "departamento": "Artigas",
    "json": "/datos/intendencias/artigas.json",
-   "monto_uyu": 3645600.0
+   "monto_uyu": 3645600.0,
+   "procedimiento_sin_confirmar": 0
   },
   {
    "compras": 0,
@@ -53,7 +54,8 @@
    "csv": "/datos/intendencias/canelones.csv",
    "departamento": "Canelones",
    "json": "/datos/intendencias/canelones.json",
-   "monto_uyu": 0
+   "monto_uyu": 0,
+   "procedimiento_sin_confirmar": 0
   },
   {
    "compras": 0,
@@ -61,15 +63,17 @@
    "csv": "/datos/intendencias/cerro-largo.csv",
    "departamento": "Cerro Largo",
    "json": "/datos/intendencias/cerro-largo.json",
-   "monto_uyu": 0
+   "monto_uyu": 0,
+   "procedimiento_sin_confirmar": 0
   },
   {
    "compras": 42,
-   "compras_directas": 42,
+   "compras_directas": 1,
    "csv": "/datos/intendencias/colonia.csv",
    "departamento": "Colonia",
    "json": "/datos/intendencias/colonia.json",
-   "monto_uyu": 44026733.01
+   "monto_uyu": 44026733.01,
+   "procedimiento_sin_confirmar": 41
   },
   {
    "compras": 0,
@@ -77,23 +81,26 @@
    "csv": "/datos/intendencias/durazno.csv",
    "departamento": "Durazno",
    "json": "/datos/intendencias/durazno.json",
-   "monto_uyu": 0
+   "monto_uyu": 0,
+   "procedimiento_sin_confirmar": 0
   },
   {
    "compras": 4,
-   "compras_directas": 4,
+   "compras_directas": 0,
    "csv": "/datos/intendencias/flores.csv",
    "departamento": "Flores",
    "json": "/datos/intendencias/flores.json",
-   "monto_uyu": 11819897.1
+   "monto_uyu": 11819897.1,
+   "procedimiento_sin_confirmar": 4
   },
   {
    "compras": 3,
-   "compras_directas": 3,
+   "compras_directas": 0,
    "csv": "/datos/intendencias/florida.csv",
    "departamento": "Florida",
    "json": "/datos/intendencias/florida.json",
-   "monto_uyu": 12827043.5
+   "monto_uyu": 12827043.5,
+   "procedimiento_sin_confirmar": 3
   },
   {
    "compras": 0,
@@ -101,39 +108,44 @@
    "csv": "/datos/intendencias/lavalleja.csv",
    "departamento": "Lavalleja",
    "json": "/datos/intendencias/lavalleja.json",
-   "monto_uyu": 0
+   "monto_uyu": 0,
+   "procedimiento_sin_confirmar": 0
   },
   {
    "compras": 13,
-   "compras_directas": 13,
+   "compras_directas": 0,
    "csv": "/datos/intendencias/maldonado.csv",
    "departamento": "Maldonado",
    "json": "/datos/intendencias/maldonado.json",
-   "monto_uyu": 62354186.3
+   "monto_uyu": 62354186.3,
+   "procedimiento_sin_confirmar": 12
   },
   {
    "compras": 28,
-   "compras_directas": 28,
+   "compras_directas": 0,
    "csv": "/datos/intendencias/montevideo.csv",
    "departamento": "Montevideo",
    "json": "/datos/intendencias/montevideo.json",
-   "monto_uyu": 48271250.51
+   "monto_uyu": 48271250.51,
+   "procedimiento_sin_confirmar": 28
   },
   {
    "compras": 47,
-   "compras_directas": 47,
+   "compras_directas": 0,
    "csv": "/datos/intendencias/paysandu.csv",
    "departamento": "Paysandú",
    "json": "/datos/intendencias/paysandu.json",
-   "monto_uyu": 32296852.89
+   "monto_uyu": 32296852.89,
+   "procedimiento_sin_confirmar": 47
   },
   {
    "compras": 6,
-   "compras_directas": 6,
+   "compras_directas": 0,
    "csv": "/datos/intendencias/rio-negro.csv",
    "departamento": "Río Negro",
    "json": "/datos/intendencias/rio-negro.json",
-   "monto_uyu": 90357689.54
+   "monto_uyu": 90357689.54,
+   "procedimiento_sin_confirmar": 4
   },
   {
    "compras": 0,
@@ -141,7 +153,8 @@
    "csv": "/datos/intendencias/rivera.csv",
    "departamento": "Rivera",
    "json": "/datos/intendencias/rivera.json",
-   "monto_uyu": 0
+   "monto_uyu": 0,
+   "procedimiento_sin_confirmar": 0
   },
   {
    "compras": 0,
@@ -149,15 +162,17 @@
    "csv": "/datos/intendencias/rocha.csv",
    "departamento": "Rocha",
    "json": "/datos/intendencias/rocha.json",
-   "monto_uyu": 0
+   "monto_uyu": 0,
+   "procedimiento_sin_confirmar": 0
   },
   {
    "compras": 5,
-   "compras_directas": 5,
+   "compras_directas": 0,
    "csv": "/datos/intendencias/salto.csv",
    "departamento": "Salto",
    "json": "/datos/intendencias/salto.json",
-   "monto_uyu": 40162418.46
+   "monto_uyu": 40162418.46,
+   "procedimiento_sin_confirmar": 5
   },
   {
    "compras": 0,
@@ -165,7 +180,8 @@
    "csv": "/datos/intendencias/san-jose.csv",
    "departamento": "San José",
    "json": "/datos/intendencias/san-jose.json",
-   "monto_uyu": 0
+   "monto_uyu": 0,
+   "procedimiento_sin_confirmar": 0
   },
   {
    "compras": 0,
@@ -173,23 +189,26 @@
    "csv": "/datos/intendencias/soriano.csv",
    "departamento": "Soriano",
    "json": "/datos/intendencias/soriano.json",
-   "monto_uyu": 0
+   "monto_uyu": 0,
+   "procedimiento_sin_confirmar": 0
   },
   {
    "compras": 6,
-   "compras_directas": 6,
+   "compras_directas": 0,
    "csv": "/datos/intendencias/tacuarembo.csv",
    "departamento": "Tacuarembó",
    "json": "/datos/intendencias/tacuarembo.json",
-   "monto_uyu": 18735085.9
+   "monto_uyu": 18735085.9,
+   "procedimiento_sin_confirmar": 5
   },
   {
    "compras": 29,
-   "compras_directas": 29,
+   "compras_directas": 0,
    "csv": "/datos/intendencias/treinta-y-tres.csv",
    "departamento": "Treinta y Tres",
    "json": "/datos/intendencias/treinta-y-tres.json",
-   "monto_uyu": 8859819.18
+   "monto_uyu": 8859819.18,
+   "procedimiento_sin_confirmar": 28
   }
  ],
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
