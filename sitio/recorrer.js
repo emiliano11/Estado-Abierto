@@ -136,9 +136,54 @@
     agua.rotation.x = -Math.PI / 2; agua.position.y = -0.02;
     escena.add(agua);
 
+    // Bandera uruguaya dibujada en un lienzo: 9 franjas blancas y azules y el Sol de Mayo
+    // (versión simplificada, sin rostro) en el cuadro de arriba a la izquierda.
+    // Cubre todo el país de una vez: cada departamento muestra su parte de la bandera.
+    var minX = 1e9, maxX = -1e9, minZ = 1e9, maxZ = -1e9;
+    DEPTOS.forEach(function (d) {
+      for (var i = 0; i < d.s.length; i += 2) {
+        var w = aMundo(d.s[i], d.s[i + 1]);
+        if (w.x < minX) minX = w.x; if (w.x > maxX) maxX = w.x;
+        if (w.z < minZ) minZ = w.z; if (w.z > maxZ) maxZ = w.z;
+      }
+    });
+    var AZUL = "#0038a8";
+    function dibujarBandera() {
+      var H = 1024, W = Math.round(H * (maxX - minX) / (maxZ - minZ));
+      var c = document.createElement("canvas"); c.width = W; c.height = H;
+      var g = c.getContext("2d");
+      var fr = H / 9;
+      for (var k = 0; k < 9; k++) { g.fillStyle = k % 2 ? AZUL : "#ffffff"; g.fillRect(0, k * fr, W, Math.ceil(fr)); }
+      // Cuadro del sol: 5 franjas de alto y el mismo ancho relativo que en la bandera de 2 x 3
+      var anchoC = W * 0.37, altoC = fr * 5, lado = Math.min(anchoC, altoC);
+      g.fillStyle = "#ffffff"; g.fillRect(0, 0, anchoC, altoC);
+      var cx = anchoC / 2, cy = altoC / 2, r = lado * 0.17, R1 = lado * 0.42, R2 = lado * 0.34;
+      g.fillStyle = "#fcd116"; g.strokeStyle = "#7b3f00"; g.lineWidth = Math.max(2, lado * 0.006); g.lineJoin = "round";
+      g.beginPath();
+      for (var n = 0; n < 16; n++) {
+        var a = n / 16 * Math.PI * 2 - Math.PI / 2, a0 = a - Math.PI / 16 * 0.55, a1 = a + Math.PI / 16 * 0.55;
+        var R = n % 2 ? R2 : R1;
+        g.moveTo(cx + Math.cos(a0) * r * 0.95, cy + Math.sin(a0) * r * 0.95);
+        g.lineTo(cx + Math.cos(a) * R, cy + Math.sin(a) * R);
+        g.lineTo(cx + Math.cos(a1) * r * 0.95, cy + Math.sin(a1) * r * 0.95);
+      }
+      g.fill(); g.stroke();
+      g.beginPath(); g.arc(cx, cy, r, 0, Math.PI * 2); g.fill(); g.stroke();
+      return c;
+    }
+    var textura;
+    try { textura = new THREE.CanvasTexture(dibujarBandera()); } catch (e) { textura = null; }
+    if (textura) {
+      // Las coordenadas de la tapa de cada losa son las del plano del mapa: se llevan al rango 0..1 de la bandera
+      textura.repeat.set(1 / (maxX - minX), 1 / (maxZ - minZ));
+      textura.offset.set(-minX / (maxX - minX), maxZ / (maxZ - minZ));
+      if (render.capabilities && render.capabilities.getMaxAnisotropy) textura.anisotropy = Math.min(4, render.capabilities.getMaxAnisotropy());
+    }
+
     // Departamentos
     var losas = [];
-    var matBorde = new THREE.LineBasicMaterial({ color: 0xffffff });
+    var matBorde = new THREE.LineBasicMaterial({ color: 0x1b2a4a, transparent: true, opacity: 0.55 });
+    var matCostado = new THREE.MeshStandardMaterial({ color: 0x00287a, roughness: 0.8 });
     DEPTOS.forEach(function (d) {
       var p = d.s, forma = new THREE.Shape();
       for (var i = 0; i < p.length; i += 2) {
@@ -147,10 +192,11 @@
       }
       forma.closePath();
       var geo = new THREE.ExtrudeGeometry(forma, { depth: ALTO, bevelEnabled: false });
-      var m = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ roughness: 0.8 }));
+      var tapa = new THREE.MeshStandardMaterial({ roughness: 0.75, map: textura, color: textura ? 0xffffff : 0xe9e3da });
+      var m = new THREE.Mesh(geo, [tapa, matCostado]);
       m.rotation.x = -Math.PI / 2;
       m.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo, 30), matBorde));
-      m.userData = { d: d, y: 0 };
+      m.userData = { d: d, y: 0, tapa: tapa };
       d.losa = m;
       escena.add(m);
       losas.push(m);
@@ -183,21 +229,15 @@
     luz.position.set(-5, 12, 6);
     escena.add(luz);
 
-    // Colores según el modo
+    // Colores según el modo (la bandera no cambia; el departamento pisado brilla en rojo)
     var esOscuro = false;
-    var cBase = new THREE.Color(), cAcento = new THREE.Color();
+    var cAcento = new THREE.Color(), negro = new THREE.Color(0x000000);
     function aplicarModo() {
       esOscuro = oscuroMQ && oscuroMQ.matches;
       var tema = document.documentElement.getAttribute("data-theme");
       if (tema === "dark") esOscuro = true; if (tema === "light") esOscuro = false;
       matAgua.color.setHex(esOscuro ? 0x1c2a30 : 0xbcd3dd);
-      matBorde.color.setHex(esOscuro ? 0x141311 : 0xffffff);
       cAcento.setHex(esOscuro ? 0xff7a5f : 0xc8371e);
-      losas.forEach(function (m, i) {
-        cBase.setHex(esOscuro ? 0x3a3530 : 0xe9e3da);
-        cBase.offsetHSL(0, 0, (i % 3) * (esOscuro ? 0.025 : -0.025));
-        m.userData.base = cBase.clone();
-      });
       pintarSeleccion(true);
     }
 
@@ -209,7 +249,8 @@
     function pintarSeleccion(todo) {
       losas.forEach(function (m) {
         var on = m.userData.d === pisando;
-        m.material.color.copy(on ? cAcento : m.userData.base);
+        m.userData.tapa.emissive.copy(on ? cAcento : negro);
+        m.userData.tapa.emissiveIntensity = on ? 0.45 : 0;
         m.userData.objetivo = on ? 0.12 : 0;
         if (todo || menosMovimiento) m.position.y = m.userData.objetivo;
       });
@@ -237,14 +278,6 @@
 
     // Cámara fija que muestra siempre el país entero (el norte queda al fondo).
     // Se aleja lo justo para que entre todo, también en pantallas angostas.
-    var minX = 1e9, maxX = -1e9, minZ = 1e9, maxZ = -1e9;
-    DEPTOS.forEach(function (d) {
-      for (var i = 0; i < d.s.length; i += 2) {
-        var w = aMundo(d.s[i], d.s[i + 1]);
-        if (w.x < minX) minX = w.x; if (w.x > maxX) maxX = w.x;
-        if (w.z < minZ) minZ = w.z; if (w.z > maxZ) maxZ = w.z;
-      }
-    });
     var cxm = (minX + maxX) / 2, czm = (minZ + maxZ) / 2;
     var esquinas = [];
     [minX, maxX].forEach(function (x) { [minZ, maxZ].forEach(function (z) { esquinas.push(new THREE.Vector3(x, 0, z), new THREE.Vector3(x, ALTO + 2.4, z)); }); });
