@@ -28,6 +28,7 @@ import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import api  # noqa: E402  (datos abiertos para descargar)
+import buscador  # noqa: E402  (compras que no están en los datos abiertos)
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATOS = os.path.join(RAIZ, "datos")
@@ -299,9 +300,12 @@ def armar_pagina(compras, revisado, avisos_activos):
     with open(PLANTILLA, encoding="utf-8") as f:
         t = f.read()
     compras = api.para_publicar(compras)
-    datos = json.dumps(compras, ensure_ascii=False, separators=(",", ":"))
-    datos = datos.replace("</", "<\\/")  # que ningún texto cierre la etiqueta <script>
-    t = t.replace("__DATOS__", datos)
+    # versión corta para la página: 4 artículos por empresa y la cantidad total
+    cortas = [dict(c, adjudicaciones=[dict(a, articulos=a["articulos"][:4], n=len(a["articulos"]))
+                                      for a in c["adjudicaciones"]]) for c in compras]
+    os.makedirs(os.path.join(SITIO, "datos"), exist_ok=True)
+    with open(os.path.join(SITIO, "datos", "semana.json"), "w", encoding="utf-8") as f:
+        json.dump(cortas, f, ensure_ascii=False, separators=(",", ":"))
     t = t.replace("__REVISADO__", html.escape(revisado))
     desde = min((c["publicada"] for c in compras if c.get("publicada")), default="")
     t = t.replace("__DESDE__", "/".join(reversed(desde.split("-"))) if desde else "la primera revisión")
@@ -379,6 +383,8 @@ def main():
     por_guid = {c["guid"]: c for c in compras}
     for c in nuevas:
         por_guid[c["guid"]] = c
+    buscador.unir(por_guid, buscador.bajar_todas(bajar, departamento, procedimiento_de_ficha, compras, ahora,
+                                                 os.path.join(DATOS, "muestras")))
     completar_procedimientos(list(por_guid.values()))
     # el archivo histórico guarda todo, sin el recorte de 120 días de la página
     api.actualizar_archivo(DATOS, list(por_guid.values()))

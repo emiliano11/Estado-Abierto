@@ -31,5 +31,5 @@ Rama `observatorio-ciudadano`. La versión publicada no cambia hasta unirla a `m
 5. Mapa real: MapLibre con datos de OpenStreetMap. Evaluar FixMyStreet, el programa libre que usó Por Mi Barrio en Montevideo.
 
 ## Problemas abiertos
-- La descarga no trae Canelones ni la Intendencia de Montevideo. Sus fichas usan números con «i» adelante y no aparecen en el canal que leemos.
-- La Memoria 2025 del Tribunal de Cuentas ya salió y falta cargarla.
+- Canelones y Montevideo: `scripts/buscador.py` las lee del buscador de ARCE. Probado con páginas simuladas. Falta la primera corrida real, que guarda muestras en `datos/muestras/`.
+- Falta sacar de cada ficha la empresa y los artículos de esas compras.

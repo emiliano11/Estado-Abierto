@@ -32,7 +32,9 @@
   "procedimiento": "Procedimiento según el título de la ficha oficial (vacío = sin confirmar)",
   "publicada": "Fecha en que ARCE publicó la adjudicación (AAAA-MM-DD)",
   "tipo_comprador": "Intendencia o Junta Departamental",
-  "titulo": "Objeto de la compra"
+  "titulo": "Objeto de la compra",
+  "total_ficha_usd": "Total en dólares publicado por ARCE, con el mismo criterio",
+  "total_ficha_uyu": "Total en pesos publicado por ARCE. Suele incluir impuestos. Solo en compras leídas del buscador"
  },
  "contacto": "estadoabiertouy@gmail.com",
  "desde": "2026-11-17",
@@ -46,7 +48,8 @@
    "departamento": "Artigas",
    "json": "/datos/intendencias/artigas.json",
    "monto_uyu": 3645600.0,
-   "procedimiento_sin_confirmar": 0
+   "procedimiento_sin_confirmar": 0,
+   "total_ficha_uyu": 0
   },
   {
    "compras": 0,
@@ -55,7 +58,8 @@
    "departamento": "Canelones",
    "json": "/datos/intendencias/canelones.json",
    "monto_uyu": 0,
-   "procedimiento_sin_confirmar": 0
+   "procedimiento_sin_confirmar": 0,
+   "total_ficha_uyu": 0
   },
   {
    "compras": 0,
@@ -64,7 +68,8 @@
    "departamento": "Cerro Largo",
    "json": "/datos/intendencias/cerro-largo.json",
    "monto_uyu": 0,
-   "procedimiento_sin_confirmar": 0
+   "procedimiento_sin_confirmar": 0,
+   "total_ficha_uyu": 0
   },
   {
    "compras": 42,
@@ -73,7 +78,8 @@
    "departamento": "Colonia",
    "json": "/datos/intendencias/colonia.json",
    "monto_uyu": 44026733.01,
-   "procedimiento_sin_confirmar": 41
+   "procedimiento_sin_confirmar": 41,
+   "total_ficha_uyu": 0
   },
   {
    "compras": 0,
@@ -82,7 +88,8 @@
    "departamento": "Durazno",
    "json": "/datos/intendencias/durazno.json",
    "monto_uyu": 0,
-   "procedimiento_sin_confirmar": 0
+   "procedimiento_sin_confirmar": 0,
+   "total_ficha_uyu": 0
   },
   {
    "compras": 4,
@@ -91,7 +98,8 @@
    "departamento": "Flores",
    "json": "/datos/intendencias/flores.json",
    "monto_uyu": 11819897.1,
-   "procedimiento_sin_confirmar": 4
+   "procedimiento_sin_confirmar": 4,
+   "total_ficha_uyu": 0
   },
   {
    "compras": 3,
@@ -100,7 +108,8 @@
    "departamento": "Florida",
    "json": "/datos/intendencias/florida.json",
    "monto_uyu": 12827043.5,
-   "procedimiento_sin_confirmar": 3
+   "procedimiento_sin_confirmar": 3,
+   "total_ficha_uyu": 0
   },
   {
    "compras": 0,
@@ -109,7 +118,8 @@
    "departamento": "Lavalleja",
    "json": "/datos/intendencias/lavalleja.json",
    "monto_uyu": 0,
-   "procedimiento_sin_confirmar": 0
+   "procedimiento_sin_confirmar": 0,
+   "total_ficha_uyu": 0
   },
   {
    "compras": 13,
@@ -118,7 +128,8 @@
    "departamento": "Maldonado",
    "json": "/datos/intendencias/maldonado.json",
    "monto_uyu": 62354186.3,
-   "procedimiento_sin_confirmar": 12
+   "procedimiento_sin_confirmar": 12,
+   "total_ficha_uyu": 0
   },
   {
    "compras": 28,
@@ -127,7 +138,8 @@
    "departamento": "Montevideo",
    "json": "/datos/intendencias/montevideo.json",
    "monto_uyu": 48271250.51,
-   "procedimiento_sin_confirmar": 28
+   "procedimiento_sin_confirmar": 28,
+   "total_ficha_uyu": 0
   },
   {
    "compras": 47,
@@ -136,7 +148,8 @@
    "departamento": "Paysandú",
    "json": "/datos/intendencias/paysandu.json",
    "monto_uyu": 32296852.89,
-   "procedimiento_sin_confirmar": 47
+   "procedimiento_sin_confirmar": 47,
+   "total_ficha_uyu": 0
   },
   {
    "compras": 6,
@@ -145,7 +158,8 @@
    "departamento": "Río Negro",
    "json": "/datos/intendencias/rio-negro.json",
    "monto_uyu": 90357689.54,
-   "procedimiento_sin_confirmar": 4
+   "procedimiento_sin_confirmar": 4,
+   "total_ficha_uyu": 0
   },
   {
    "compras": 0,
@@ -154,7 +168,8 @@
    "departamento": "Rivera",
    "json": "/datos/intendencias/rivera.json",
    "monto_uyu": 0,
-   "procedimiento_sin_confirmar": 0
+   "procedimiento_sin_confirmar": 0,
+   "total_ficha_uyu": 0
   },
   {
    "compras": 0,
@@ -163,7 +178,8 @@
    "departamento": "Rocha",
    "json": "/datos/intendencias/rocha.json",
    "monto_uyu": 0,
-   "procedimiento_sin_confirmar": 0
+   "procedimiento_sin_confirmar": 0,
+   "total_ficha_uyu": 0
   },
   {
    "compras": 5,
@@ -172,7 +188,8 @@
    "departamento": "Salto",
    "json": "/datos/intendencias/salto.json",
    "monto_uyu": 40162418.46,
-   "procedimiento_sin_confirmar": 5
+   "procedimiento_sin_confirmar": 5,
+   "total_ficha_uyu": 0
   },
   {
    "compras": 0,
@@ -181,7 +198,8 @@
    "departamento": "San José",
    "json": "/datos/intendencias/san-jose.json",
    "monto_uyu": 0,
-   "procedimiento_sin_confirmar": 0
+   "procedimiento_sin_confirmar": 0,
+   "total_ficha_uyu": 0
   },
   {
    "compras": 0,
@@ -190,7 +208,8 @@
    "departamento": "Soriano",
    "json": "/datos/intendencias/soriano.json",
    "monto_uyu": 0,
-   "procedimiento_sin_confirmar": 0
+   "procedimiento_sin_confirmar": 0,
+   "total_ficha_uyu": 0
   },
   {
    "compras": 6,
@@ -199,7 +218,8 @@
    "departamento": "Tacuarembó",
    "json": "/datos/intendencias/tacuarembo.json",
    "monto_uyu": 18735085.9,
-   "procedimiento_sin_confirmar": 5
+   "procedimiento_sin_confirmar": 5,
+   "total_ficha_uyu": 0
   },
   {
    "compras": 29,
@@ -208,7 +228,8 @@
    "departamento": "Treinta y Tres",
    "json": "/datos/intendencias/treinta-y-tres.json",
    "monto_uyu": 8859819.18,
-   "procedimiento_sin_confirmar": 28
+   "procedimiento_sin_confirmar": 28,
+   "total_ficha_uyu": 0
   }
  ],
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",

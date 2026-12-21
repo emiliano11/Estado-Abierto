@@ -503,8 +503,8 @@ const FI={
  ta1:{x:"El acta no abrió (error del sitio oficial)."}
 };
 const NOTXT="El acta es una imagen escaneada: todavía no pudimos leer quién firmó.";
-// Gastos observados por el Tribunal de Cuentas: [cantidad, miles de $] 2023 y 2024
-const TCR={"Artigas":[[732,376539],[2684,118763]],"Rivera":[null,[1,129690]],"Salto":[[4,38033],null],"Tacuarembó":[null,[78,865607]],"Cerro Largo":[[1448,758239],[1441,157993]],"Paysandú":[null,null],"Río Negro":[null,null],"Durazno":[[50,195372],null],"Treinta y Tres":[null,[2203,167515]],"Soriano":[[1294,193489],[2997,631341]],"Flores":[[1,61985],[3,115231]],"Florida":[[221,304902],[1292,587498]],"Lavalleja":[[188,52024],[3449,39394]],"Rocha":[[616,3482689],[2792,351087]],"Colonia":[[8,1761],[1,13325]],"San José":[null,null],"Canelones":[[1,36361],[75,580864]],"Maldonado":[[2753,2614093],[21,1175416]],"Montevideo":[[52,3688511],[440,1909445]]};
+// Gastos observados por el Tribunal de Cuentas: [cantidad, miles de $] 2023, 2024 y 2025
+const TCR={"Artigas":[[732,376539],[2684,118763],[1292,130189]],"Rivera":[null,[1,129690],[2,238206]],"Salto":[[4,38033],null,[1,49400]],"Tacuarembó":[null,[78,865607],[11,824216]],"Cerro Largo":[[1448,758239],[1441,157993],[1489,220710]],"Paysandú":[null,null,null],"Río Negro":[null,null,null],"Durazno":[[50,195372],null,[1,22963]],"Treinta y Tres":[null,[2203,167515],[1599,115134]],"Soriano":[[1294,193489],[2997,631341],[1710,422267]],"Flores":[[1,61985],[3,115231],[2,155596]],"Florida":[[221,304902],[1292,587498],[974,271977]],"Lavalleja":[[188,52024],[3449,39394],[6287,116391]],"Rocha":[[616,3482689],[2792,351087],[1270,1041198]],"Colonia":[[8,1761],[1,13325],[7,417081]],"San José":[null,null,null],"Canelones":[[1,36361],[75,580864],[3,33460]],"Maldonado":[[2753,2614093],[21,1175416],[514,1637509]],"Montevideo":[[52,3688511],[440,1909445],[305,1338131]]};
 const nf=(n,d)=>n.toLocaleString("es-UY",{maximumFractionDigits:d,minimumFractionDigits:d});
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ACTA="https://www.comprasestatales.gub.uy/Resoluciones/acta_";
@@ -527,7 +527,7 @@ const card=x=>'<div class="compra"><div class="ch">'+badge(x)+'<span class="cd">
  '<p class="src" style="margin:6px 0 0">'+docs(x)+'</p></div>';
 window.EA={TCR,L,cards:dep=>{const c=L.filter(x=>x.dep===dep);
  return '<h4 class="ph">Compras que revisamos ('+c.length+')</h4>'+(c.length?c.map(card).join(""):'<p class="nd">Todavía no encontramos compras de esta intendencia en el buscador oficial.</p>')},
- tcrRow:dep=>{const t=TCR[dep]||[null,null],f=v=>v?nf(v[0],0)+' gastos por $ '+nf(v[1]/1000,v[1]<100000?1:0)+' millones':null;return [f(t[0]),f(t[1])]},
+ tcrRow:dep=>{const t=TCR[dep]||[null,null,null],f=v=>v?nf(v[0],0)+' gastos por $ '+nf(v[1]/1000,v[1]<100000?1:0)+' millones':null;return t.map(f)},
  row:x=>'<tr><td>'+esc(x.dep)+'</td><td>'+esc(x.what)+'</td><td>'+x.emp.map(esc).join(", ")+'</td><td class="r">'+amount(x)+'</td><td>'+badge(x)+'</td><td>'+firma(x)+'</td><td>'+docs(x)+'</td></tr>'};
 
 })();
@@ -582,14 +582,14 @@ const D={"Montevideo":{"g":34751.6,"sm":16000,"s":46,"sa":1,"si":3423,"r":-9,"f"
 const svg=document.getElementById('uymap'),sel=document.getElementById('dsel'),panel=document.getElementById('dpanel'),tab=document.getElementById('dtab');
 const fmt=n=>n.toLocaleString('es-UY',{maximumFractionDigits:1});
 const names=Object.keys(D).sort((a,b)=>a.localeCompare(b,'es'));
-for(const k in D){const t=EA.TCR[k];D[k].o=t&&t[1]?t[1][1]/1000:null}
+for(const k in D){const t=EA.TCR[k];D[k].o=t&&t[2]?t[2][1]/1000:null}
 const pc=d=>d.g?d.g*1e6/d.p:null;
 const B=['#f2c4b8','#e8836b','#c8371e','#7d1f10'],GR='light-dark(#d6d1ca,#3a3530)';
 const M={
 p:{b:'Habitantes',t:'Cuánta gente vive en cada departamento (Censo 2023)',v:d=>d.p,s:[[60000,'Menos de 60.000'],[100000,'60.000 a 100.000'],[200000,'100.000 a 200.000'],[1e12,'Más de 200.000']]},
 g:{b:'Gasto por habitante',t:'Cuánto gastó la intendencia por cada habitante en 2024',v:pc,s:[[30000,'Menos de $30.000'],[40000,'$30.000 a $40.000'],[55000,'$40.000 a $55.000'],[1e12,'Más de $55.000']]},
 s:{b:'Parte en sueldos',t:'Qué parte del gasto de la intendencia fue a sueldos en 2024',v:d=>d.s,s:[[35,'Menos de 35%'],[50,'35% a 50%'],[1e12,'Más de 50%']]},
-o:{b:'Gastos observados',t:'Gastos que el Tribunal de Cuentas observó en 2024, en millones de pesos',v:d=>d.o,s:[[100,'Menos de $100 millones'],[500,'$100 a $500 millones'],[1e12,'Más de $500 millones']]},
+o:{b:'Gastos observados',t:'Gastos que el Tribunal de Cuentas observó en 2025, en millones de pesos',v:d=>d.o,s:[[100,'Menos de $100 millones'],[500,'$100 a $500 millones'],[1e12,'Más de $500 millones']]},
 f:{b:'Funcionarios',t:'Funcionarios de la intendencia cada 10.000 habitantes (2021)',v:d=>d.f,s:[[100,'Menos de 100'],[240,'100 a 240'],[1e12,'Más de 240']]}};
 let met='p';
 const col=d=>{const v=M[met].v(d);if(v==null)return GR;const s=M[met].s,i=s.findIndex(x=>v<x[0]);return B[s.length===3?[0,2,3][i]:i]};
@@ -616,9 +616,9 @@ h+=row('Parte del gasto que va a sueldos',d.s?(d.sa?'Unos ':'')+fmt(d.s)+'%':(d.
 h+=row('Inversión en obras por habitante',d.si?'$ '+fmt(d.si):(d.sirank?'Puesto '+d.sirank+' de 19':null),'2024'+(d.inv?', total más de $ '+fmt(d.inv)+' millones':''));
 h+=row('Resultado del año',d.r!=null?(d.r<0?'Déficit de US$ ':'Superávit de US$ ')+fmt(Math.abs(d.r))+' millones':null,'2023');
 h+=row('Funcionarios cada 10.000 habitantes',d.f?fmt(d.f):null,'diciembre de 2021');
-{const t=EA.tcrRow(n);h+=row('Gastos observados por el Tribunal de Cuentas',t[1],'2024, gastos hechos aunque el Tribunal objetó');h+=row('Gastos observados un año antes',t[0],'2023')}
+{const t=EA.tcrRow(n);h+=row('Gastos observados por el Tribunal de Cuentas',t[2],'2025, gastos hechos aunque el Tribunal objetó');h+=row('Gastos observados un año antes',t[1],'2024')}
 h+=row('Auspicios de ANCAP',d.a||'<span class="nd">Ninguno en la lista</span>','2024');
-panel.innerHTML=h+'</div>'+EA.cards(n)+'<p class="src">Tribunal de Cuentas: <a href="https://www.tcr.gub.uy/documentos/memoria_anual_2024.pdf">Memoria anual 2024</a> y <a href="https://www.tcr.gub.uy/documentos/memoria_anual_2023.pdf">2023</a>. Fuentes: gasto, sueldos e inversión de la OPP según <a href="https://www.montevideo.com.uy/Noticias/Con-Artigas-en-podio--que-tanto-dinero-destinaron-intendencias-a-sueldos-e-inversiones--uc950384">Montevideo Portal</a> (enero de 2026); población del <a href="https://www5.ine.gub.uy/documents/CENSO%202023/Poblaci%C3%B3n%20estimada,%20crecimiento%20intercensal%20y%20estructura%20por%20sexo%20y%20edad.pdf">INE, Censo 2023</a>; resultado 2023 según <a href="https://www.busqueda.com.uy/economia/intendencias-tuvieron-2023-su-mayor-deficit-presupuestal-conjunto-17-anos-canelones-explico-la-mitad-n5396439">Búsqueda</a>; funcionarios según <a href="https://www.carasycaretas.com.uy/politica/solo-tres-intendencias-se-sostienen-su-recaudacion-n54035">Caras y Caretas</a> (dato de 2021); auspicios de <a href="https://www.ancap.com.uy/2239/1/inversion-publicidad.html">ANCAP</a>. Ojo: los datos son de años distintos. Consultado el 16/12/2026.</p>'}
+panel.innerHTML=h+'</div>'+EA.cards(n)+'<p class="src">Tribunal de Cuentas: <a href="https://www.tcr.gub.uy/documentos/memoria_anual_2025.pdf">Memoria anual 2025</a> (consultada el 21/12/2026) y <a href="https://www.tcr.gub.uy/documentos/memoria_anual_2024.pdf">2024</a>. Fuentes: gasto, sueldos e inversión de la OPP según <a href="https://www.montevideo.com.uy/Noticias/Con-Artigas-en-podio--que-tanto-dinero-destinaron-intendencias-a-sueldos-e-inversiones--uc950384">Montevideo Portal</a> (enero de 2026); población del <a href="https://www5.ine.gub.uy/documents/CENSO%202023/Poblaci%C3%B3n%20estimada,%20crecimiento%20intercensal%20y%20estructura%20por%20sexo%20y%20edad.pdf">INE, Censo 2023</a>; resultado 2023 según <a href="https://www.busqueda.com.uy/economia/intendencias-tuvieron-2023-su-mayor-deficit-presupuestal-conjunto-17-anos-canelones-explico-la-mitad-n5396439">Búsqueda</a>; funcionarios según <a href="https://www.carasycaretas.com.uy/politica/solo-tres-intendencias-se-sostienen-su-recaudacion-n54035">Caras y Caretas</a> (dato de 2021); auspicios de <a href="https://www.ancap.com.uy/2239/1/inversion-publicidad.html">ANCAP</a>. Ojo: los datos son de años distintos. Consultado el 16/12/2026.</p>'}
 tab.innerHTML=names.map(n=>{const d=D[n],v=pc(d);return '<tr><td>'+n+'</td><td class="r">'+fmt(d.p)+'</td><td class="r">'+(d.g?(d.ga?'≈ ':'')+'$ '+fmt(d.g)+' mill.':'Sin dato')+'</td><td class="r">'+(v?'$ '+fmt(Math.round(v)):'Sin dato')+'</td></tr>'}).join('');
 paint();show('Canelones');
 {const cdep=document.getElementById('cdep'),cdir=document.getElementById('cdir'),ctab=document.getElementById('ctab'),L=EA.L;

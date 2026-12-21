@@ -40,6 +40,8 @@ CAMPOS_COMPRAS = [
     ("monto_uyu", "Suma en pesos uruguayos, sin impuestos"),
     ("monto_usd", "Suma en dólares, sin impuestos"),
     ("otros_montos", "Montos en otras monedas, como MONEDA:monto separados por ;"),
+    ("total_ficha_uyu", "Total en pesos publicado por ARCE. Suele incluir impuestos. Solo en compras leídas del buscador"),
+    ("total_ficha_usd", "Total en dólares publicado por ARCE, con el mismo criterio"),
     ("articulos", "Cantidad de artículos adjudicados a esa empresa"),
     ("ficha", "Enlace a la ficha oficial de la compra en ARCE"),
     ("guid", "Identificador del aviso de ARCE"),
@@ -167,6 +169,8 @@ def filas_compras(compras):
                 "compra_directa": c.get("directa"), "procedimiento": c.get("procedimiento"),
                 "titulo": c.get("titulo"), "empresa": a.get("empresa"), "fecha_adjudicacion": a.get("fecha"),
                 "monto_uyu": montos.get("UYU"), "monto_usd": montos.get("USD"), "otros_montos": otros,
+                "total_ficha_uyu": (a.get("monto_ficha") or {}).get("UYU"),
+                "total_ficha_usd": (a.get("monto_ficha") or {}).get("USD"),
                 "articulos": len(a.get("articulos") or []), "ficha": c.get("ficha"), "guid": c.get("guid"),
             }
 
@@ -191,11 +195,11 @@ def _cabecera(revisado, alcance, compras):
             "nota": NOTA, "cantidad": len(compras), "compras": compras}
 
 
-def _total(compras, moneda):
+def _total(compras, moneda, campo="montos_sin_impuestos"):
     t = 0
     for c in compras:
         for a in c.get("adjudicaciones") or []:
-            v = (a.get("montos_sin_impuestos") or {}).get(moneda)
+            v = (a.get(campo) or {}).get(moneda)
             if isinstance(v, (int, float)):
                 t += v
     return round(t, 2)
@@ -227,7 +231,7 @@ def exportar(carpeta_datos, carpeta_sitio, plantilla, revisado, deptos):
     for d in deptos:
         lista = [c for c in compras if c.get("departamento") == d]
         info = escribir("intendencias/" + slug(d), lista, "compras de %s (intendencia y junta)" % d)
-        info.update({"departamento": d, "monto_uyu": _total(lista, "UYU"),
+        info.update({"departamento": d, "monto_uyu": _total(lista, "UYU"), "total_ficha_uyu": _total(lista, "UYU", "monto_ficha"),
                      "compras_directas": sum(1 for c in lista if c.get("directa") is True),
                      "procedimiento_sin_confirmar": sum(1 for c in lista if c.get("directa") is None)})
         por_depto.append(info)
@@ -275,10 +279,10 @@ def _armar_pagina(salida, plantilla, ind):
     e = html.escape
     filas_d = []
     for d in ind["intendencias"]:
-        filas_d.append('<tr><td>%s</td><td class="n">%s</td><td class="n">%s</td><td class="n">%s</td><td class="n">%s</td>'
+        filas_d.append('<tr><td>%s</td><td class="n">%s</td><td class="n">%s</td><td class="n">%s</td><td class="n">%s</td><td class="n">%s</td>'
                        '<td><a href="%s">CSV</a> · <a href="%s">JSON</a></td></tr>' % (
                            e(d["departamento"]), _num(d["compras"]), _num(d["compras_directas"]), _num(d["procedimiento_sin_confirmar"]),
-                           _num(d["monto_uyu"]), e(d["csv"]), e(d["json"])))
+                           _num(d["monto_uyu"]), _num(d["total_ficha_uyu"]), e(d["csv"]), e(d["json"])))
     filas_m = []
     for m in ind["meses"]:
         filas_m.append('<tr><td>%s</td><td class="n">%s</td><td class="n">%s</td>'
