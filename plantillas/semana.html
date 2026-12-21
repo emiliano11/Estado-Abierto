@@ -94,7 +94,7 @@ function pintar(){
   const ad=c.adjudicaciones.map(a=>{
    const arts=(a.articulos||[]).slice(0,4).map(x=>`<li>${esc(x.descripcion||"Artículo sin descripción")}: ${esc(x.cantidad)} ${esc(x.unidad)}${x.precio_unitario!=null?` a ${esc(MON[x.moneda]||x.moneda)} ${Number(x.precio_unitario).toLocaleString("es-UY")} c/u`:""}</li>`).join("");
    const resto=a.n>4?`<li>y ${a.n-4} artículos más (ver ficha)</li>`:"";
-   return `<p style="margin:8px 0 0"><b>${esc(a.empresa||"Empresa: ver la ficha")}</b> · ${esc(c.origen==="buscador"?plata(a.monto_ficha)+" según ARCE":plata(a.montos_sin_impuestos))}</p>${arts?`<ul>${arts}${resto}</ul>`:""}`}).join("");
+   return `<p style="margin:8px 0 0"><b>${esc(a.empresa||"Empresa: ver la ficha")}</b> · ${esc(Object.keys(a.monto_ficha||{}).length?plata(a.monto_ficha)+" en total, según ARCE":plata(a.montos_sin_impuestos))}</p>${arts?`<ul>${arts}${resto}</ul>`:""}`}).join("");
   return `<article class="card"><h3>${esc(c.tipo_comprador)} de ${esc(c.departamento)}${c.directa===true?'<span class="pill">Compra directa</span>':""}</h3>
   <div class="meta">${esc(c.procedimiento||"Procedimiento sin confirmar: mirá la ficha")}${c.titulo?" · "+esc(c.titulo):""} · publicada el ${esc(fecha(c.publicada))}</div>${ad}
   <a href="${esc(c.ficha)}" rel="noopener">Ver la ficha oficial en ARCE</a></article>`}).join("");

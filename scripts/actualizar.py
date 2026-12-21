@@ -383,8 +383,9 @@ def main():
     por_guid = {c["guid"]: c for c in compras}
     for c in nuevas:
         por_guid[c["guid"]] = c
-    buscador.unir(por_guid, buscador.bajar_todas(bajar, departamento, procedimiento_de_ficha, compras, ahora,
+    buscador.unir(por_guid, buscador.bajar_todas(bajar, departamento, compras, ahora,
                                                  os.path.join(DATOS, "muestras")))
+    buscador.completar_fichas(bajar, list(por_guid.values()), HILOS)
     completar_procedimientos(list(por_guid.values()))
     # el archivo histórico guarda todo, sin el recorte de 120 días de la página
     api.actualizar_archivo(DATOS, list(por_guid.values()))

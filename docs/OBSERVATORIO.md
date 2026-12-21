@@ -31,5 +31,4 @@ Rama `observatorio-ciudadano`. La versión publicada no cambia hasta unirla a `m
 5. Mapa real: MapLibre con datos de OpenStreetMap. Evaluar FixMyStreet, el programa libre que usó Por Mi Barrio en Montevideo.
 
 ## Problemas abiertos
-- Canelones y Montevideo: `scripts/buscador.py` las lee del buscador de ARCE. Probado con páginas simuladas. Falta la primera corrida real, que guarda muestras en `datos/muestras/`.
-- Falta sacar de cada ficha la empresa y los artículos de esas compras.
+- Canelones y Montevideo: `scripts/buscador.py` las lee del buscador de ARCE. Lee la lista y la ficha de cada compra (empresas, artículos y precios). Si los artículos no suman el total oficial, muestra solo el total. Guarda una muestra en `datos/muestras/` cuando no entiende una página.

@@ -85,7 +85,8 @@ def es_persona(nombre):
 def para_publicar(compras):
     """Copia sin nombres de personas: quien vende como unipersonal figura como tal. La ficha oficial sigue enlazada."""
     return [dict(c, adjudicaciones=[
-        dict(a, empresa=UNIPERSONAL if es_persona(a.get("empresa")) else a.get("empresa"))
+        dict({k: v for k, v in a.items() if k != "empresas"}, empresa=", ".join(dict.fromkeys(
+            UNIPERSONAL if es_persona(n) else n or "" for n in a.get("empresas") or [a.get("empresa")])))
         for a in c.get("adjudicaciones") or []]) for c in compras]
 
 
