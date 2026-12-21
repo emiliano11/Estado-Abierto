@@ -236,7 +236,7 @@ def exportar(carpeta_datos, carpeta_sitio, plantilla, revisado, deptos):
         "meses": por_mes,
         "campos_compras_csv": dict(CAMPOS_COMPRAS),
         "campos_articulos_csv": dict(CAMPOS_ARTICULOS),
-        "contacto": "centralabsuy@gmail.com",
+        "contacto": "estadoabiertouy@gmail.com",
     }
     _guardar(os.path.join(salida, "index.json"), _json(indice))
     _armar_pagina(salida, plantilla, indice)
