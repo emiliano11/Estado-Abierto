@@ -1,6 +1,6 @@
 ﻿id_compra,publicada,departamento,tipo_comprador,comprador,compra_directa,procedimiento,titulo,empresa,fecha_adjudicacion,monto_uyu,monto_usd,otros_montos,articulos,ficha,guid
-1381168,2026-12-14,Salto,Intendencia,Intendencia de Salto,si,Compra directa,,RABABAT SAS,2026-12-07,,148000,,1,https://www.comprasestatales.gub.uy/consultas/detalle/id/1381168,adjudicacion-1381168
-1371781,2026-12-08,Salto,Intendencia,Intendencia de Salto,si,Compra directa,,ECOCIRCULAR SAS,2026-11-11,11114769.6,,,2,https://www.comprasestatales.gub.uy/consultas/detalle/id/1371781,adjudicacion-1371781
-1384346,2026-12-01,Salto,Intendencia,Intendencia de Salto,si,Compra directa,,JOSE CUJO S A,2026-11-25,9100000,,,1,https://www.comprasestatales.gub.uy/consultas/detalle/id/1384346,adjudicacion-1384346
-1366060,2026-12-01,Salto,Intendencia,Intendencia de Salto,si,Compra directa,,TAFAROL SOCIEDAD ANONIMA,2026-09-10,8714862.86,,,2,https://www.comprasestatales.gub.uy/consultas/detalle/id/1366060,adjudicacion-1366060
-1351334,2026-12-01,Salto,Intendencia,Intendencia de Salto,si,Compra directa,,CERROS NATURALES SA,2026-07-16,11232786,,,1,https://www.comprasestatales.gub.uy/consultas/detalle/id/1351334,adjudicacion-1351334
+1381168,2026-12-14,Salto,Intendencia,Intendencia de Salto,,,,RABABAT SAS,2026-12-07,,148000,,1,https://www.comprasestatales.gub.uy/consultas/detalle/id/1381168,adjudicacion-1381168
+1371781,2026-12-08,Salto,Intendencia,Intendencia de Salto,,,,ECOCIRCULAR SAS,2026-11-11,11114769.6,,,2,https://www.comprasestatales.gub.uy/consultas/detalle/id/1371781,adjudicacion-1371781
+1384346,2026-12-01,Salto,Intendencia,Intendencia de Salto,,,,JOSE CUJO S A,2026-11-25,9100000,,,1,https://www.comprasestatales.gub.uy/consultas/detalle/id/1384346,adjudicacion-1384346
+1366060,2026-12-01,Salto,Intendencia,Intendencia de Salto,,,,TAFAROL SOCIEDAD ANONIMA,2026-09-10,8714862.86,,,2,https://www.comprasestatales.gub.uy/consultas/detalle/id/1366060,adjudicacion-1366060
+1351334,2026-12-01,Salto,Intendencia,Intendencia de Salto,,,,CERROS NATURALES SA,2026-07-16,11232786,,,1,https://www.comprasestatales.gub.uy/consultas/detalle/id/1351334,adjudicacion-1351334

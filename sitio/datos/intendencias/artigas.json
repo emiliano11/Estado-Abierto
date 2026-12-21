@@ -23,11 +23,11 @@
    ],
    "comprador": "Intendencia de Artigas",
    "departamento": "Artigas",
-   "directa": true,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1361017",
    "guid": "adjudicacion-1361017",
    "id": "1361017",
-   "procedimiento": "Compra directa",
+   "procedimiento": "Licitación Abreviada 11/2026",
    "publicada": "2026-11-20",
    "tipo_comprador": "Intendencia",
    "titulo": ""

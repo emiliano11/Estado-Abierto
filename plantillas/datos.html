@@ -66,7 +66,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 40px;color:var(--mute);fo
  <h2>Por departamento</h2>
  <p>Intendencia y junta departamental juntas. El monto suma solo lo que está en pesos.</p>
  <div class="tw"><table>
-  <thead><tr><th>Departamento</th><th class="n">Compras</th><th class="n">Directas</th><th class="n">Pesos sin impuestos</th><th>Archivos</th></tr></thead>
+  <thead><tr><th>Departamento</th><th class="n">Compras</th><th class="n">Directas confirmadas</th><th class="n">Sin confirmar</th><th class="n">Pesos sin impuestos</th><th>Archivos</th></tr></thead>
   <tbody>
 __FILAS_DEPTOS__
   </tbody>
@@ -91,7 +91,7 @@ https://estadoabierto.uy/datos/meses/2026-12.json</pre>
 <pre>import json, urllib.request
 url = "https://estadoabierto.uy/datos/intendencias/canelones.json"
 datos = json.load(urllib.request.urlopen(url))
-directas = [c for c in datos["compras"] if c["directa"]]
+directas = [c for c in datos["compras"] if c["directa"] is True]
 print(len(directas), "compras directas de Canelones")</pre>
  <p>Columnas de los CSV de compras:</p>
  <ul class="campos">__CAMPOS__</ul>
