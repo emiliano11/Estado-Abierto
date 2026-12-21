@@ -1,2 +1,9 @@
 datos/avisos-nuevos.txt
 __pycache__/
+# Nunca subir claves ni contraseñas
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets*
