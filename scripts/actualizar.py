@@ -301,8 +301,11 @@ def armar_pagina(compras, revisado, avisos_activos):
         t = f.read()
     compras = api.para_publicar(compras)
     # versión corta para la página: 4 artículos por empresa y la cantidad total
-    cortas = [dict(c, adjudicaciones=[dict(a, articulos=a["articulos"][:4], n=len(a["articulos"]))
-                                      for a in c["adjudicaciones"]]) for c in compras]
+    usa = ("ficha", "departamento", "tipo_comprador", "publicada", "procedimiento", "directa", "titulo")
+    cortas = [dict({k: c.get(k) for k in usa}, adjudicaciones=[
+        dict({k: a[k] for k in ("empresa", "montos_sin_impuestos", "monto_ficha") if a.get(k)},
+             articulos=[{k: x[k] for k in ("descripcion", "cantidad", "unidad", "precio_unitario", "moneda")}
+                        for x in a["articulos"][:4]], n=len(a["articulos"])) for a in c["adjudicaciones"]]) for c in compras]
     os.makedirs(os.path.join(SITIO, "datos"), exist_ok=True)
     with open(os.path.join(SITIO, "datos", "semana.json"), "w", encoding="utf-8") as f:
         json.dump(cortas, f, ensure_ascii=False, separators=(",", ":"))

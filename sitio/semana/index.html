@@ -48,7 +48,7 @@ footer a{color:var(--acc)}
 <header class="in">
  <span class="tag">Se actualiza solo cada lunes</span>
  <h1>Compras nuevas de las intendencias</h1>
- <p class="lead">Lo que las intendencias y juntas departamentales compraron desde el 16/11/2026, según lo que publican en ARCE: qué, a qué empresa y por cuánto.</p>
+ <p class="lead">Lo que las intendencias y juntas departamentales compraron, publicado desde el 16/11/2026, según lo que publican en ARCE: qué, a qué empresa y por cuánto.</p>
  <p class="rev">Datos revisados el 21/12/2026.</p>
 </header>
 <main class="in">
@@ -57,7 +57,8 @@ footer a{color:var(--acc)}
  <div class="fil">
   <label>Buscar <input type="search" id="q" placeholder="Ej.: publicidad, cemento" style="font:inherit;min-height:44px;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:inherit;max-width:100%"></label>
   <label>Departamento <select id="dep"><option value="">Todos</option></select></label>
-  <label><input type="checkbox" id="dir"> Solo compras directas confirmadas</label>
+  <label>Ordenar <select id="ord"><option value="f">Más recientes</option><option value="m">Mayor monto en pesos</option><option value="u">Mayor monto en dólares</option></select></label>
+  <label><input type="checkbox" id="dir"> Solo compras directas o por excepción</label>
  </div>
  <div id="lista" aria-live="polite"><p class="meta">Cargando compras…</p></div>
  <button class="mas" id="mas" hidden>Ver más</button>
@@ -76,16 +77,18 @@ const dep=document.getElementById("dep"),dir=document.getElementById("dir"),list
 [...new Set(C.map(c=>c.departamento))].sort((a,b)=>a.localeCompare(b,"es")).forEach(d=>{const o=document.createElement("option");o.value=o.textContent=d;dep.appendChild(o)});
 let cuantos=30;
 const fold=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
-const q=document.getElementById("q");
+const q=document.getElementById("q"),ord=document.getElementById("ord");
+const monto=(c,m)=>c.adjudicaciones.reduce((s,a)=>s+((a.montos_sin_impuestos||{})[m]||(a.monto_ficha||{})[m]||0),0);
 C.forEach(c=>c.b=fold([c.titulo,c.procedimiento,...c.adjudicaciones.flatMap(a=>[a.empresa,...a.articulos.map(x=>x.descripcion)])].join(" ")));
 function pintar(){
  const f=C.filter(c=>(!dep.value||c.departamento===dep.value)&&(!dir.checked||c.directa===true)&&(!q.value||c.b.includes(fold(q.value.trim()))));
+ if(ord.value!=="f"){const m=ord.value==="m"?"UYU":"USD";f.sort((a,b)=>monto(b,m)-monto(a,m))}
  const suma=k0=>{const t={};f.forEach(c=>c.adjudicaciones.forEach(a=>Object.entries(a[k0]||{}).forEach(([k,v])=>t[k]=(t[k]||0)+v)));return t};
  const tot=suma("montos_sin_impuestos"),tf=suma("monto_ficha");
  const nd=f.filter(c=>c.directa===true).length,nc=f.filter(c=>c.directa==null).length;
  document.getElementById("res").innerHTML=
   `<div><b>${f.length}</b><span>compras publicadas</span></div>`+
-  `<div><b>${nd}</b><span>compras directas confirmadas${nc?`; ${nc} sin confirmar`:""}</span></div>`+
+  `<div><b>${nd}</b><span>compras directas o por excepción${nc?`; ${nc} sin confirmar`:""}</span></div>`+
   `<div><b>${new Set(f.map(c=>c.departamento)).size}</b><span>departamentos</span></div>`+
   `<div><b style="font-size:17px">${esc(plata(tot))}</b><span>en total, sin impuestos</span></div>`+
   (Object.keys(tf).length?`<div><b style="font-size:17px">${esc(plata(tf))}</b><span>en otras compras, según el total de ARCE, que suele incluir impuestos</span></div>`:"");
@@ -100,7 +103,7 @@ function pintar(){
   <a href="${esc(c.ficha)}" rel="noopener">Ver la ficha oficial en ARCE</a></article>`}).join("");
  mas.hidden=f.length<=cuantos;
 }
-dep.onchange=dir.onchange=q.oninput=()=>{cuantos=30;pintar()};
+dep.onchange=dir.onchange=ord.onchange=q.oninput=()=>{cuantos=30;pintar()};
 mas.onclick=()=>{cuantos+=30;pintar()};
 pintar();
 })();

@@ -71,7 +71,7 @@ def slug(texto):
 # ---------- privacidad ----------
 UNIPERSONAL = "Proveedor unipersonal"
 _EMPRESA = re.compile(r"\b(S\.? ?A\.? ?S?|S\.? ?R\.? ?L\.?|S\.? ?C\.?|S\.? ?G\.?|LTDA|LIMITADA|SOCIEDAD|COOP\w*|"
-                      r"CIA|COMPA\w+|ASOC\w*|FUNDACION|INC|CONSORCIO|HNOS|HERMANOS|SUCESION|INSTITUTO|CENTRO|"
+                      r"CIA|COMPA\w+|ASOC\w*|FUNDACION|INC|CONSORCIO|HNOS|HERMANOS|SUCESION|INSTITUTO|CENTRO|DIRECCION|FACULTAD|"
                       r"IGLESIA|BANCO|ADMINISTRACION|UNIVERSIDAD|CLUB|INTENDENCIA|MINISTERIO|UTE|OSE|ANTEL|ANCAP|Y OTROS|"
                       r"GROUP|GRUPO|URUGUAY|SERVICIOS|INGENIERIA|COMERCIAL)\b")
 
@@ -97,7 +97,7 @@ def _guardar(ruta, texto):
 
 
 def _json(obj):
-    return json.dumps(obj, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
+    return json.dumps(obj, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n"
 
 
 # ---------- archivo histórico ----------
@@ -120,7 +120,7 @@ def actualizar_archivo(carpeta_datos, compras):
         for c in lista:
             actual[c["guid"]] = c
         orden = sorted(actual.values(), key=lambda c: (c.get("publicada") or "", c.get("id") or ""), reverse=True)
-        _guardar(ruta, _json(orden))
+        _guardar(ruta, json.dumps(orden, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
 
 
 def leer_archivo(carpeta_datos):
