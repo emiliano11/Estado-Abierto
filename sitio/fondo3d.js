@@ -26,6 +26,9 @@
     if (window.THREE) return listo();
     var s = document.createElement("script");
     s.src = THREE_URL;
+    // Huella del archivo: si alguien cambia Three.js en el CDN, el navegador no lo ejecuta
+    s.integrity = "sha512-dLxUelApnYxpLt6K2iomGngnHO83iUvZytA3YjDUCjT0HDOHKXnVYdf3hU4JjM8uEhxf9nD1/ey98U3t2vZ0qQ==";
+    s.crossOrigin = "anonymous";
     s.async = true;
     s.onload = listo;
     document.head.appendChild(s);
