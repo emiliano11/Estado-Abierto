@@ -161,7 +161,7 @@
     var matRopa = new THREE.MeshStandardMaterial({ color: 0xc8371e, roughness: 0.6 });
     var matPantalon = new THREE.MeshStandardMaterial({ color: 0x2b2724, roughness: 0.8 });
     var matPiel = new THREE.MeshStandardMaterial({ color: 0xd9a27a, roughness: 0.7 });
-    var E = 0.42; // escala de la persona
+    var E = 1.26; // escala de la persona (3 veces el tamaño anterior)
     function pieza(geo, mat, x, y, z) { var m = new THREE.Mesh(geo, mat); m.position.set(x * E, y * E, z * E); return m; }
     var torso = pieza(new THREE.BoxGeometry(0.5 * E, 0.62 * E, 0.3 * E), matRopa, 0, 1.12, 0);
     var cabeza = pieza(new THREE.SphereGeometry(0.2 * E, 16, 12), matPiel, 0, 1.62, 0);
@@ -231,25 +231,43 @@
       render.setSize(w, h, false);
       camara.aspect = w / h;
       camara.updateProjectionMatrix();
+      if (typeof encuadrar === "function" && esquinas) encuadrar();
     }
-    medir();
     if (window.ResizeObserver) new ResizeObserver(medir).observe(caja); else window.addEventListener("resize", medir);
 
-    // Cámara que sigue a la persona desde arriba y atrás (el norte queda al fondo)
-    var mira = new THREE.Vector3(pos.x, 0, pos.z);
-    function distancia() { return camara.aspect < 1 ? 1.45 : 1; }
-    function ubicarCamara(salto) {
-      var k = salto || menosMovimiento ? 1 : 0.08;
-      mira.x += (persona.position.x - mira.x) * k;
-      mira.z += (persona.position.z - mira.z) * k;
-      var f = distancia();
-      camara.position.set(mira.x, 6.2 * f, mira.z + 6.8 * f);
-      camara.lookAt(mira.x, 0.3, mira.z - 0.6);
+    // Cámara fija que muestra siempre el país entero (el norte queda al fondo).
+    // Se aleja lo justo para que entre todo, también en pantallas angostas.
+    var minX = 1e9, maxX = -1e9, minZ = 1e9, maxZ = -1e9;
+    DEPTOS.forEach(function (d) {
+      for (var i = 0; i < d.s.length; i += 2) {
+        var w = aMundo(d.s[i], d.s[i + 1]);
+        if (w.x < minX) minX = w.x; if (w.x > maxX) maxX = w.x;
+        if (w.z < minZ) minZ = w.z; if (w.z > maxZ) maxZ = w.z;
+      }
+    });
+    var cxm = (minX + maxX) / 2, czm = (minZ + maxZ) / 2;
+    var esquinas = [];
+    [minX, maxX].forEach(function (x) { [minZ, maxZ].forEach(function (z) { esquinas.push(new THREE.Vector3(x, 0, z), new THREE.Vector3(x, ALTO + 2.4, z)); }); });
+    [minZ, maxZ].forEach(function (z) { esquinas.push(new THREE.Vector3(cxm, ALTO + 2.4, z)); });
+    var vtmp = new THREE.Vector3();
+    function ponerCamara(f) {
+      camara.position.set(cxm, 15 * f, czm + 13 * f);
+      camara.lookAt(cxm, 0, czm + 0.4);
+      camara.updateMatrixWorld();
     }
-    ubicarCamara(true);
+    function encuadrar() {
+      var f = 0.5;
+      for (var n = 0; n < 80; n++, f += 0.04) {
+        ponerCamara(f);
+        var entra = esquinas.every(function (p) { vtmp.copy(p).project(camara); return Math.abs(vtmp.x) < 0.95 && Math.abs(vtmp.y) < 0.93; });
+        if (entra) break;
+      }
+    }
+    function ubicarCamara() {}
+    medir();
 
     // Moverse
-    var VEL = 2.6;
+    var VEL = 3.6;
     function intentarPaso(dx, dz) {
       var nx = persona.position.x + dx, nz = persona.position.z + dz;
       var m = aMapa(nx, nz), d = deptoEn(m.x, m.y);
@@ -290,7 +308,7 @@
       var w = aMundo(d.c[0], d.c[1]);
       persona.position.x = w.x; persona.position.z = w.z; destino = null;
       pisar(d); mostrar(d);
-      ubicarCamara(true); despertar();
+      despertar();
     });
 
     // Bucle: corre solo cuando el mapa se ve y la pestaña está abierta
@@ -326,7 +344,7 @@
       persona.position.y = altoPersona + (camina && !menosMovimiento ? Math.abs(Math.sin(paso)) * 0.02 : 0);
       ubicarCamara(false);
       render.render(escena, camara);
-      var quieto = !camina && !destino && Math.abs(mira.x - persona.position.x) < 0.002 && Math.abs(mira.z - persona.position.z) < 0.002;
+      var quieto = !camina && !destino;
       if (visible && !document.hidden && !(quieto && Math.abs(paso) < 0.001)) requestAnimationFrame(cuadro);
       else corriendo = false;
     }
