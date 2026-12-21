@@ -29,6 +29,24 @@ a.card:hover,a.card:focus-visible{border-color:var(--acc)}
 .card span{color:var(--acc);font-weight:700}
 .note{border-left:4px solid var(--acc);background:var(--panel);padding:14px 18px;border-radius:0 10px 10px 0;margin:10px 0 34px}
 .note p{margin:0}
+.recorrer{margin:30px 0 8px}
+.recorrer h2{margin:0 0 6px;font-size:clamp(24px,4vw,32px)}
+.recorrer>p{margin:0 0 14px;color:var(--mute)}
+.rec-escena{position:relative;height:clamp(320px,58vh,540px);border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel)}
+.rec-escena canvas{display:block;width:100%;height:100%;cursor:pointer;touch-action:pan-y}
+.rec-escena canvas:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+.rec-chip{position:absolute;top:12px;left:12px;background:#b8321b;color:#fff;font-weight:700;padding:6px 12px;border-radius:999px;font-size:15px;pointer-events:none}
+.rec-chip:empty{display:none}
+.rec-elegir{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0}
+.rec-elegir select{font:inherit;font-size:16px;min-height:44px;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+.rec-datos{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.rec-datos h3{margin:0 0 8px;font-size:26px}
+.rec-fila{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.rec-fila small{display:block;color:var(--mute);font-size:13px}
+.rec-fila b{text-align:end;font-variant-numeric:tabular-nums}
+.rec-nd{color:var(--mute);font-weight:400}
+.rec-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin:14px 0 0}
+.rec-links a{color:var(--acc);font-weight:700}
 footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);font-size:15px}
 footer a,.note a{color:var(--acc)}
 </style>
@@ -40,6 +58,13 @@ footer a,.note a{color:var(--acc)}
  <p class="lead">Datos públicos del Estado uruguayo, explicados en palabras simples y con la fuente al lado de cada cifra.</p>
 </header>
 <main class="in">
+ <section class="recorrer" aria-labelledby="rec-t">
+  <h2 id="rec-t">Recorré Uruguay</h2>
+  <p id="rec-ayuda">Tocá el mapa para caminar hasta ahí, o hacé clic en el mapa y usá las flechas. Abajo ves los datos del departamento que estás pisando.</p>
+  <div class="rec-escena" id="rec-escena"><div class="rec-chip" id="rec-chip" aria-hidden="true"></div></div>
+  <label class="rec-elegir">O elegí un departamento: <select id="rec-sel"></select></label>
+  <div class="rec-datos" id="rec-datos" aria-live="polite"></div>
+ </section>
  <div class="cards">
   <a class="card" href="/gasto/">
    <h2>En qué gasta el Estado uruguayo</h2>
@@ -69,6 +94,6 @@ footer a,.note a{color:var(--acc)}
 <footer class="in">
  Estado Abierto es un proyecto independiente de Centra Labs, de código abierto. Redes: @estadoabiertouy.
 </footer>
-<script src="/fondo3d.js" data-intensidad="fuerte" defer></script>
+<script src="/recorrer.js" defer></script>
 </body>
 </html>
