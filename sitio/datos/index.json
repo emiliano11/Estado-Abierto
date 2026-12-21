@@ -37,7 +37,7 @@
   "total_ficha_uyu": "Total en pesos publicado por ARCE. Suele incluir impuestos. Solo en compras leídas del buscador"
  },
  "contacto": "estadoabiertouy@gmail.com",
- "desde": "2026-11-17",
+ "desde": "2026-11-16",
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
  "hasta": "2026-12-21",
  "intendencias": [
@@ -52,14 +52,14 @@
    "total_ficha_uyu": 0
   },
   {
-   "compras": 0,
-   "compras_directas": 0,
+   "compras": 166,
+   "compras_directas": 158,
    "csv": "/datos/intendencias/canelones.csv",
    "departamento": "Canelones",
    "json": "/datos/intendencias/canelones.json",
-   "monto_uyu": 0,
+   "monto_uyu": 684476651.01,
    "procedimiento_sin_confirmar": 0,
-   "total_ficha_uyu": 0
+   "total_ficha_uyu": 1848513.59
   },
   {
    "compras": 0,
@@ -72,12 +72,12 @@
    "total_ficha_uyu": 0
   },
   {
-   "compras": 42,
-   "compras_directas": 26,
+   "compras": 46,
+   "compras_directas": 29,
    "csv": "/datos/intendencias/colonia.csv",
    "departamento": "Colonia",
    "json": "/datos/intendencias/colonia.json",
-   "monto_uyu": 44026733.01,
+   "monto_uyu": 55779018.92,
    "procedimiento_sin_confirmar": 0,
    "total_ficha_uyu": 0
   },
@@ -132,22 +132,22 @@
    "total_ficha_uyu": 0
   },
   {
-   "compras": 28,
-   "compras_directas": 26,
+   "compras": 2316,
+   "compras_directas": 2262,
    "csv": "/datos/intendencias/montevideo.csv",
    "departamento": "Montevideo",
    "json": "/datos/intendencias/montevideo.json",
-   "monto_uyu": 48271250.51,
+   "monto_uyu": 492285239.68,
    "procedimiento_sin_confirmar": 0,
-   "total_ficha_uyu": 0
+   "total_ficha_uyu": 4113920.13
   },
   {
-   "compras": 47,
-   "compras_directas": 31,
+   "compras": 48,
+   "compras_directas": 32,
    "csv": "/datos/intendencias/paysandu.csv",
    "departamento": "Paysandú",
    "json": "/datos/intendencias/paysandu.json",
-   "monto_uyu": 32296852.89,
+   "monto_uyu": 32461452.89,
    "procedimiento_sin_confirmar": 0,
    "total_ficha_uyu": 0
   },
@@ -202,7 +202,7 @@
    "total_ficha_uyu": 0
   },
   {
-   "compras": 0,
+   "compras": 1,
    "compras_directas": 0,
    "csv": "/datos/intendencias/soriano.csv",
    "departamento": "Soriano",
@@ -222,12 +222,12 @@
    "total_ficha_uyu": 0
   },
   {
-   "compras": 29,
-   "compras_directas": 20,
+   "compras": 33,
+   "compras_directas": 23,
    "csv": "/datos/intendencias/treinta-y-tres.csv",
    "departamento": "Treinta y Tres",
    "json": "/datos/intendencias/treinta-y-tres.json",
-   "monto_uyu": 8859819.18,
+   "monto_uyu": 32608018.75,
    "procedimiento_sin_confirmar": 0,
    "total_ficha_uyu": 0
   }
@@ -235,25 +235,25 @@
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
  "meses": [
   {
-   "compras": 118,
+   "compras": 1609,
    "csv": "/datos/meses/2026-12.csv",
    "json": "/datos/meses/2026-12.json",
    "mes": "2026-12",
-   "monto_uyu": 298756117.7
+   "monto_uyu": 641792227.06
   },
   {
-   "compras": 66,
+   "compras": 1039,
    "csv": "/datos/meses/2026-11.csv",
    "json": "/datos/meses/2026-11.json",
    "mes": "2026-11",
-   "monto_uyu": 74600458.69
+   "monto_uyu": 895720074.99
   }
  ],
  "nombre": "Estado Abierto: compras de las intendencias y juntas departamentales de Uruguay",
  "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",
  "revisado": "21/12/2026",
  "todas": {
-  "compras": 184,
+  "compras": 2648,
   "csv": "/datos/compras.csv",
   "json": "/datos/compras.json"
  },

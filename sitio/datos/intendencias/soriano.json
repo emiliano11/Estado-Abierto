@@ -1,7 +1,40 @@
 {
  "alcance": "compras de Soriano (intendencia y junta)",
- "cantidad": 0,
- "compras": [],
+ "cantidad": 1,
+ "compras": [
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1.0,
+       "descripcion": "MINIBUS DIESEL",
+       "moneda": "USD",
+       "precio_unitario": 53900.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "AUTOLIDER URUGUAY S A",
+     "fecha": "",
+     "montos_sin_impuestos": {
+      "USD": 53900.0
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Soriano",
+   "departamento": "Soriano",
+   "detalle": "completa",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1376712",
+   "guid": "buscador-1376712",
+   "id": "1376712",
+   "origen": "buscador",
+   "procedimiento": "Licitación Abreviada 1/2026",
+   "publicada": "2026-11-17",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": "compra de minibus para la Junta Departamental de Soriano"
+  }
+ ],
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
  "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",

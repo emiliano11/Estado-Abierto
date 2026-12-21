@@ -1,6 +1,6 @@
 {
  "alcance": "compras de Colonia (intendencia y junta)",
- "cantidad": 42,
+ "cantidad": 46,
  "compras": [
   {
    "adjudicaciones": [
@@ -570,7 +570,7 @@
    "procedimiento": "Licitación Abreviada 25/2026",
    "publicada": "2026-12-10",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Adquisición de 1(un) Camión Recolector de Residuos"
   },
   {
    "adjudicaciones": [
@@ -607,7 +607,7 @@
    "procedimiento": "Compra Directa 878945/2026",
    "publicada": "2026-12-09",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ADQUISICION DE TRACTOR Y ROTATIVA"
   },
   {
    "adjudicaciones": [
@@ -651,7 +651,7 @@
    "procedimiento": "Compra Directa 97090/2026",
    "publicada": "2026-12-08",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ADQUISICIÓN DE MARCOS CON ANCLAJES PARA LOSAS"
   },
   {
    "adjudicaciones": [
@@ -800,7 +800,7 @@
    "procedimiento": "Compra Directa 99452/2026",
    "publicada": "2026-12-08",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "COMPRA DE MATERIALES DE AUDIO Y SONIDO"
   },
   {
    "adjudicaciones": [
@@ -893,7 +893,7 @@
    "procedimiento": "Concurso de Precios 100681/2026",
    "publicada": "2026-12-08",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ADQUISICION DE 2400 CANASTAS DE COMESTIBLES PARA LA DIRECCION DE ACCION SOCIAL"
   },
   {
    "adjudicaciones": [
@@ -923,7 +923,7 @@
    "procedimiento": "Compra Directa 878937/2026",
    "publicada": "2026-12-07",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ADQUISICION DE (1) TRAILERS DOBLE EJE"
   },
   {
    "adjudicaciones": [
@@ -960,7 +960,7 @@
    "procedimiento": "Compra Directa 878933/2026",
    "publicada": "2026-12-07",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ADQUISICION DE BARREDORA HIDR. CON CAJON RECOLECTOR Y KIT CEPILLO LATERAL"
   },
   {
    "adjudicaciones": [
@@ -997,7 +997,7 @@
    "procedimiento": "Compra Directa 11499/2026",
    "publicada": "2026-12-07",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ADQUISICION ESTACIONES DE MONITOREO AMBIENTAL Y SEGUIMIENTO TECNICO"
   },
   {
    "adjudicaciones": [
@@ -1034,7 +1034,7 @@
    "procedimiento": "Compra Directa 97103/2026",
    "publicada": "2026-12-04",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ADQUISICION DE PLACAS DE HORMIGON"
   },
   {
    "adjudicaciones": [
@@ -1064,7 +1064,7 @@
    "procedimiento": "Compra Directa 83106/2026",
    "publicada": "2026-12-04",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ADQUISICION DE AIRES ACONDICIONADOS"
   },
   {
    "adjudicaciones": [
@@ -1094,7 +1094,7 @@
    "procedimiento": "Licitación Abreviada 32/2026",
    "publicada": "2026-12-04",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Construcción de Carpeta Asfáltica en Camino de Los Colonos en su acceso a Nueva Helvecia"
   },
   {
    "adjudicaciones": [
@@ -1194,7 +1194,7 @@
    "procedimiento": "Compra Directa 99626/2026",
    "publicada": "2026-12-03",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ADQUISICIÓN DE CABLE ACOMETIDAS VARIAS"
   },
   {
    "adjudicaciones": [
@@ -1224,7 +1224,7 @@
    "procedimiento": "Compra Directa 14071/2026",
    "publicada": "2026-12-02",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Compra y mantenimiento de aplicación de totem"
   },
   {
    "adjudicaciones": [
@@ -1254,7 +1254,7 @@
    "procedimiento": "Concurso de Precios 98923/2026",
    "publicada": "2026-12-02",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ARRENDAMIENTO DE 1 (UNA) PALA CARGADORA PARA TRABAJOS EN EL VERTEDERO ¿EL REDUCTO¿"
   },
   {
    "adjudicaciones": [
@@ -1284,7 +1284,7 @@
    "procedimiento": "Concurso de Precios 98910/2026",
    "publicada": "2026-12-02",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ARRENDAMIENTO DE 1 (UNA) RETROEXCAVADORA PARA TRABAJOS DE LIMPIEZA EN EL MUNICIPIO DE FLORENCIO SANCHEZ"
   },
   {
    "adjudicaciones": [
@@ -1314,7 +1314,7 @@
    "procedimiento": "Concurso de Precios 100509/2026",
    "publicada": "2026-12-02",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Arrendamiento de RETROEXCAVADORA para el Municipio de Nva. Helvecia"
   },
   {
    "adjudicaciones": [
@@ -1344,7 +1344,7 @@
    "procedimiento": "Compra Directa 97934/2026",
    "publicada": "2026-12-01",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "REPARACIONES VARIAS DE BULLDOZER 18"
   },
   {
    "adjudicaciones": [
@@ -1374,7 +1374,7 @@
    "procedimiento": "Compra Directa 872318/2026",
    "publicada": "2026-12-01",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "WATERBOY PLUS TABERA MULTICHORRO + LUCES"
   },
   {
    "adjudicaciones": [
@@ -1411,7 +1411,7 @@
    "procedimiento": "Compra Directa 98356/2026",
    "publicada": "2026-11-30",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ADQUISICION DE PAPEL ROLON Y TOALLAS DE PAPEL"
   },
   {
    "adjudicaciones": [
@@ -1448,7 +1448,7 @@
    "procedimiento": "Compra Directa 101273/2026",
    "publicada": "2026-11-30",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "CONTRATACION CAMION FLETERO, LOCALIDADES OMBUES, MIGUELETE"
   },
   {
    "adjudicaciones": [
@@ -1478,7 +1478,7 @@
    "procedimiento": "Compra Directa 97101/2026",
    "publicada": "2026-11-27",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "TRABAJOS EN ACCESO NORTE, CARMELO"
   },
   {
    "adjudicaciones": [
@@ -1508,7 +1508,7 @@
    "procedimiento": "Compra Directa 877702/2026",
    "publicada": "2026-11-27",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "AMPLIFICACION, ILUMINACION, PANTALLAS"
   },
   {
    "adjudicaciones": [
@@ -1538,7 +1538,7 @@
    "procedimiento": "Concurso de Precios 98889/2026",
    "publicada": "2026-11-26",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ARRENDAMIENTO DE RETROEXCAVADORA DE BANDA, VERTEDERO REDUCTO"
   },
   {
    "adjudicaciones": [
@@ -1575,7 +1575,7 @@
    "procedimiento": "Compra Directa 97108/2026",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ADQUISICION DE PIEDRA TRITURADA"
   },
   {
    "adjudicaciones": [
@@ -1605,7 +1605,7 @@
    "procedimiento": "Licitación Abreviada 34/2026",
    "publicada": "2026-11-23",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Adquisición de Caños Plásticos en P.E.A.D. Corrugados para Rosario"
   },
   {
    "adjudicaciones": [
@@ -1635,7 +1635,7 @@
    "procedimiento": "Compra Directa 96694/2026",
    "publicada": "2026-11-20",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ADQUISICIÓN DE LUMINARIAS LED"
   },
   {
    "adjudicaciones": [
@@ -1672,7 +1672,7 @@
    "procedimiento": "Concurso de Precios 97990/2026",
    "publicada": "2026-11-20",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ADQUISICION DE NEUMATICOS"
   },
   {
    "adjudicaciones": [
@@ -1702,7 +1702,7 @@
    "procedimiento": "Concurso de Precios 95445/2026",
    "publicada": "2026-11-20",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ARRENDAMIENTO DE RETROEXCAVADORA PARA TRABAJOS EN EL MUNICIPIO DE CONCHILLAS"
   },
   {
    "adjudicaciones": [
@@ -1732,7 +1732,7 @@
    "procedimiento": "Compra Directa 100508/2026",
    "publicada": "2026-11-19",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "SERVICIO DE ESTACIÓN DE TRANSFERENCIA UBICADA EN MINUANO"
   },
   {
    "adjudicaciones": [
@@ -1762,7 +1762,7 @@
    "procedimiento": "Compra Directa 875096/2026",
    "publicada": "2026-11-18",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ILUMINACIÓN, ACONDICIONAMIENTO ACÚSTICO, CAPACITACIÓN PARA FONDO DE INFRAESTRUCTURAS CULTURALES"
   },
   {
    "adjudicaciones": [
@@ -1792,7 +1792,7 @@
    "procedimiento": "Compra Directa 98590/2026",
    "publicada": "2026-11-17",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ADQUISICIÓN DELINEADORES REBATIBLES"
   },
   {
    "adjudicaciones": [
@@ -1822,7 +1822,142 @@
    "procedimiento": "Licitación Abreviada 33/2026",
    "publicada": "2026-11-17",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Bacheo con mezcla asfáltica en caliente en Camino Los Colonos"
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 50.0,
+       "descripcion": "COLUMNA DE HORMIGON DE BASE OCTOGONAL PARA ALUMBRADO PUBLICO",
+       "moneda": "UYU",
+       "precio_unitario": 9100.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "TANDIS S A",
+     "fecha": "",
+     "montos_sin_impuestos": {
+      "UYU": 455000.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Colonia",
+   "departamento": "Colonia",
+   "detalle": "completa",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386956",
+   "guid": "buscador-1386956",
+   "id": "1386956",
+   "origen": "buscador",
+   "procedimiento": "Compra Directa 96696/2026",
+   "publicada": "2026-11-16",
+   "tipo_comprador": "Intendencia",
+   "titulo": "Adquisición de Columnas de hormigon"
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 3.0,
+       "descripcion": "MONITOREO DE ALARMAS",
+       "moneda": "UYU",
+       "precio_unitario": 62527.8689,
+       "unidad": "MENSUAL"
+      }
+     ],
+     "empresa": "FENIX SEGURIDAD URUGUAY S.R.L.",
+     "fecha": "",
+     "montos_sin_impuestos": {
+      "UYU": 187583.61
+     }
+    }
+   ],
+   "comprador": "Intendencia de Colonia",
+   "departamento": "Colonia",
+   "detalle": "completa",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386643",
+   "guid": "buscador-1386643",
+   "id": "1386643",
+   "origen": "buscador",
+   "procedimiento": "Compra Directa 99560/2026",
+   "publicada": "2026-11-16",
+   "tipo_comprador": "Intendencia",
+   "titulo": "SERVICIO DE MONITEREO DE ALARMAS OFICINAS VARIAS"
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1.0,
+       "descripcion": "POSTE METALICO",
+       "moneda": "USD",
+       "precio_unitario": 5081.9672,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "Proveedor unipersonal",
+     "fecha": "",
+     "montos_sin_impuestos": {
+      "USD": 5081.97
+     }
+    }
+   ],
+   "comprador": "Intendencia de Colonia",
+   "departamento": "Colonia",
+   "detalle": "completa",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386569",
+   "guid": "buscador-1386569",
+   "id": "1386569",
+   "origen": "buscador",
+   "procedimiento": "Compra Directa 99381/2026",
+   "publicada": "2026-11-16",
+   "tipo_comprador": "Intendencia",
+   "titulo": "FABRICACION DE 40 POSTES DE CAÑO REDONDO"
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1.0,
+       "descripcion": "EJECUCION DE OBRA DE INFRAESTRUCTURA",
+       "moneda": "UYU",
+       "precio_unitario": 9838212.2951,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 1.0,
+       "descripcion": "EJECUCION DE OBRA DE INFRAESTRUCTURA",
+       "moneda": "UYU",
+       "precio_unitario": 1271490.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "EBAFOX SOCIEDAD ANONIMA",
+     "fecha": "",
+     "montos_sin_impuestos": {
+      "UYU": 11109702.3
+     }
+    }
+   ],
+   "comprador": "Intendencia de Colonia",
+   "departamento": "Colonia",
+   "detalle": "completa",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1365361",
+   "guid": "buscador-1365361",
+   "id": "1365361",
+   "origen": "buscador",
+   "procedimiento": "Licitación Abreviada 31/2026",
+   "publicada": "2026-11-16",
+   "tipo_comprador": "Intendencia",
+   "titulo": "Acondicionamiento Espacio Dionisio Díaz y Baños Públicos de Colonia"
   }
  ],
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
