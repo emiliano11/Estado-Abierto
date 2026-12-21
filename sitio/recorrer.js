@@ -136,9 +136,8 @@
     agua.rotation.x = -Math.PI / 2; agua.position.y = -0.02;
     escena.add(agua);
 
-    // Bandera uruguaya dibujada en un lienzo: 9 franjas blancas y azules y el Sol de Mayo
-    // (versión simplificada, sin rostro) en el cuadro de arriba a la izquierda.
-    // Cubre todo el país de una vez: cada departamento muestra su parte de la bandera.
+    // Fondo del mapa: el Sol de Mayo de la bandera uruguaya, grande, sobre todo el país.
+    // Cada departamento muestra su parte del sol.
     var minX = 1e9, maxX = -1e9, minZ = 1e9, maxZ = -1e9;
     DEPTOS.forEach(function (d) {
       for (var i = 0; i < d.s.length; i += 2) {
@@ -147,28 +146,74 @@
         if (w.z < minZ) minZ = w.z; if (w.z > maxZ) maxZ = w.z;
       }
     });
-    var AZUL = "#0038a8";
+    // Sol de Mayo como en la bandera: 16 rayos que alternan rectos y ondulados, y la cara.
+    // g: contexto 2D; (cx, cy): centro; R: largo de los rayos.
+    function dibujarSol(g, cx, cy, R) {
+      var r = R * 0.4, ORO = "#fcd116", CAFE = "#7b3f00";
+      g.save();
+      g.translate(cx, cy);
+      g.lineJoin = "round"; g.lineCap = "round";
+      g.lineWidth = Math.max(2, R * 0.008);
+      g.fillStyle = ORO; g.strokeStyle = CAFE;
+      for (var n = 0; n < 16; n++) {
+        var a = n / 16 * Math.PI * 2 - Math.PI / 2;
+        var ux = Math.cos(a), uy = Math.sin(a), vx = -uy, vy = ux;
+        g.beginPath();
+        if (n % 2 === 0) {
+          // Rayo recto
+          var ab = Math.PI / 16 * 0.62;
+          g.moveTo(Math.cos(a - ab) * r * 0.96, Math.sin(a - ab) * r * 0.96);
+          g.lineTo(ux * R, uy * R);
+          g.lineTo(Math.cos(a + ab) * r * 0.96, Math.sin(a + ab) * r * 0.96);
+        } else {
+          // Rayo ondulado (flamígero)
+          var L = R * 0.9, base = r * 0.17, izq = [], der = [];
+          for (var k = 0; k <= 24; k++) {
+            var t = k / 24, rho = r * 0.94 + t * (L - r * 0.94);
+            var off = Math.sin(t * Math.PI * 3) * base * 0.7 * (1 - t * 0.6);
+            var hw = base * (1 - t) + 0.5;
+            izq.push([ux * rho + vx * (off - hw), uy * rho + vy * (off - hw)]);
+            der.push([ux * rho + vx * (off + hw), uy * rho + vy * (off + hw)]);
+          }
+          g.moveTo(izq[0][0], izq[0][1]);
+          for (var p = 1; p < izq.length; p++) g.lineTo(izq[p][0], izq[p][1]);
+          for (var q = der.length - 1; q >= 0; q--) g.lineTo(der[q][0], der[q][1]);
+        }
+        g.closePath(); g.fill(); g.stroke();
+      }
+      // Disco
+      g.beginPath(); g.arc(0, 0, r, 0, Math.PI * 2); g.fill();
+      g.lineWidth = Math.max(2, R * 0.012); g.stroke();
+      // Cara
+      g.lineWidth = Math.max(2, R * 0.009);
+      function arco(x, y, rx, ry, a0, a1) { g.beginPath(); g.ellipse(x, y, rx, ry, 0, a0, a1); g.stroke(); }
+      [-1, 1].forEach(function (s) {
+        arco(s * r * 0.33, -r * 0.2, r * 0.17, r * 0.09, Math.PI * 1.08, Math.PI * 1.92); // ceja
+        g.beginPath(); g.ellipse(s * r * 0.33, -r * 0.06, r * 0.13, r * 0.055, 0, 0, Math.PI * 2); g.stroke(); // ojo
+        g.beginPath(); g.arc(s * r * 0.33, -r * 0.06, r * 0.04, 0, Math.PI * 2); g.fillStyle = CAFE; g.fill(); g.fillStyle = ORO; // pupila
+        arco(s * r * 0.44, r * 0.28, r * 0.1, r * 0.08, 0, Math.PI * 2); // mejilla
+      });
+      // Nariz
+      g.beginPath();
+      g.moveTo(0, -r * 0.08);
+      g.quadraticCurveTo(r * 0.04, r * 0.1, r * 0.09, r * 0.2);
+      g.quadraticCurveTo(0, r * 0.26, -r * 0.09, r * 0.2);
+      g.stroke();
+      // Boca
+      g.beginPath();
+      g.moveTo(-r * 0.17, r * 0.46);
+      g.quadraticCurveTo(-r * 0.06, r * 0.4, 0, r * 0.43);
+      g.quadraticCurveTo(r * 0.06, r * 0.4, r * 0.17, r * 0.46);
+      g.quadraticCurveTo(0, r * 0.58, -r * 0.17, r * 0.46);
+      g.stroke();
+      g.restore();
+    }
     function dibujarBandera() {
       var H = 1024, W = Math.round(H * (maxX - minX) / (maxZ - minZ));
       var c = document.createElement("canvas"); c.width = W; c.height = H;
       var g = c.getContext("2d");
-      var fr = H / 9;
-      for (var k = 0; k < 9; k++) { g.fillStyle = k % 2 ? AZUL : "#ffffff"; g.fillRect(0, k * fr, W, Math.ceil(fr)); }
-      // Cuadro del sol: 5 franjas de alto y el mismo ancho relativo que en la bandera de 2 x 3
-      var anchoC = W * 0.37, altoC = fr * 5, lado = Math.min(anchoC, altoC);
-      g.fillStyle = "#ffffff"; g.fillRect(0, 0, anchoC, altoC);
-      var cx = anchoC / 2, cy = altoC / 2, r = lado * 0.17, R1 = lado * 0.42, R2 = lado * 0.34;
-      g.fillStyle = "#fcd116"; g.strokeStyle = "#7b3f00"; g.lineWidth = Math.max(2, lado * 0.006); g.lineJoin = "round";
-      g.beginPath();
-      for (var n = 0; n < 16; n++) {
-        var a = n / 16 * Math.PI * 2 - Math.PI / 2, a0 = a - Math.PI / 16 * 0.55, a1 = a + Math.PI / 16 * 0.55;
-        var R = n % 2 ? R2 : R1;
-        g.moveTo(cx + Math.cos(a0) * r * 0.95, cy + Math.sin(a0) * r * 0.95);
-        g.lineTo(cx + Math.cos(a) * R, cy + Math.sin(a) * R);
-        g.lineTo(cx + Math.cos(a1) * r * 0.95, cy + Math.sin(a1) * r * 0.95);
-      }
-      g.fill(); g.stroke();
-      g.beginPath(); g.arc(cx, cy, r, 0, Math.PI * 2); g.fill(); g.stroke();
+      g.fillStyle = "#ffffff"; g.fillRect(0, 0, W, H);
+      dibujarSol(g, W / 2, H / 2, Math.min(W, H) * 0.6);
       return c;
     }
     var textura;
@@ -182,8 +227,8 @@
 
     // Departamentos
     var losas = [];
-    var matBorde = new THREE.LineBasicMaterial({ color: 0x1b2a4a, transparent: true, opacity: 0.55 });
-    var matCostado = new THREE.MeshStandardMaterial({ color: 0x00287a, roughness: 0.8 });
+    var matBorde = new THREE.LineBasicMaterial({ color: 0x7b3f00, transparent: true, opacity: 0.55 });
+    var matCostado = new THREE.MeshStandardMaterial({ color: 0xd9a441, roughness: 0.8 });
     DEPTOS.forEach(function (d) {
       var p = d.s, forma = new THREE.Shape();
       for (var i = 0; i < p.length; i += 2) {
@@ -229,7 +274,7 @@
     luz.position.set(-5, 12, 6);
     escena.add(luz);
 
-    // Colores según el modo (la bandera no cambia; el departamento pisado brilla en rojo)
+    // Colores según el modo (el sol no cambia; el departamento pisado brilla en rojo)
     var esOscuro = false;
     var cAcento = new THREE.Color(), negro = new THREE.Color(0x000000);
     function aplicarModo() {
