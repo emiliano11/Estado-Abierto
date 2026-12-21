@@ -1,7 +1,55 @@
 {
  "alcance": "compras de Flores (intendencia y junta)",
- "cantidad": 4,
+ "cantidad": 6,
  "compras": [
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [],
+     "empresa": "",
+     "fecha": "",
+     "monto_ficha": {
+      "UYU": 0.0
+     },
+     "montos_sin_impuestos": {}
+    }
+   ],
+   "comprador": "Intendencia de Flores",
+   "departamento": "Flores",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386609",
+   "guid": "buscador-1386609",
+   "id": "1386609",
+   "origen": "buscador",
+   "procedimiento": "Llamado a Expresiones de Interés 3/2026",
+   "publicada": "2026-12-12",
+   "tipo_comprador": "Intendencia",
+   "titulo": "Prestar el servicio de seguridad, en el marco del 34° Festival del Lago de Andresito, a desarrollarse los días 15 y 16 de enero de 2027"
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [],
+     "empresa": "",
+     "fecha": "",
+     "monto_ficha": {
+      "UYU": 0.0
+     },
+     "montos_sin_impuestos": {}
+    }
+   ],
+   "comprador": "Intendencia de Flores",
+   "departamento": "Flores",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1383552",
+   "guid": "buscador-1383552",
+   "id": "1383552",
+   "origen": "buscador",
+   "procedimiento": "Llamado a Expresiones de Interés 2/2026",
+   "publicada": "2026-12-12",
+   "tipo_comprador": "Intendencia",
+   "titulo": "A solicitud del Comité Organizativo del 34° Festival del Lago de Andresito, llama a interesados para brindar el servicio de venta de entradas y sistema de ventas web, en el marco del Festival nombrado, a desarrollarse los días 15 y 16 de en"
+  },
   {
    "adjudicaciones": [
     {
@@ -53,7 +101,7 @@
    "procedimiento": "Licitación Abreviada 30/2026",
    "publicada": "2026-12-12",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Compra de hasta 63 uniformes de verano para el personal administrativo masculino"
   },
   {
    "adjudicaciones": [
@@ -97,7 +145,7 @@
    "procedimiento": "Licitación Abreviada 29/2026",
    "publicada": "2026-11-26",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Compra de hasta 109 uniformes de verano para el personal administrativo femenino"
   },
   {
    "adjudicaciones": [
@@ -127,7 +175,7 @@
    "procedimiento": "Licitación Abreviada 25/2026",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "PAVIMENTACION DE TRAMOS URBANOS ISMAEL CORTINAS DEPARTAMETO DE FLORES"
   },
   {
    "adjudicaciones": [
@@ -157,7 +205,7 @@
    "procedimiento": "Licitación Abreviada 22/2026",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "CERCADO DEL PREDIO ECOPARQUE INDUSTRIAL DE FLORES (EPI)"
   }
  ],
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",

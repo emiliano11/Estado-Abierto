@@ -1,6 +1,6 @@
 {
  "alcance": "compras publicadas en 2026-11",
- "cantidad": 66,
+ "cantidad": 67,
  "compras": [
   {
    "adjudicaciones": [
@@ -483,7 +483,7 @@
    "procedimiento": "Licitación Abreviada 29/2026",
    "publicada": "2026-11-26",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Compra de hasta 109 uniformes de verano para el personal administrativo femenino"
   },
   {
    "adjudicaciones": [
@@ -1637,7 +1637,7 @@
    "procedimiento": "Licitación Abreviada 18/2026",
    "publicada": "2026-11-26",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "ADQUISICION DE PIEDRA PARTIDA Nº 1 Y Nº 2"
   },
   {
    "adjudicaciones": [
@@ -1845,7 +1845,7 @@
    "procedimiento": "Licitación Abreviada 25/2026",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "PAVIMENTACION DE TRAMOS URBANOS ISMAEL CORTINAS DEPARTAMETO DE FLORES"
   },
   {
    "adjudicaciones": [
@@ -1979,7 +1979,7 @@
    "procedimiento": "Licitación Abreviada 22/2026",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "CERCADO DEL PREDIO ECOPARQUE INDUSTRIAL DE FLORES (EPI)"
   },
   {
    "adjudicaciones": [
@@ -2691,6 +2691,30 @@
   {
    "adjudicaciones": [
     {
+     "articulos": [],
+     "empresa": "",
+     "fecha": "",
+     "monto_ficha": {
+      "UYU": 0.0
+     },
+     "montos_sin_impuestos": {}
+    }
+   ],
+   "comprador": "Intendencia de Tacuarembó",
+   "departamento": "Tacuarembó",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1379432",
+   "guid": "buscador-1379432",
+   "id": "1379432",
+   "origen": "buscador",
+   "procedimiento": "Licitación Abreviada 44/2026",
+   "publicada": "2026-11-24",
+   "tipo_comprador": "Intendencia",
+   "titulo": "Servicio de hospedaje de hasta 30 estudiantes de nivel terciario del departamento de Tacuarembó de sexo femenino, en la ciudad Montevideo para el año lectivo 2027"
+  },
+  {
+   "adjudicaciones": [
+    {
      "articulos": [
       {
        "cantidad": 1800,
@@ -2866,7 +2890,7 @@
    "procedimiento": "Licitación Abreviada 15/2026",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "La Intendencia Departamental de Florida convoca mediante el procedimiento de LICITACIÓN ABREVIADA, para la provisión, implementación, parametrización, licenciamiento, mantenimiento y soporte técnico asociado de una plataforma tecnológica de"
   },
   {
    "adjudicaciones": [
@@ -3000,7 +3024,7 @@
    "procedimiento": "Licitación Abreviada 20/2026",
    "publicada": "2026-11-20",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Ejecución de obras de Recuperación Integral de la cubierta del Edificio Stella D´Italia ubicado en la ciudad de Fray Bentos, Depto. de Río Negro. VISITA OBLIGATORIA VIERNES 28 DE AGOSTO HORA 11.30"
   },
   {
    "adjudicaciones": [
@@ -3030,7 +3054,7 @@
    "procedimiento": "Licitación Abreviada 11/2026",
    "publicada": "2026-11-20",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "COMPRA DE CEMENTO PORTLAND"
   },
   {
    "adjudicaciones": [
@@ -3194,7 +3218,7 @@
    "procedimiento": "Compra Directa 6/2026",
    "publicada": "2026-11-19",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Adquisición de víveres frescos (fruta y verdura y huevos) para elaboración de menús en los Comedores 66 y 96 (Florida), 70 (Sarandí Grande), 74 (Casupa), 85 (25 de Agosto), 86 (25 de mayo) para el periodo de Noviembre/ Diciembre 2026"
   },
   {
    "adjudicaciones": [
@@ -3335,7 +3359,7 @@
    "procedimiento": "Licitación Abreviada 21/2026",
    "publicada": "2026-11-18",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Llamado empresas interesadas en realizar obras de acondicionamiento del local actualmente en desuso para transformarlo en un espacio de trabajo compartido (Cowork), ubicado en el local 6, padrón Nº 2368, del Paisaje Industrial ubicado en la"
   },
   {
    "adjudicaciones": [

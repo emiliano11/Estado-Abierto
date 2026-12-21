@@ -1,6 +1,6 @@
 {
  "alcance": "compras de Salto (intendencia y junta)",
- "cantidad": 5,
+ "cantidad": 6,
  "compras": [
   {
    "adjudicaciones": [
@@ -30,7 +30,31 @@
    "procedimiento": "Licitación Abreviada 36755/2026",
    "publicada": "2026-12-14",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "LICITACION ABREVIADA PARA LA COMPRA DE CAMIONES CON CAJA VOLCADORA"
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [],
+     "empresa": "",
+     "fecha": "",
+     "monto_ficha": {
+      "UYU": 0.0
+     },
+     "montos_sin_impuestos": {}
+    }
+   ],
+   "comprador": "Junta Departamental de Salto",
+   "departamento": "Salto",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1366171",
+   "guid": "buscador-1366171",
+   "id": "1366171",
+   "origen": "buscador",
+   "procedimiento": "Licitación Abreviada 29619/2026",
+   "publicada": "2026-12-09",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": "LICITACION ABREVIADA PARA LA COMPRA DE CAMIONETAS PARA LA JUNTA DPTAL DE SALTO"
   },
   {
    "adjudicaciones": [
@@ -67,7 +91,7 @@
    "procedimiento": "Licitación Abreviada 32161/2026",
    "publicada": "2026-12-08",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "LICITACION ABREVIADA PARA EL SUMINISTRO, COLOCACIÒN Y LEVANTE DE VOLQUETAS DE RESIDUOS"
   },
   {
    "adjudicaciones": [
@@ -97,7 +121,7 @@
    "procedimiento": "Licitación Abreviada 38701/2026",
    "publicada": "2026-12-01",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "LICITACION ABREVIADA PARA LA COMPRA DE HORMIGON C-250"
   },
   {
    "adjudicaciones": [
@@ -134,7 +158,7 @@
    "procedimiento": "Licitación Abreviada 29513/2026",
    "publicada": "2026-12-01",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "LICITACION ABREVIADA PARA LA EJECUCIÒN DE TRABAJOS DE BASE Y TRATAMIENTO BITUMINOSO EN ZONA SUR DE LA CIUDAD DE SALTO"
   },
   {
    "adjudicaciones": [
@@ -164,7 +188,7 @@
    "procedimiento": "Licitación Abreviada 22896/2026",
    "publicada": "2026-12-01",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "LICITACION ABREVIADA PARA LA ORGANIZACIÒN DE EVENTOS Y ESPECTÀCULOS PÙBLICOS"
   }
  ],
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",

@@ -1,6 +1,6 @@
 {
  "alcance": "compras de Río Negro (intendencia y junta)",
- "cantidad": 6,
+ "cantidad": 8,
  "compras": [
   {
    "adjudicaciones": [
@@ -30,7 +30,55 @@
    "procedimiento": "Licitación Abreviada 26/2026",
    "publicada": "2026-12-15",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Adquisición de motos, para la Intendencia de Rio Negro"
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [],
+     "empresa": "",
+     "fecha": "",
+     "monto_ficha": {
+      "UYU": 0.0
+     },
+     "montos_sin_impuestos": {}
+    }
+   ],
+   "comprador": "Intendencia de Río Negro",
+   "departamento": "Río Negro",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375274",
+   "guid": "buscador-1375274",
+   "id": "1375274",
+   "origen": "buscador",
+   "procedimiento": "Licitación Abreviada 25/2026",
+   "publicada": "2026-12-15",
+   "tipo_comprador": "Intendencia",
+   "titulo": "Adquisición de camionetas, para la Intendencia de Rio Negro"
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [],
+     "empresa": "",
+     "fecha": "",
+     "monto_ficha": {
+      "UYU": 0.0
+     },
+     "montos_sin_impuestos": {}
+    }
+   ],
+   "comprador": "Intendencia de Río Negro",
+   "departamento": "Río Negro",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375267",
+   "guid": "buscador-1375267",
+   "id": "1375267",
+   "origen": "buscador",
+   "procedimiento": "Licitación Abreviada 24/2026",
+   "publicada": "2026-12-15",
+   "tipo_comprador": "Intendencia",
+   "titulo": "Adquisición de camiones doble cabina, para la Intendencia de Rio Negro"
   },
   {
    "adjudicaciones": [
@@ -76,7 +124,7 @@
    "procedimiento": "Licitación Abreviada 23/2026",
    "publicada": "2026-12-15",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Adquisición de equipos viales, para el Municipio de Young en el departamento de Río Negro"
   },
   {
    "adjudicaciones": [
@@ -106,7 +154,7 @@
    "procedimiento": "Licitación Pública 1/2026",
    "publicada": "2026-12-15",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Proyecto Nuevo Paquete Estructural para las Avenidas Principales de la Ciudad de Fray Bentos en el depto. de Río Negro"
   },
   {
    "adjudicaciones": [
@@ -152,7 +200,7 @@
    "procedimiento": "Licitación Abreviada 16/2026",
    "publicada": "2026-12-07",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Explotación comercial y de servicios de Moteles y/o Parador ubicados en la ciudad de Nuevo Berlín, Departamento de Río Negro"
   },
   {
    "adjudicaciones": [
@@ -189,7 +237,7 @@
    "procedimiento": "Licitación Abreviada 20/2026",
    "publicada": "2026-11-20",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Ejecución de obras de Recuperación Integral de la cubierta del Edificio Stella D´Italia ubicado en la ciudad de Fray Bentos, Depto. de Río Negro. VISITA OBLIGATORIA VIERNES 28 DE AGOSTO HORA 11.30"
   },
   {
    "adjudicaciones": [
@@ -240,7 +288,7 @@
    "procedimiento": "Licitación Abreviada 21/2026",
    "publicada": "2026-11-18",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Llamado empresas interesadas en realizar obras de acondicionamiento del local actualmente en desuso para transformarlo en un espacio de trabajo compartido (Cowork), ubicado en el local 6, padrón Nº 2368, del Paisaje Industrial ubicado en la"
   }
  ],
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",

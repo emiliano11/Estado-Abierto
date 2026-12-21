@@ -1,6 +1,6 @@
 {
  "alcance": "compras de Maldonado (intendencia y junta)",
- "cantidad": 13,
+ "cantidad": 16,
  "compras": [
   {
    "adjudicaciones": [
@@ -30,7 +30,7 @@
    "procedimiento": "Licitación Abreviada 35/2026",
    "publicada": "2026-12-16",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Provisión, fabricación, ajuste de diseño, ejecución e instalación en obra del sistema de cerramiento móvil perimetral para la nueva Feria de Artesanos de Plaza Artigas de Punta del Este.-"
   },
   {
    "adjudicaciones": [
@@ -60,7 +60,7 @@
    "procedimiento": "Licitación Abreviada 43/2026",
    "publicada": "2026-12-15",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Ejecución de obras de construcción de cordón cuneta, cordón simple, badenes de hormigón y de bacheo de pavimento de hormigón en el Departamento de Maldonado -"
   },
   {
    "adjudicaciones": [
@@ -90,7 +90,7 @@
    "procedimiento": "Licitación Abreviada 42/2026",
    "publicada": "2026-12-15",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Suministro y montaje de elementos de herrería a colocar en las oficinas de la Dirección General de Obras de la Intendencia de Maldonado.-"
   },
   {
    "adjudicaciones": [
@@ -120,7 +120,7 @@
    "procedimiento": "Licitación Abreviada 39/2026",
    "publicada": "2026-12-15",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Ejecución de obras correspondientes a veredas de hormigón en Avenida Tucumán de la ciudad de Piriápollis y en barrios pertenecientes al Municipio.-"
   },
   {
    "adjudicaciones": [
@@ -150,7 +150,7 @@
    "procedimiento": "Licitación Abreviada 44/2026",
    "publicada": "2026-12-14",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Ejecución de obras de veredas accesibles, cordón cuneta, y badenes de hormigón en el Departamento de Maldonado"
   },
   {
    "adjudicaciones": [
@@ -180,7 +180,7 @@
    "procedimiento": "Licitación Abreviada 48/2026",
    "publicada": "2026-12-11",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Realización de obras de pluviales e infraestructura anexa en la ciudad de Maldonado"
   },
   {
    "adjudicaciones": [
@@ -210,7 +210,7 @@
    "procedimiento": "Licitación Abreviada 47/2026",
    "publicada": "2026-12-11",
    "tipo_comprador": "Intendencia",
-   "titulo": ""
+   "titulo": "Ejecución de una alcantarilla tipo ¿H¿ en el sitio denominado ¿Paso Dutra¿, ubicado sobre el camino UYMA0402, de acuerdo con la designación establecida por el Ministerio de Transporte y Obras Públicas (MTOP)"
   },
   {
    "adjudicaciones": [
@@ -241,6 +241,78 @@
    "publicada": "2026-12-10",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [],
+     "empresa": "",
+     "fecha": "",
+     "monto_ficha": {
+      "UYU": 0.0
+     },
+     "montos_sin_impuestos": {}
+    }
+   ],
+   "comprador": "Junta Departamental de Maldonado",
+   "departamento": "Maldonado",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1340187",
+   "guid": "buscador-1340187",
+   "id": "1340187",
+   "origen": "buscador",
+   "procedimiento": "Licitación Abreviada 5/2026",
+   "publicada": "2026-12-10",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": "Trabajos de adecuación, ampliación y reestructura edilicia en sede de la Junta de Maldonado"
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [],
+     "empresa": "",
+     "fecha": "",
+     "monto_ficha": {
+      "UYU": 0.0
+     },
+     "montos_sin_impuestos": {}
+    }
+   ],
+   "comprador": "Junta Departamental de Maldonado",
+   "departamento": "Maldonado",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1324564",
+   "guid": "buscador-1324564",
+   "id": "1324564",
+   "origen": "buscador",
+   "procedimiento": "Licitación Abreviada 3/2026",
+   "publicada": "2026-12-10",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": "Prestación de servicio de cafetería y alimentación en la sede de la Corporación, integrando tres mozos y un telefonista"
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [],
+     "empresa": "",
+     "fecha": "",
+     "monto_ficha": {
+      "UYU": 0.0
+     },
+     "montos_sin_impuestos": {}
+    }
+   ],
+   "comprador": "Junta Departamental de Maldonado",
+   "departamento": "Maldonado",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1322472",
+   "guid": "buscador-1322472",
+   "id": "1322472",
+   "origen": "buscador",
+   "procedimiento": "Licitación Abreviada 2/2026",
+   "publicada": "2026-12-10",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": "Contratación de trabajos de reparación integral de la fuente ubicada en el edificio institucional de la Junta Departamental de Maldonado, comprendiendo la totalidad de las tareas, materiales, mano de obra, equipos y procedimientos necesario"
   },
   {
    "adjudicaciones": [

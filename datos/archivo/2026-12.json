@@ -4,6 +4,983 @@
    {
     "articulos": [
      {
+      "cantidad": 1.0,
+      "descripcion": "Recarga extintor de polvo de 4 kg",
+      "moneda": "UYU",
+      "precio_unitario": 1880.0,
+      "unidad": "US"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "Recarga extintor de polvo de 8 kg",
+      "moneda": "UYU",
+      "precio_unitario": 690.0,
+      "unidad": "US"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "Recarga extintor de CO2 de 3,5 kg",
+      "moneda": "UYU",
+      "precio_unitario": 1280.0,
+      "unidad": "US"
+     }
+    ],
+    "empresa": "ADVOCAVI SOCIEDAD ANONIMA",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "UYU": 3850.0
+    }
+   }
+  ],
+  "comprador": "Intendencia de Montevideo",
+  "departamento": "Montevideo",
+  "detalle": "completa",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i509442",
+  "guid": "buscador-i509442",
+  "id": "i509442",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa D203554/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "Montevideo,21/12/2026 VISTO: la solicitud de compra realizada por PRO SECRETARIA GENERAL RESULTANDO: ,,1) que se ha realizado el procedimiento de compra COMPRA DIRECTA D203554 ,, ,,2) se realizó la im"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [
+     {
+      "cantidad": 1.0,
+      "descripcion": "Caracterización obra \"Manos Sucias\"",
+      "moneda": "UYU",
+      "precio_unitario": 43000.0,
+      "unidad": "US"
+     }
+    ],
+    "empresa": "MORNELLI POSE FIORELLA",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "UYU": 43000.0
+    }
+   }
+  ],
+  "comprador": "Intendencia de Montevideo",
+  "departamento": "Montevideo",
+  "detalle": "completa",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i509441",
+  "guid": "buscador-i509441",
+  "id": "i509441",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa D203351/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "Montevideo,21/12/2026 VISTO: la solicitud de compra realizada por COMEDIA NACIONAL RESULTANDO: ,,1) que se ha realizado el procedimiento de compra COMPRA DIRECTA D203351 ,, ,,2) se realizó la imputaci"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [
+     {
+      "cantidad": 1.0,
+      "descripcion": "SERVICIO DE LUNCH PARA EL CCZ 9",
+      "moneda": "UYU",
+      "precio_unitario": 13701.63,
+      "unidad": "US"
+     }
+    ],
+    "empresa": "NERGUNAR S.A.",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "UYU": 13701.63
+    }
+   }
+  ],
+  "comprador": "Intendencia de Montevideo",
+  "departamento": "Montevideo",
+  "detalle": "completa",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i509440",
+  "guid": "buscador-i509440",
+  "id": "i509440",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa D203009/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "Montevideo,21/12/2026 VISTO: la solicitud de compra realizada por MUNICIPIO F RESULTANDO: ,,1) que se ha realizado el procedimiento de compra COMPRA DIRECTA D203009 ,, ,,2) se realizó la imputación pr"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [
+     {
+      "cantidad": 5000.0,
+      "descripcion": "PAPEL OBRA 72X92CM 80GRS BLANCO 250HJ",
+      "moneda": "USD",
+      "precio_unitario": 0.08,
+      "unidad": "UNIDAD"
+     }
+    ],
+    "empresa": "I PAPEL S.R.L.",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "USD": 400.0
+    }
+   }
+  ],
+  "comprador": "Intendencia de Montevideo",
+  "departamento": "Montevideo",
+  "detalle": "completa",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i509439",
+  "guid": "buscador-i509439",
+  "id": "i509439",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa D202606/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "Montevideo,21/12/2026 VISTO: la solicitud de compra realizada por PARQUES PROTEGIDOS RESULTANDO: ,,1) que se ha realizado el procedimiento de compra COMPRA DIRECTA D202606 ,, ,,2) se realizó la imputa"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [
+     {
+      "cantidad": 1.0,
+      "descripcion": "Confecc. banner",
+      "moneda": "UYU",
+      "precio_unitario": 21900.0,
+      "unidad": "US"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "confecc. windflag",
+      "moneda": "UYU",
+      "precio_unitario": 35690.0,
+      "unidad": "US"
+     }
+    ],
+    "empresa": "FAMET S.A.",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "UYU": 57590.0
+    }
+   }
+  ],
+  "comprador": "Intendencia de Montevideo",
+  "departamento": "Montevideo",
+  "detalle": "completa",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i509438",
+  "guid": "buscador-i509438",
+  "id": "i509438",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa D202251/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "Montevideo,18/12/2026 VISTO: la solicitud de compra realizada por DESARROLLO AMBIENTAL RESULTANDO: ,,1) que se ha realizado el procedimiento de compra COMPRA DIRECTA D202251 ,, ,,2) se realizó la impu"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [],
+    "empresa": "SALCO URUGUAY S A, VARELA HNOS. SOCIEDAD ANONIMA, VICAS SAS",
+    "empresas": [
+     "SALCO URUGUAY S A",
+     "VARELA HNOS. SOCIEDAD ANONIMA",
+     "VICAS SAS"
+    ],
+    "fecha": "",
+    "monto_ficha": {
+     "UYU": 23425.14
+    },
+    "montos_sin_impuestos": {}
+   }
+  ],
+  "comprador": "Intendencia de Montevideo",
+  "departamento": "Montevideo",
+  "detalle": "solo empresas",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i509437",
+  "guid": "buscador-i509437",
+  "id": "i509437",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa D201335/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "Montevideo,18/12/2026 VISTO: la solicitud de compra realizada por ALMACENES RESULTANDO: ,,1) que se ha realizado el procedimiento de compra COMPRA DIRECTA D201335 ,, ,,2) se realizó la imputación prev"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [
+     {
+      "cantidad": 1.0,
+      "descripcion": "CAMARA DE VIDEO",
+      "moneda": "USD",
+      "precio_unitario": 1023.77,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "LENTE CAMARA FOTOGRAFICA",
+      "moneda": "USD",
+      "precio_unitario": 277.87,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "BATERIA P/CAMARA FOTOGRAFICA",
+      "moneda": "USD",
+      "precio_unitario": 38.52,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 2.0,
+      "descripcion": "BOLSO P/CAMARA DIGITAL",
+      "moneda": "USD",
+      "precio_unitario": 75.41,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "CARGADOR DE EQUIPOS PORTABLES",
+      "moneda": "USD",
+      "precio_unitario": 81.14,
+      "unidad": "UNIDAD"
+     }
+    ],
+    "empresa": "JOACAMAR SOCIEDAD ANONIMA",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "USD": 1572.12
+    }
+   },
+   {
+    "articulos": [
+     {
+      "cantidad": 1.0,
+      "descripcion": "MICROFONO INALAMBRICO",
+      "moneda": "USD",
+      "precio_unitario": 138.52,
+      "unidad": "UNIDAD"
+     }
+    ],
+    "empresa": "VALFEY COMPANY S.A.",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "USD": 138.52
+    }
+   }
+  ],
+  "comprador": "Intendencia de Montevideo",
+  "departamento": "Montevideo",
+  "detalle": "completa",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i509436",
+  "guid": "buscador-i509436",
+  "id": "i509436",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa D203569/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "Montevideo,21/12/2026 VISTO: la solicitud de compra realizada por PRO SECRETARIA GENERAL RESULTANDO: ,,1) que se ha realizado el procedimiento de compra COMPRA DIRECTA D203569 ,, ,,2) se realizó la im"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [
+     {
+      "cantidad": 1.0,
+      "descripcion": "CAMION DOBLE CABINA",
+      "moneda": "USD",
+      "precio_unitario": 18770.49,
+      "unidad": "UNIDAD"
+     }
+    ],
+    "empresa": "SANTA ROSA AUTOMOTORES S A",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "USD": 18770.49
+    }
+   }
+  ],
+  "comprador": "Intendencia de Canelones",
+  "departamento": "Canelones",
+  "detalle": "completa",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i509430",
+  "guid": "buscador-i509430",
+  "id": "i509430",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa 2259/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "CAMIÓN DOBLE CABINA"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [
+     {
+      "cantidad": 32.0,
+      "descripcion": "SERVICIO DE AUDIOVISUALES",
+      "moneda": "UYU",
+      "precio_unitario": 18500.0,
+      "unidad": "UNIDAD"
+     }
+    ],
+    "empresa": "PALMERO GALLETTO ALEJANDRO MARTIN",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "UYU": 592000.0
+    }
+   }
+  ],
+  "comprador": "Intendencia de Canelones",
+  "departamento": "Canelones",
+  "detalle": "completa",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i509429",
+  "guid": "buscador-i509429",
+  "id": "i509429",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa 2492/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "SERVICIO DE AUDIOVISUALES"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [
+     {
+      "cantidad": 3500.0,
+      "descripcion": "CABLE PREENSAMBLADO",
+      "moneda": "UYU",
+      "precio_unitario": 49.82,
+      "unidad": "M"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "CARRETE PORTA CABLE",
+      "moneda": "UYU",
+      "precio_unitario": 11031.97,
+      "unidad": "UNIDAD"
+     }
+    ],
+    "empresa": "CLAVIJO MOREIRA NICOLAS",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "UYU": 185401.97
+    }
+   }
+  ],
+  "comprador": "Intendencia de Canelones",
+  "departamento": "Canelones",
+  "detalle": "completa",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i509427",
+  "guid": "buscador-i509427",
+  "id": "i509427",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa 2485/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "ADQUISICION DE MATERIALES"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [
+     {
+      "cantidad": 1.0,
+      "descripcion": "GRASERA DE HORMIGON",
+      "moneda": "UYU",
+      "precio_unitario": 3976.9,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 2.0,
+      "descripcion": "PINTURA LATEX AL AGUA",
+      "moneda": "UYU",
+      "precio_unitario": 3105.2,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 116.26,
+      "descripcion": "VINILICO PARA PISO (un)",
+      "moneda": "UYU",
+      "precio_unitario": 772.52,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 192.0,
+      "descripcion": "TICHOLO DE OCHO BOCAS",
+      "moneda": "UYU",
+      "precio_unitario": 42.9,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "AGARRADERA RECTA PARA DUCHA",
+      "moneda": "UYU",
+      "precio_unitario": 3276.0,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "TAPA DE HORMIGON LISA CON MARCO 20 X 20",
+      "moneda": "UYU",
+      "precio_unitario": 348.01,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 3.0,
+      "descripcion": "SELLADOR PIGMENTADO PARA PARED 20L",
+      "moneda": "UYU",
+      "precio_unitario": 2897.31,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "EMPALME DE ACCESO DE PVC",
+      "moneda": "UYU",
+      "precio_unitario": 329.29,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 10.0,
+      "descripcion": "CHAPA HIERRO GALV. TRAPEZOIDAL CALIBRE 26 2,13M",
+      "moneda": "UYU",
+      "precio_unitario": 848.69,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 6.0,
+      "descripcion": "ENDUIDO PLASTICO",
+      "moneda": "UYU",
+      "precio_unitario": 466.2,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "MEZCLA FINA",
+      "moneda": "UYU",
+      "precio_unitario": 5990.0,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 2.0,
+      "descripcion": "CEMENTO ADHESIVO PARA PORCELANATO",
+      "moneda": "UYU",
+      "precio_unitario": 313.35,
+      "unidad": "KG"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "PERCHA",
+      "moneda": "UYU",
+      "precio_unitario": 223.84,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 6.0,
+      "descripcion": "PERFIL NORMAL IPN (DOBLE T)",
+      "moneda": "UYU",
+      "precio_unitario": 6941.68,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 10.0,
+      "descripcion": "CEMENTO PORTLAND (un)",
+      "moneda": "UYU",
+      "precio_unitario": 187.12,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "PINTURA LATEX ACRILICO (un)",
+      "moneda": "UYU",
+      "precio_unitario": 7875.84,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "LAVATORIO CON PEDESTAL",
+      "moneda": "UYU",
+      "precio_unitario": 1243.78,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 3.0,
+      "descripcion": "VENTANA DE ALUMINIO",
+      "moneda": "UYU",
+      "precio_unitario": 8575.0,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 2.0,
+      "descripcion": "PILETA DE PATIO DE HORMIGON",
+      "moneda": "UYU",
+      "precio_unitario": 1162.0,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "TAPA DE HORMIGON PERFORADA CON MARCO",
+      "moneda": "UYU",
+      "precio_unitario": 348.8,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "JABONERA DE ACERO INOXIDABLE",
+      "moneda": "UYU",
+      "precio_unitario": 435.79,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 4.0,
+      "descripcion": "CAÑO DE TERMOFUSION",
+      "moneda": "UYU",
+      "precio_unitario": 193.3,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "INODORO",
+      "moneda": "UYU",
+      "precio_unitario": 3376.51,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 3.0,
+      "descripcion": "ARENA FINA",
+      "moneda": "UYU",
+      "precio_unitario": 1463.36,
+      "unidad": "M3"
+     },
+     {
+      "cantidad": 4.0,
+      "descripcion": "ABERTURA DE ALUMINIO",
+      "moneda": "UYU",
+      "precio_unitario": 13087.0,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "AGARRADERA PARA DUCHA",
+      "moneda": "UYU",
+      "precio_unitario": 579.59,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 106.0,
+      "descripcion": "CAÑO DE HIERRO 60x60 2mm",
+      "moneda": "UYU",
+      "precio_unitario": 1425.6,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 3.0,
+      "descripcion": "MEZCLA GRUESA",
+      "moneda": "UYU",
+      "precio_unitario": 5790.0,
+      "unidad": "M3"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "PILETA DE PATIO DE PVC",
+      "moneda": "UYU",
+      "precio_unitario": 459.9,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 83.0,
+      "descripcion": "CHAPA HIERRO GALVANIZADO TRAPEZOIDAL CALIBRE 26",
+      "moneda": "UYU",
+      "precio_unitario": 2306.97,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "PERFIL NORMAL IPN (DOBLE T) 12 CM BARRA 6 M",
+      "moneda": "UYU",
+      "precio_unitario": 3521.92,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 3.0,
+      "descripcion": "CEMENTO PORTLAND (bolsa)",
+      "moneda": "UYU",
+      "precio_unitario": 168.0,
+      "unidad": "BOLSA"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "CANILLA ELECTRONICA DE METAL PARA LAVATORIO",
+      "moneda": "UYU",
+      "precio_unitario": 1674.9,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "PORTA ROLLO PARA PAPEL HIGIENICO",
+      "moneda": "UYU",
+      "precio_unitario": 283.18,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "VENTANA DE ALUMINIO TIPO CORREDIZA",
+      "moneda": "UYU",
+      "precio_unitario": 2572.13,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 8.0,
+      "descripcion": "BALDOSA DE PORCELANATO (un)",
+      "moneda": "UYU",
+      "precio_unitario": 542.19,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 1.0,
+      "descripcion": "TOALLERO DE ACERO INOXIDABLE",
+      "moneda": "UYU",
+      "precio_unitario": 472.25,
+      "unidad": "UNIDAD"
+     }
+    ],
+    "empresa": "BARRACA JULIA SOCIEDAD ANONIMA",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "UYU": 655736.93
+    }
+   }
+  ],
+  "comprador": "Intendencia de Canelones",
+  "departamento": "Canelones",
+  "detalle": "completa",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i509421",
+  "guid": "buscador-i509421",
+  "id": "i509421",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa 2554/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "COMPRA DE MATERIALES CORRALÓN MUNICIPAL Y CENTRO CÍVICO JUANICÓ"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [
+     {
+      "cantidad": 22.0,
+      "descripcion": "COLUMNA DE POLIESTER REFORZADO DE FIBRA DE VIDRIO",
+      "moneda": "USD",
+      "precio_unitario": 242.67,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 12.0,
+      "descripcion": "COLUMNA DE POLIESTER DE FIBRA DE VIDRIO 11,5M",
+      "moneda": "USD",
+      "precio_unitario": 332.61,
+      "unidad": "UNIDAD"
+     }
+    ],
+    "empresa": "UNIDELTA SAS",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "USD": 9330.06
+    }
+   }
+  ],
+  "comprador": "Intendencia de Canelones",
+  "departamento": "Canelones",
+  "detalle": "completa",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i509413",
+  "guid": "buscador-i509413",
+  "id": "i509413",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa 2483/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "ADQUISICON DE MATERIALES"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [
+     {
+      "cantidad": 6.0,
+      "descripcion": "SERVICIO DE PUBLICIDAD Y DIFUSION (mes - iva ex.)",
+      "moneda": "UYU",
+      "precio_unitario": 50000.0,
+      "unidad": "MENSUAL"
+     }
+    ],
+    "empresa": "MESA MAUTONE DIEGO NICOLAS",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "UYU": 300000.0
+    }
+   }
+  ],
+  "comprador": "Intendencia de Canelones",
+  "departamento": "Canelones",
+  "detalle": "completa",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i509412",
+  "guid": "buscador-i509412",
+  "id": "i509412",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa 2478/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "SERVICIO DE PUBLICIDAD Y DIFUSION"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [
+     {
+      "cantidad": 1.0,
+      "descripcion": "CONSTRUCCION DE TECHO LIVIANO",
+      "moneda": "UYU",
+      "precio_unitario": 836065.57,
+      "unidad": "UNIDAD"
+     }
+    ],
+    "empresa": "ICAZETI PIRIZ MIGUEL ANGEL",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "UYU": 836065.57
+    }
+   }
+  ],
+  "comprador": "Intendencia de Canelones",
+  "departamento": "Canelones",
+  "detalle": "completa",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i509384",
+  "guid": "buscador-i509384",
+  "id": "i509384",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa 2567/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "CONTRUCCION DE GARAGE \" TECHO LIVIANO\" PARA MAQUINARIA"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [
+     {
+      "cantidad": 1.0,
+      "descripcion": "Pala mecánica con operador",
+      "moneda": "UYU",
+      "precio_unitario": 810000.0,
+      "unidad": "US"
+     }
+    ],
+    "empresa": "ACHKAR BORRAS MICHEL HENRI",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "UYU": 810000.0
+    }
+   }
+  ],
+  "comprador": "Intendencia de Montevideo",
+  "departamento": "Montevideo",
+  "detalle": "completa",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i508729",
+  "guid": "buscador-i508729",
+  "id": "i508729",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa D202795/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "Se adjuntan especificaciones Por consultas enviar correo a compras.municipioe@imm.gub.uy"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [
+     {
+      "cantidad": 1.0,
+      "descripcion": "Diseño estructura Carnaval",
+      "moneda": "UYU",
+      "precio_unitario": 391000.0,
+      "unidad": "US"
+     }
+    ],
+    "empresa": "GOLD POLITZER DAVID",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "UYU": 391000.0
+    }
+   }
+  ],
+  "comprador": "Intendencia de Montevideo",
+  "departamento": "Montevideo",
+  "detalle": "completa",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i507452",
+  "guid": "buscador-i507452",
+  "id": "i507452",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa D201585/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "consultas a: compras.utap@imm.gub.uy"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [
+     {
+      "cantidad": 1.0,
+      "descripcion": "Serv estructura carnaval.",
+      "moneda": "UYU",
+      "precio_unitario": 393000.0,
+      "unidad": "US"
+     }
+    ],
+    "empresa": "GOLD POLITZER DAVID",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "UYU": 393000.0
+    }
+   }
+  ],
+  "comprador": "Intendencia de Montevideo",
+  "departamento": "Montevideo",
+  "detalle": "completa",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i507446",
+  "guid": "buscador-i507446",
+  "id": "i507446",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa D201167/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "consultas a: compras.utap@imm.gub.uy"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [],
+    "empresa": "SALVADOR LIVIO S A, LORENZO SARASUA FRANCISCO DANIEL, SANSHINE S.A., AGROVIAL REPUESTOS SRL., FILTROMAX S.A.S., FILAR S A",
+    "empresas": [
+     "SALVADOR LIVIO S A",
+     "LORENZO SARASUA FRANCISCO DANIEL",
+     "SANSHINE S.A.",
+     "AGROVIAL REPUESTOS SRL.",
+     "FILTROMAX S.A.S.",
+     "FILAR S A"
+    ],
+    "fecha": "",
+    "monto_ficha": {
+     "UYU": 326100.9
+    },
+    "montos_sin_impuestos": {}
+   }
+  ],
+  "comprador": "Intendencia de Canelones",
+  "departamento": "Canelones",
+  "detalle": "solo empresas",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i507089",
+  "guid": "buscador-i507089",
+  "id": "i507089",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa 2226/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "ADQUISICION DE INSUMOS"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [
+     {
+      "cantidad": 1800.0,
+      "descripcion": "TOSCA",
+      "moneda": "UYU",
+      "precio_unitario": 390.0,
+      "unidad": "M3"
+     }
+    ],
+    "empresa": "LISVOY S.A.",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "UYU": 702000.0
+    }
+   }
+  ],
+  "comprador": "Intendencia de Canelones",
+  "departamento": "Canelones",
+  "detalle": "completa",
+  "directa": true,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i506971",
+  "guid": "buscador-i506971",
+  "id": "i506971",
+  "origen": "buscador",
+  "procedimiento": "Compra Directa 2233/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "ADQUISICION DE TOSCA"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [
+     {
+      "cantidad": 0.8,
+      "descripcion": "RETROEXCAVADORA SOBRE NEUMATICOS",
+      "moneda": "USD",
+      "precio_unitario": 65000.0,
+      "unidad": "UNIDAD"
+     },
+     {
+      "cantidad": 0.2,
+      "descripcion": "RETROEXCAVADORA SOBRE NEUMATICOS",
+      "moneda": "USD",
+      "precio_unitario": 65000.0,
+      "unidad": "UNIDAD"
+     }
+    ],
+    "empresa": "CORPORACION DE MAQUINARIA S.A.",
+    "fecha": "",
+    "montos_sin_impuestos": {
+     "USD": 65000.0
+    }
+   }
+  ],
+  "comprador": "Intendencia de Canelones",
+  "departamento": "Canelones",
+  "detalle": "completa",
+  "directa": false,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/i498941",
+  "guid": "buscador-i498941",
+  "id": "i498941",
+  "origen": "buscador",
+  "procedimiento": "Licitación Abreviada 39/2026",
+  "publicada": "2026-12-21",
+  "tipo_comprador": "Intendencia",
+  "titulo": "Adquisición de una maquinaria vial del tipo retroexcavadora 0 km. destinada al Municipio de Migues, Departamento de Canelones"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [
+     {
       "cantidad": 1,
       "descripcion": "CONSTRUCCION DE PUENTE",
       "moneda": "UYU",
@@ -27,7 +1004,7 @@
   "procedimiento": "Licitación Abreviada 47/2026",
   "publicada": "2026-12-21",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Construcción de revestimiento de hormigón en acceso sureste de Puente TIATUCURA en camino departamental"
  },
  {
   "adjudicaciones": [
@@ -57,7 +1034,7 @@
   "procedimiento": "Compra Directa 289/2026",
   "publicada": "2026-12-17",
   "tipo_comprador": "Junta Departamental",
-  "titulo": ""
+  "titulo": "Contratación de vehículo con chofer para traslado a la ciudad de Montevideo, el día 04/12/2026"
  },
  {
   "adjudicaciones": [
@@ -87,7 +1064,7 @@
   "procedimiento": "Compra Directa 1212/2026",
   "publicada": "2026-12-17",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Caño de PVC"
  },
  {
   "adjudicaciones": [
@@ -131,7 +1108,7 @@
   "procedimiento": "Compra Directa 1185/2026",
   "publicada": "2026-12-17",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Baterías"
  },
  {
   "adjudicaciones": [
@@ -219,7 +1196,7 @@
   "procedimiento": "Compra Directa 1163/2026",
   "publicada": "2026-12-17",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Artículos eléctricos para Av. de los Iracundos"
  },
  {
   "adjudicaciones": [
@@ -263,7 +1240,7 @@
   "procedimiento": "Licitación Abreviada 45/2026",
   "publicada": "2026-12-17",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Adquisición de Caños Plásticos en P.E.A.D. Corrugados para Zona Oeste"
  },
  {
   "adjudicaciones": [
@@ -360,7 +1337,7 @@
   "procedimiento": "Compra Directa 1102/2026",
   "publicada": "2026-12-17",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Artículos de protección personal"
  },
  {
   "adjudicaciones": [
@@ -390,7 +1367,7 @@
   "procedimiento": "Compra Directa 1105/2026",
   "publicada": "2026-12-17",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Arena fina"
  },
  {
   "adjudicaciones": [
@@ -420,7 +1397,7 @@
   "procedimiento": "Licitación Abreviada 40/2026",
   "publicada": "2026-12-17",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "ADQUISICIÓN DE CANASTAS DE ALIMENTOS DE INTERÉS SOCIAL PARA DIABÉTICOS"
  },
  {
   "adjudicaciones": [
@@ -464,7 +1441,7 @@
   "procedimiento": "Licitación Abreviada 37/2026",
   "publicada": "2026-12-17",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Arrendamiento: 2 camiones con caja volcadora, 1000 horas cada uno. 1 camión cisterna, 1000 horas. 1 Cilindro neumático 1000 horas"
  },
  {
   "adjudicaciones": [
@@ -501,7 +1478,7 @@
   "procedimiento": "Licitación Abreviada 37/2026",
   "publicada": "2026-12-17",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Acondicionamiento y puesta en valor Rambla de Los Constituyentes-Carmelo"
  },
  {
   "adjudicaciones": [
@@ -531,7 +1508,7 @@
   "procedimiento": "Licitación Pública 8/2026",
   "publicada": "2026-12-17",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "a Intendencia Departamental de Florida convoca mediante el procedimiento de LICITACIÓN PUBLICA a Organizaciones No Gubernamentales (ONGs) , fundaciones, asociaciones civiles sin fines de lucro, que se encuentren interesadas en presentar ser"
  },
  {
   "adjudicaciones": [
@@ -561,7 +1538,7 @@
   "procedimiento": "Licitación Abreviada 28/2026",
   "publicada": "2026-12-17",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Adquisición de Piedra Triturada con entrega en destinos varios"
  },
  {
   "adjudicaciones": [
@@ -628,7 +1605,7 @@
   "procedimiento": "Concurso de Precios 98922/2026",
   "publicada": "2026-12-16",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "ARRENDAMIENTO DE 1 BULLDOZER PARA EL VERTEDERO DE REDUCTO"
  },
  {
   "adjudicaciones": [
@@ -681,7 +1658,7 @@
   "procedimiento": "Licitación Abreviada 36/2026",
   "publicada": "2026-12-16",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "ARRENDAMIENTO DE RETROEXCAVADORA; CAMIÓN CON VOLCADORA Y TOPADOR CON OPERARIOS Y COMBUSTIBLE"
  },
  {
   "adjudicaciones": [
@@ -711,7 +1688,7 @@
   "procedimiento": "Licitación Abreviada 35/2026",
   "publicada": "2026-12-16",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Provisión, fabricación, ajuste de diseño, ejecución e instalación en obra del sistema de cerramiento móvil perimetral para la nueva Feria de Artesanos de Plaza Artigas de Punta del Este.-"
  },
  {
   "adjudicaciones": [
@@ -762,7 +1739,7 @@
   "procedimiento": "Compra Directa 98371/2026",
   "publicada": "2026-12-15",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "ADQUISICION DE MOBILIARIO"
  },
  {
   "adjudicaciones": [
@@ -792,7 +1769,7 @@
   "procedimiento": "Compra Directa 879799/2026",
   "publicada": "2026-12-15",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "ADQUISICION DE BALDOSAS \"VEREDAS\""
  },
  {
   "adjudicaciones": [
@@ -822,7 +1799,7 @@
   "procedimiento": "Compra Directa 879790/2026",
   "publicada": "2026-12-15",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "MANO DE OBRA ELECTRICA PARA COMPLEJO DON BOSCO"
  },
  {
   "adjudicaciones": [
@@ -852,7 +1829,7 @@
   "procedimiento": "Compra Directa 288/2026",
   "publicada": "2026-12-15",
   "tipo_comprador": "Junta Departamental",
-  "titulo": ""
+  "titulo": "Contratación de vehículo con chofer para traslado a la ciudad de Montevideo, el día 03/12/2026"
  },
  {
   "adjudicaciones": [
@@ -996,7 +1973,7 @@
   "procedimiento": "Compra Directa 1096/2026",
   "publicada": "2026-12-15",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Artículos eléctricos"
  },
  {
   "adjudicaciones": [
@@ -1026,7 +2003,7 @@
   "procedimiento": "Compra Directa 1065/2026",
   "publicada": "2026-12-15",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Arrendamiento de retroexcavadora. CECOED"
  },
  {
   "adjudicaciones": [
@@ -1086,7 +2063,7 @@
   "procedimiento": "Compra Directa 1046/2026",
   "publicada": "2026-12-15",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Áridos y ladrillos para CECOED"
  },
  {
   "adjudicaciones": [
@@ -1116,7 +2093,55 @@
   "procedimiento": "Licitación Abreviada 26/2026",
   "publicada": "2026-12-15",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Adquisición de motos, para la Intendencia de Rio Negro"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [],
+    "empresa": "",
+    "fecha": "",
+    "monto_ficha": {
+     "UYU": 0.0
+    },
+    "montos_sin_impuestos": {}
+   }
+  ],
+  "comprador": "Intendencia de Río Negro",
+  "departamento": "Río Negro",
+  "directa": false,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375274",
+  "guid": "buscador-1375274",
+  "id": "1375274",
+  "origen": "buscador",
+  "procedimiento": "Licitación Abreviada 25/2026",
+  "publicada": "2026-12-15",
+  "tipo_comprador": "Intendencia",
+  "titulo": "Adquisición de camionetas, para la Intendencia de Rio Negro"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [],
+    "empresa": "",
+    "fecha": "",
+    "monto_ficha": {
+     "UYU": 0.0
+    },
+    "montos_sin_impuestos": {}
+   }
+  ],
+  "comprador": "Intendencia de Río Negro",
+  "departamento": "Río Negro",
+  "directa": false,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375267",
+  "guid": "buscador-1375267",
+  "id": "1375267",
+  "origen": "buscador",
+  "procedimiento": "Licitación Abreviada 24/2026",
+  "publicada": "2026-12-15",
+  "tipo_comprador": "Intendencia",
+  "titulo": "Adquisición de camiones doble cabina, para la Intendencia de Rio Negro"
  },
  {
   "adjudicaciones": [
@@ -1162,7 +2187,7 @@
   "procedimiento": "Licitación Abreviada 23/2026",
   "publicada": "2026-12-15",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Adquisición de equipos viales, para el Municipio de Young en el departamento de Río Negro"
  },
  {
   "adjudicaciones": [
@@ -1419,7 +2444,7 @@
   "procedimiento": "Licitación Abreviada 33/2026",
   "publicada": "2026-12-15",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Adquisición productos de limpieza (de acuerdo a lo que se detalla en Anexo II)"
  },
  {
   "adjudicaciones": [
@@ -1449,7 +2474,7 @@
   "procedimiento": "Licitación Abreviada 43/2026",
   "publicada": "2026-12-15",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Ejecución de obras de construcción de cordón cuneta, cordón simple, badenes de hormigón y de bacheo de pavimento de hormigón en el Departamento de Maldonado -"
  },
  {
   "adjudicaciones": [
@@ -1479,7 +2504,7 @@
   "procedimiento": "Licitación Abreviada 42/2026",
   "publicada": "2026-12-15",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Suministro y montaje de elementos de herrería a colocar en las oficinas de la Dirección General de Obras de la Intendencia de Maldonado.-"
  },
  {
   "adjudicaciones": [
@@ -1509,7 +2534,7 @@
   "procedimiento": "Licitación Abreviada 39/2026",
   "publicada": "2026-12-15",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Ejecución de obras correspondientes a veredas de hormigón en Avenida Tucumán de la ciudad de Piriápollis y en barrios pertenecientes al Municipio.-"
  },
  {
   "adjudicaciones": [
@@ -1539,7 +2564,7 @@
   "procedimiento": "Licitación Pública 1/2026",
   "publicada": "2026-12-15",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Proyecto Nuevo Paquete Estructural para las Avenidas Principales de la Ciudad de Fray Bentos en el depto. de Río Negro"
  },
  {
   "adjudicaciones": [
@@ -1629,7 +2654,7 @@
   "procedimiento": "Concurso de Precios 98924/2026",
   "publicada": "2026-12-14",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "ARRENDAMIENTO DE 1 (UNA) RETROEXCAVADORA PARA TRABAJOS EN LOS RAMEROS DE O. DE LAVALLE Y OTROS SITIOS DEL DEPTO"
  },
  {
   "adjudicaciones": [
@@ -1659,7 +2684,7 @@
   "procedimiento": "Licitación Abreviada 36755/2026",
   "publicada": "2026-12-14",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "LICITACION ABREVIADA PARA LA COMPRA DE CAMIONES CON CAJA VOLCADORA"
  },
  {
   "adjudicaciones": [
@@ -1689,7 +2714,7 @@
   "procedimiento": "Licitación Abreviada 44/2026",
   "publicada": "2026-12-14",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Ejecución de obras de veredas accesibles, cordón cuneta, y badenes de hormigón en el Departamento de Maldonado"
  },
  {
   "adjudicaciones": [
@@ -1747,7 +2772,55 @@
   "procedimiento": "Licitación Pública 2/2026",
   "publicada": "2026-12-14",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "ADQUISICION DE RECICLADORA DE PAVIMENTO"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [],
+    "empresa": "",
+    "fecha": "",
+    "monto_ficha": {
+     "UYU": 0.0
+    },
+    "montos_sin_impuestos": {}
+   }
+  ],
+  "comprador": "Intendencia de Flores",
+  "departamento": "Flores",
+  "directa": false,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386609",
+  "guid": "buscador-1386609",
+  "id": "1386609",
+  "origen": "buscador",
+  "procedimiento": "Llamado a Expresiones de Interés 3/2026",
+  "publicada": "2026-12-12",
+  "tipo_comprador": "Intendencia",
+  "titulo": "Prestar el servicio de seguridad, en el marco del 34° Festival del Lago de Andresito, a desarrollarse los días 15 y 16 de enero de 2027"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [],
+    "empresa": "",
+    "fecha": "",
+    "monto_ficha": {
+     "UYU": 0.0
+    },
+    "montos_sin_impuestos": {}
+   }
+  ],
+  "comprador": "Intendencia de Flores",
+  "departamento": "Flores",
+  "directa": false,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1383552",
+  "guid": "buscador-1383552",
+  "id": "1383552",
+  "origen": "buscador",
+  "procedimiento": "Llamado a Expresiones de Interés 2/2026",
+  "publicada": "2026-12-12",
+  "tipo_comprador": "Intendencia",
+  "titulo": "A solicitud del Comité Organizativo del 34° Festival del Lago de Andresito, llama a interesados para brindar el servicio de venta de entradas y sistema de ventas web, en el marco del Festival nombrado, a desarrollarse los días 15 y 16 de en"
  },
  {
   "adjudicaciones": [
@@ -1800,7 +2873,7 @@
   "procedimiento": "Licitación Abreviada 30/2026",
   "publicada": "2026-12-12",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Compra de hasta 63 uniformes de verano para el personal administrativo masculino"
  },
  {
   "adjudicaciones": [
@@ -1867,7 +2940,7 @@
   "procedimiento": "Compra Directa 98358/2026",
   "publicada": "2026-12-11",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "FUNDAS DE AGUA CON Y SIN GAS"
  },
  {
   "adjudicaciones": [
@@ -1897,7 +2970,7 @@
   "procedimiento": "Compra Directa 287/2026",
   "publicada": "2026-12-11",
   "tipo_comprador": "Junta Departamental",
-  "titulo": ""
+  "titulo": "Contratación de vehículo con chofer para traslado a la ciudad de Montevideo, el día 02/12/2026"
  },
  {
   "adjudicaciones": [
@@ -1941,7 +3014,31 @@
   "procedimiento": "Compra Directa 286/2026",
   "publicada": "2026-12-11",
   "tipo_comprador": "Junta Departamental",
-  "titulo": ""
+  "titulo": "Mantenimiento mensual de servidores, proxy y PCs de escritorio, - Soporte de equipamiento tecnológico y - Mantenimiento de sitio web y dominio"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [],
+    "empresa": "",
+    "fecha": "",
+    "monto_ficha": {
+     "UYU": 0.0
+    },
+    "montos_sin_impuestos": {}
+   }
+  ],
+  "comprador": "Intendencia de Tacuarembó",
+  "departamento": "Tacuarembó",
+  "directa": false,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1381733",
+  "guid": "buscador-1381733",
+  "id": "1381733",
+  "origen": "buscador",
+  "procedimiento": "Licitación Abreviada 46/2026",
+  "publicada": "2026-12-11",
+  "tipo_comprador": "Intendencia",
+  "titulo": "Concesión en arrendamiento de un local comercial ubicado en la Terminal de Ómnibus de Villa Ansina"
  },
  {
   "adjudicaciones": [
@@ -1971,7 +3068,7 @@
   "procedimiento": "Licitación Abreviada 48/2026",
   "publicada": "2026-12-11",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Realización de obras de pluviales e infraestructura anexa en la ciudad de Maldonado"
  },
  {
   "adjudicaciones": [
@@ -2001,7 +3098,7 @@
   "procedimiento": "Licitación Abreviada 47/2026",
   "publicada": "2026-12-11",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Ejecución de una alcantarilla tipo ¿H¿ en el sitio denominado ¿Paso Dutra¿, ubicado sobre el camino UYMA0402, de acuerdo con la designación establecida por el Ministerio de Transporte y Obras Públicas (MTOP)"
  },
  {
   "adjudicaciones": [
@@ -2061,7 +3158,7 @@
   "procedimiento": "Licitación Abreviada 23/2026",
   "publicada": "2026-12-11",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Contratación de servicios profesionales destinados a la elaboración de los Proyectos Ejecutivos de ampliación de las redes de agua potable y saneamiento y colector en distintas localidades del departamento de Tacuarembó"
  },
  {
   "adjudicaciones": [
@@ -2319,7 +3416,7 @@
   "procedimiento": "Compra Directa 96699/2026",
   "publicada": "2026-12-10",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "ADQUISICIÓN DE MATERIALES PARA MANTENIMIENTO DE ALUMBRADO"
  },
  {
   "adjudicaciones": [
@@ -2349,7 +3446,7 @@
   "procedimiento": "Compra Directa 285/2026",
   "publicada": "2026-12-10",
   "tipo_comprador": "Junta Departamental",
-  "titulo": ""
+  "titulo": "Contratación de vehículo con chofer para traslado a la ciudad de Montevideo, el día 02/12/2026"
  },
  {
   "adjudicaciones": [
@@ -2681,7 +3778,7 @@
   "procedimiento": "Compra Directa 1139/2026",
   "publicada": "2026-12-10",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "ALIMENTOS VARIOS NECESARIOS PARA CAIF NUEVO PAYSANDÚ. PERIODO DICIEMBRE"
  },
  {
   "adjudicaciones": [
@@ -3020,7 +4117,7 @@
   "procedimiento": "Compra Directa 1138/2026",
   "publicada": "2026-12-10",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "ALIMENTOS VARIOS NECESARIOS PARA CAIF NORTE. PERIODO DICIEMBRE"
  },
  {
   "adjudicaciones": [
@@ -4610,6 +5707,78 @@
  {
   "adjudicaciones": [
    {
+    "articulos": [],
+    "empresa": "",
+    "fecha": "",
+    "monto_ficha": {
+     "UYU": 0.0
+    },
+    "montos_sin_impuestos": {}
+   }
+  ],
+  "comprador": "Junta Departamental de Maldonado",
+  "departamento": "Maldonado",
+  "directa": false,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1340187",
+  "guid": "buscador-1340187",
+  "id": "1340187",
+  "origen": "buscador",
+  "procedimiento": "Licitación Abreviada 5/2026",
+  "publicada": "2026-12-10",
+  "tipo_comprador": "Junta Departamental",
+  "titulo": "Trabajos de adecuación, ampliación y reestructura edilicia en sede de la Junta de Maldonado"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [],
+    "empresa": "",
+    "fecha": "",
+    "monto_ficha": {
+     "UYU": 0.0
+    },
+    "montos_sin_impuestos": {}
+   }
+  ],
+  "comprador": "Junta Departamental de Maldonado",
+  "departamento": "Maldonado",
+  "directa": false,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1324564",
+  "guid": "buscador-1324564",
+  "id": "1324564",
+  "origen": "buscador",
+  "procedimiento": "Licitación Abreviada 3/2026",
+  "publicada": "2026-12-10",
+  "tipo_comprador": "Junta Departamental",
+  "titulo": "Prestación de servicio de cafetería y alimentación en la sede de la Corporación, integrando tres mozos y un telefonista"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [],
+    "empresa": "",
+    "fecha": "",
+    "monto_ficha": {
+     "UYU": 0.0
+    },
+    "montos_sin_impuestos": {}
+   }
+  ],
+  "comprador": "Junta Departamental de Maldonado",
+  "departamento": "Maldonado",
+  "directa": false,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1322472",
+  "guid": "buscador-1322472",
+  "id": "1322472",
+  "origen": "buscador",
+  "procedimiento": "Licitación Abreviada 2/2026",
+  "publicada": "2026-12-10",
+  "tipo_comprador": "Junta Departamental",
+  "titulo": "Contratación de trabajos de reparación integral de la fuente ubicada en el edificio institucional de la Junta Departamental de Maldonado, comprendiendo la totalidad de las tareas, materiales, mano de obra, equipos y procedimientos necesario"
+ },
+ {
+  "adjudicaciones": [
+   {
     "articulos": [
      {
       "cantidad": 1,
@@ -4733,6 +5902,30 @@
   "publicada": "2026-12-09",
   "tipo_comprador": "Intendencia",
   "titulo": ""
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [],
+    "empresa": "",
+    "fecha": "",
+    "monto_ficha": {
+     "UYU": 0.0
+    },
+    "montos_sin_impuestos": {}
+   }
+  ],
+  "comprador": "Junta Departamental de Salto",
+  "departamento": "Salto",
+  "directa": false,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1366171",
+  "guid": "buscador-1366171",
+  "id": "1366171",
+  "origen": "buscador",
+  "procedimiento": "Licitación Abreviada 29619/2026",
+  "publicada": "2026-12-09",
+  "tipo_comprador": "Junta Departamental",
+  "titulo": "LICITACION ABREVIADA PARA LA COMPRA DE CAMIONETAS PARA LA JUNTA DPTAL DE SALTO"
  },
  {
   "adjudicaciones": [
@@ -5247,7 +6440,7 @@
   "procedimiento": "Licitación Abreviada 32161/2026",
   "publicada": "2026-12-08",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "LICITACION ABREVIADA PARA EL SUMINISTRO, COLOCACIÒN Y LEVANTE DE VOLQUETAS DE RESIDUOS"
  },
  {
   "adjudicaciones": [
@@ -5277,7 +6470,31 @@
   "procedimiento": "Licitación Abreviada 22/2026",
   "publicada": "2026-12-08",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Consultora para la presentación de una oferta técnica y económica para la elaboración de un pliego de bases y condiciones generales para proceder a un llamado a Licitación Pública con destino a la Construcción del Parque Termal Iporá en Tac"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [],
+    "empresa": "",
+    "fecha": "",
+    "monto_ficha": {
+     "UYU": 0.0
+    },
+    "montos_sin_impuestos": {}
+   }
+  ],
+  "comprador": "Intendencia de Tacuarembó",
+  "departamento": "Tacuarembó",
+  "directa": false,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1330476",
+  "guid": "buscador-1330476",
+  "id": "1330476",
+  "origen": "buscador",
+  "procedimiento": "Licitación Abreviada 11/2026",
+  "publicada": "2026-12-08",
+  "tipo_comprador": "Intendencia",
+  "titulo": "Llamado a interesados a brindar servicio de hospedaje de hasta 30 estudiantes a nivel terciario del departamento de Tacuarembó de sexo femenino en la ciudad de Montevideo"
  },
  {
   "adjudicaciones": [
@@ -5665,7 +6882,7 @@
   "procedimiento": "Licitación Abreviada 16/2026",
   "publicada": "2026-12-07",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Explotación comercial y de servicios de Moteles y/o Parador ubicados en la ciudad de Nuevo Berlín, Departamento de Río Negro"
  },
  {
   "adjudicaciones": [
@@ -5792,7 +7009,7 @@
   "procedimiento": "Compra Directa 282/2026",
   "publicada": "2026-12-04",
   "tipo_comprador": "Junta Departamental",
-  "titulo": ""
+  "titulo": "Contratación de vehículo con chofer para traslado a Montevideo el día 27/11/2026"
  },
  {
   "adjudicaciones": [
@@ -6934,7 +8151,31 @@
   "procedimiento": "Licitación Abreviada 41/2026",
   "publicada": "2026-12-02",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "Adquisición de varillas (de acuerdo a Anexo II)"
+ },
+ {
+  "adjudicaciones": [
+   {
+    "articulos": [],
+    "empresa": "",
+    "fecha": "",
+    "monto_ficha": {
+     "UYU": 0.0
+    },
+    "montos_sin_impuestos": {}
+   }
+  ],
+  "comprador": "Junta Departamental de Artigas",
+  "departamento": "Artigas",
+  "directa": false,
+  "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1368272",
+  "guid": "buscador-1368272",
+  "id": "1368272",
+  "origen": "buscador",
+  "procedimiento": "Licitación Abreviada 2/2026",
+  "publicada": "2026-12-02",
+  "tipo_comprador": "Junta Departamental",
+  "titulo": "Contratación de servicios de transporte de pasajeros para el traslado de Ediles de la Junta Departamental de Artigas desde sus respectivos domicilios hasta la ciudad de Artigas"
  },
  {
   "adjudicaciones": [
@@ -7174,7 +8415,7 @@
   "procedimiento": "Licitación Abreviada 38701/2026",
   "publicada": "2026-12-01",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "LICITACION ABREVIADA PARA LA COMPRA DE HORMIGON C-250"
  },
  {
   "adjudicaciones": [
@@ -7211,7 +8452,7 @@
   "procedimiento": "Licitación Abreviada 29513/2026",
   "publicada": "2026-12-01",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "LICITACION ABREVIADA PARA LA EJECUCIÒN DE TRABAJOS DE BASE Y TRATAMIENTO BITUMINOSO EN ZONA SUR DE LA CIUDAD DE SALTO"
  },
  {
   "adjudicaciones": [
@@ -7241,6 +8482,6 @@
   "procedimiento": "Licitación Abreviada 22896/2026",
   "publicada": "2026-12-01",
   "tipo_comprador": "Intendencia",
-  "titulo": ""
+  "titulo": "LICITACION ABREVIADA PARA LA ORGANIZACIÒN DE EVENTOS Y ESPECTÀCULOS PÙBLICOS"
  }
 ]
