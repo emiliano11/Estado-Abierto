@@ -1,6 +1,6 @@
 {
  "alcance": "compras de Salto (intendencia y junta)",
- "cantidad": 6,
+ "cantidad": 5,
  "compras": [
   {
    "adjudicaciones": [
@@ -31,30 +31,6 @@
    "publicada": "2026-12-14",
    "tipo_comprador": "Intendencia",
    "titulo": "LICITACION ABREVIADA PARA LA COMPRA DE CAMIONES CON CAJA VOLCADORA"
-  },
-  {
-   "adjudicaciones": [
-    {
-     "articulos": [],
-     "empresa": "",
-     "fecha": "",
-     "monto_ficha": {
-      "UYU": 0.0
-     },
-     "montos_sin_impuestos": {}
-    }
-   ],
-   "comprador": "Junta Departamental de Salto",
-   "departamento": "Salto",
-   "directa": false,
-   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1366171",
-   "guid": "buscador-1366171",
-   "id": "1366171",
-   "origen": "buscador",
-   "procedimiento": "Licitación Abreviada 29619/2026",
-   "publicada": "2026-12-09",
-   "tipo_comprador": "Junta Departamental",
-   "titulo": "LICITACION ABREVIADA PARA LA COMPRA DE CAMIONETAS PARA LA JUNTA DPTAL DE SALTO"
   },
   {
    "adjudicaciones": [

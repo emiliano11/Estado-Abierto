@@ -42,24 +42,24 @@
  "hasta": "2026-12-21",
  "intendencias": [
   {
-   "compras": 2,
+   "compras": 1,
    "compras_directas": 0,
    "csv": "/datos/intendencias/artigas.csv",
    "departamento": "Artigas",
    "json": "/datos/intendencias/artigas.json",
    "monto_uyu": 3645600.0,
    "procedimiento_sin_confirmar": 0,
-   "total_ficha_uyu": 0.0
+   "total_ficha_uyu": 0
   },
   {
-   "compras": 10,
-   "compras_directas": 9,
+   "compras": 0,
+   "compras_directas": 0,
    "csv": "/datos/intendencias/canelones.csv",
    "departamento": "Canelones",
    "json": "/datos/intendencias/canelones.json",
-   "monto_uyu": 3271204.47,
+   "monto_uyu": 0,
    "procedimiento_sin_confirmar": 0,
-   "total_ficha_uyu": 326100.9
+   "total_ficha_uyu": 0
   },
   {
    "compras": 0,
@@ -92,14 +92,14 @@
    "total_ficha_uyu": 0
   },
   {
-   "compras": 6,
+   "compras": 4,
    "compras_directas": 0,
    "csv": "/datos/intendencias/flores.csv",
    "departamento": "Flores",
    "json": "/datos/intendencias/flores.json",
    "monto_uyu": 11819897.1,
    "procedimiento_sin_confirmar": 0,
-   "total_ficha_uyu": 0.0
+   "total_ficha_uyu": 0
   },
   {
    "compras": 3,
@@ -122,24 +122,24 @@
    "total_ficha_uyu": 0
   },
   {
-   "compras": 16,
+   "compras": 13,
    "compras_directas": 1,
    "csv": "/datos/intendencias/maldonado.csv",
    "departamento": "Maldonado",
    "json": "/datos/intendencias/maldonado.json",
    "monto_uyu": 62354186.3,
    "procedimiento_sin_confirmar": 0,
-   "total_ficha_uyu": 0.0
+   "total_ficha_uyu": 0
   },
   {
-   "compras": 38,
-   "compras_directas": 36,
+   "compras": 28,
+   "compras_directas": 26,
    "csv": "/datos/intendencias/montevideo.csv",
    "departamento": "Montevideo",
    "json": "/datos/intendencias/montevideo.json",
-   "monto_uyu": 49983392.14,
+   "monto_uyu": 48271250.51,
    "procedimiento_sin_confirmar": 0,
-   "total_ficha_uyu": 23425.14
+   "total_ficha_uyu": 0
   },
   {
    "compras": 47,
@@ -152,14 +152,14 @@
    "total_ficha_uyu": 0
   },
   {
-   "compras": 8,
+   "compras": 6,
    "compras_directas": 0,
    "csv": "/datos/intendencias/rio-negro.csv",
    "departamento": "Río Negro",
    "json": "/datos/intendencias/rio-negro.json",
    "monto_uyu": 90357689.54,
    "procedimiento_sin_confirmar": 0,
-   "total_ficha_uyu": 0.0
+   "total_ficha_uyu": 0
   },
   {
    "compras": 0,
@@ -182,14 +182,14 @@
    "total_ficha_uyu": 0
   },
   {
-   "compras": 6,
+   "compras": 5,
    "compras_directas": 0,
    "csv": "/datos/intendencias/salto.csv",
    "departamento": "Salto",
    "json": "/datos/intendencias/salto.json",
    "monto_uyu": 40162418.46,
    "procedimiento_sin_confirmar": 0,
-   "total_ficha_uyu": 0.0
+   "total_ficha_uyu": 0
   },
   {
    "compras": 0,
@@ -212,14 +212,14 @@
    "total_ficha_uyu": 0
   },
   {
-   "compras": 9,
+   "compras": 6,
    "compras_directas": 0,
    "csv": "/datos/intendencias/tacuarembo.csv",
    "departamento": "Tacuarembó",
    "json": "/datos/intendencias/tacuarembo.json",
    "monto_uyu": 18735085.9,
    "procedimiento_sin_confirmar": 0,
-   "total_ficha_uyu": 0.0
+   "total_ficha_uyu": 0
   },
   {
    "compras": 29,
@@ -235,14 +235,14 @@
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
  "meses": [
   {
-   "compras": 149,
+   "compras": 118,
    "csv": "/datos/meses/2026-12.csv",
    "json": "/datos/meses/2026-12.json",
    "mes": "2026-12",
-   "monto_uyu": 303739463.8
+   "monto_uyu": 298756117.7
   },
   {
-   "compras": 67,
+   "compras": 66,
    "csv": "/datos/meses/2026-11.csv",
    "json": "/datos/meses/2026-11.json",
    "mes": "2026-11",
@@ -253,7 +253,7 @@
  "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",
  "revisado": "21/12/2026",
  "todas": {
-  "compras": 216,
+  "compras": 184,
   "csv": "/datos/compras.csv",
   "json": "/datos/compras.json"
  },

@@ -1,55 +1,7 @@
 {
  "alcance": "compras de Flores (intendencia y junta)",
- "cantidad": 6,
+ "cantidad": 4,
  "compras": [
-  {
-   "adjudicaciones": [
-    {
-     "articulos": [],
-     "empresa": "",
-     "fecha": "",
-     "monto_ficha": {
-      "UYU": 0.0
-     },
-     "montos_sin_impuestos": {}
-    }
-   ],
-   "comprador": "Intendencia de Flores",
-   "departamento": "Flores",
-   "directa": false,
-   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386609",
-   "guid": "buscador-1386609",
-   "id": "1386609",
-   "origen": "buscador",
-   "procedimiento": "Llamado a Expresiones de Interés 3/2026",
-   "publicada": "2026-12-12",
-   "tipo_comprador": "Intendencia",
-   "titulo": "Prestar el servicio de seguridad, en el marco del 34° Festival del Lago de Andresito, a desarrollarse los días 15 y 16 de enero de 2027"
-  },
-  {
-   "adjudicaciones": [
-    {
-     "articulos": [],
-     "empresa": "",
-     "fecha": "",
-     "monto_ficha": {
-      "UYU": 0.0
-     },
-     "montos_sin_impuestos": {}
-    }
-   ],
-   "comprador": "Intendencia de Flores",
-   "departamento": "Flores",
-   "directa": false,
-   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1383552",
-   "guid": "buscador-1383552",
-   "id": "1383552",
-   "origen": "buscador",
-   "procedimiento": "Llamado a Expresiones de Interés 2/2026",
-   "publicada": "2026-12-12",
-   "tipo_comprador": "Intendencia",
-   "titulo": "A solicitud del Comité Organizativo del 34° Festival del Lago de Andresito, llama a interesados para brindar el servicio de venta de entradas y sistema de ventas web, en el marco del Festival nombrado, a desarrollarse los días 15 y 16 de en"
-  },
   {
    "adjudicaciones": [
     {

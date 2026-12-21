@@ -1,31 +1,7 @@
 {
  "alcance": "compras de Artigas (intendencia y junta)",
- "cantidad": 2,
+ "cantidad": 1,
  "compras": [
-  {
-   "adjudicaciones": [
-    {
-     "articulos": [],
-     "empresa": "",
-     "fecha": "",
-     "monto_ficha": {
-      "UYU": 0.0
-     },
-     "montos_sin_impuestos": {}
-    }
-   ],
-   "comprador": "Junta Departamental de Artigas",
-   "departamento": "Artigas",
-   "directa": false,
-   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1368272",
-   "guid": "buscador-1368272",
-   "id": "1368272",
-   "origen": "buscador",
-   "procedimiento": "Licitación Abreviada 2/2026",
-   "publicada": "2026-12-02",
-   "tipo_comprador": "Junta Departamental",
-   "titulo": "Contratación de servicios de transporte de pasajeros para el traslado de Ediles de la Junta Departamental de Artigas desde sus respectivos domicilios hasta la ciudad de Artigas"
-  },
   {
    "adjudicaciones": [
     {

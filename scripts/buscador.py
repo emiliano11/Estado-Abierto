@@ -31,7 +31,8 @@ MONEDAS = {"$": "UYU", "U$S": "USD", "UI": "UYI", "€": "EUR"}
 def direccion(inciso, desde, hasta, pagina=1):
     rango = urllib.parse.quote("%s 00:00:00_%s 23:59:59" % (desde, hasta))
     q = "tipo-pub/ADJ/inciso/%d/tipo-fecha/PUB/orden/ORD_PUB/tipo-orden/DESC/rango-fecha/%s" % (inciso, rango)
-    return BASE + ("buscar/" if pagina == 1 else "index/page/%d/" % pagina) + q
+    # "index/page/N" ignora los filtros y devuelve otra lista: hay que usar "buscar/page/N"
+    return BASE + "buscar/" + ("" if pagina == 1 else "page/%d/" % pagina) + q
 
 
 def textos(h):
@@ -55,8 +56,13 @@ def numero(s):
 
 def plata(s):
     """'U$S 22.900,00' -> ('USD', 22900.0). None si no se entiende."""
-    m = re.fullmatch(r"(\S+)\s*([\d.]+(?:,\d+)?)", s.strip())
+    m = re.fullmatch(r"(\S+)(?: B)?\s*([\d.]+(?:,\d+)?)", s.strip())  # "U$S B" es dólar billete
     return (MONEDAS[m.group(1)], numero(m.group(2))) if m and m.group(1) in MONEDAS else None
+
+
+def _objeto(s):
+    """Objeto de la compra. Algunas ponen ahí el texto de la resolución o un mail: eso no describe nada."""
+    return "" if re.search(r"VISTO:|@|^\W*(consultas|se adjuntan)\b", s, re.I) else s.strip(" .")[:240]
 
 
 def leer_lista(h, depto, departamento):
@@ -68,16 +74,20 @@ def leer_lista(h, depto, departamento):
         pub = re.search(r"Publicado:\s*(\d\d)/(\d\d)/(\d{4})", junto)
         proc = " ".join(textos(a.group(2))) if a else ""
         comprador = " ".join(textos(a.group(3))).split("|")[-1].strip() if a else ""
+        comprador = re.sub(r"\bde(?=[A-ZÁÉÍÓÚ])", "de ", comprador)  # ARCE escribe "deSoriano"
         quien = departamento(comprador)
         if not (a and pub and re.search(r"\d+/\d{4}$", proc) and quien and quien[0] == depto):
             malas += 1
+            continue
+        # las declaradas desiertas o sin efecto no son compras
+        if not re.search(r"\bAdjudicada (totalmente|parcialmente)", junto):
             continue
         objeto = re.search(r'<p class="buy-object">(.*?)</p>', b, re.S)
         montos = {}
         m = re.search(r"Monto adjudicado:(.*?)</p>", b, re.S)
         for s in re.findall(r"<strong>(.*?)</strong>", m.group(1) if m else "", re.S):
             v = plata(" ".join(textos(s)))
-            if v:
+            if v and v[1]:
                 montos[v[0]] = montos.get(v[0], 0) + v[1]
         d, me, an = pub.groups()
         buenas.append({
@@ -85,7 +95,7 @@ def leer_lista(h, depto, departamento):
             "origen": "buscador", "comprador": comprador, "departamento": depto, "tipo_comprador": quien[1],
             "publicada": "%s-%s-%s" % (an, me, d), "procedimiento": proc,
             "directa": proc.lower().startswith(("compra directa", "compra por excepci")),
-            "titulo": " ".join(textos(objeto.group(1))).strip(" .")[:240] if objeto else "",
+            "titulo": _objeto(" ".join(textos(objeto.group(1)))) if objeto else "",
             "adjudicaciones": [{"empresa": "", "fecha": "", "montos_sin_impuestos": {}, "monto_ficha": montos, "articulos": []}],
         })
     return buenas, malas
@@ -165,14 +175,14 @@ def bajar_todas(bajar, departamento, compras, ahora, carpeta_muestras, dias=35):
         desde = hasta - dt.timedelta(days=14 if depto in con_datos else dias)
         try:
             h = bajar(direccion(inciso, desde, hasta)).decode("utf-8", "replace")
-            hay = total(h)
+            hay, descartar = total(h), 0
             if hay == 0:
                 print("Buscador %s: 0 compras" % depto)
                 continue
             leidas, malas = leer_lista(h, depto, departamento)
-            if not leidas:
+            if not leidas and malas:
                 _muestra(carpeta_muestras, "lista-%d.html" % inciso, h)
-            if hay is None or not leidas:
+            if hay is None or (not leidas and malas):
                 print("Buscador %s: no entendí la página (dice %s). Muestra guardada." % (depto, hay))
                 continue
             for c in leidas[:2]:  # control contra la ficha oficial
@@ -184,6 +194,11 @@ def bajar_todas(bajar, departamento, compras, ahora, carpeta_muestras, dias=35):
                 time.sleep(PAUSA)
                 b, m = leer_lista(bajar(direccion(inciso, desde, hasta, p)).decode("utf-8", "replace"), depto, departamento)
                 leidas += b
+                if m == POR_PAGINA:  # una página entera sin entender: algo cambió, mejor frenar
+                    descartar += 1
+                    if descartar == 3:
+                        print("Buscador %s: tres páginas ilegibles, corto acá" % depto)
+                        break
                 malas += m
             unicas = {c["id"]: c for c in leidas}
             salida += unicas.values()

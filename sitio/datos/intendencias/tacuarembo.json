@@ -1,6 +1,6 @@
 {
  "alcance": "compras de Tacuarembó (intendencia y junta)",
- "cantidad": 9,
+ "cantidad": 6,
  "compras": [
   {
    "adjudicaciones": [
@@ -292,30 +292,6 @@
   {
    "adjudicaciones": [
     {
-     "articulos": [],
-     "empresa": "",
-     "fecha": "",
-     "monto_ficha": {
-      "UYU": 0.0
-     },
-     "montos_sin_impuestos": {}
-    }
-   ],
-   "comprador": "Intendencia de Tacuarembó",
-   "departamento": "Tacuarembó",
-   "directa": false,
-   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1381733",
-   "guid": "buscador-1381733",
-   "id": "1381733",
-   "origen": "buscador",
-   "procedimiento": "Licitación Abreviada 46/2026",
-   "publicada": "2026-12-11",
-   "tipo_comprador": "Intendencia",
-   "titulo": "Concesión en arrendamiento de un local comercial ubicado en la Terminal de Ómnibus de Villa Ansina"
-  },
-  {
-   "adjudicaciones": [
-    {
      "articulos": [
       {
        "cantidad": 1,
@@ -402,30 +378,6 @@
    "publicada": "2026-12-08",
    "tipo_comprador": "Intendencia",
    "titulo": "Consultora para la presentación de una oferta técnica y económica para la elaboración de un pliego de bases y condiciones generales para proceder a un llamado a Licitación Pública con destino a la Construcción del Parque Termal Iporá en Tac"
-  },
-  {
-   "adjudicaciones": [
-    {
-     "articulos": [],
-     "empresa": "",
-     "fecha": "",
-     "monto_ficha": {
-      "UYU": 0.0
-     },
-     "montos_sin_impuestos": {}
-    }
-   ],
-   "comprador": "Intendencia de Tacuarembó",
-   "departamento": "Tacuarembó",
-   "directa": false,
-   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1330476",
-   "guid": "buscador-1330476",
-   "id": "1330476",
-   "origen": "buscador",
-   "procedimiento": "Licitación Abreviada 11/2026",
-   "publicada": "2026-12-08",
-   "tipo_comprador": "Intendencia",
-   "titulo": "Llamado a interesados a brindar servicio de hospedaje de hasta 30 estudiantes a nivel terciario del departamento de Tacuarembó de sexo femenino en la ciudad de Montevideo"
   },
   {
    "adjudicaciones": [
@@ -528,30 +480,6 @@
    "publicada": "2026-11-26",
    "tipo_comprador": "Intendencia",
    "titulo": "ADQUISICION DE PIEDRA PARTIDA Nº 1 Y Nº 2"
-  },
-  {
-   "adjudicaciones": [
-    {
-     "articulos": [],
-     "empresa": "",
-     "fecha": "",
-     "monto_ficha": {
-      "UYU": 0.0
-     },
-     "montos_sin_impuestos": {}
-    }
-   ],
-   "comprador": "Intendencia de Tacuarembó",
-   "departamento": "Tacuarembó",
-   "directa": false,
-   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1379432",
-   "guid": "buscador-1379432",
-   "id": "1379432",
-   "origen": "buscador",
-   "procedimiento": "Licitación Abreviada 44/2026",
-   "publicada": "2026-11-24",
-   "tipo_comprador": "Intendencia",
-   "titulo": "Servicio de hospedaje de hasta 30 estudiantes de nivel terciario del departamento de Tacuarembó de sexo femenino, en la ciudad Montevideo para el año lectivo 2027"
   }
  ],
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",

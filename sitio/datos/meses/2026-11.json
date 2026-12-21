@@ -1,6 +1,6 @@
 {
  "alcance": "compras publicadas en 2026-11",
- "cantidad": 67,
+ "cantidad": 66,
  "compras": [
   {
    "adjudicaciones": [
@@ -2687,30 +2687,6 @@
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
-  },
-  {
-   "adjudicaciones": [
-    {
-     "articulos": [],
-     "empresa": "",
-     "fecha": "",
-     "monto_ficha": {
-      "UYU": 0.0
-     },
-     "montos_sin_impuestos": {}
-    }
-   ],
-   "comprador": "Intendencia de Tacuarembó",
-   "departamento": "Tacuarembó",
-   "directa": false,
-   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1379432",
-   "guid": "buscador-1379432",
-   "id": "1379432",
-   "origen": "buscador",
-   "procedimiento": "Licitación Abreviada 44/2026",
-   "publicada": "2026-11-24",
-   "tipo_comprador": "Intendencia",
-   "titulo": "Servicio de hospedaje de hasta 30 estudiantes de nivel terciario del departamento de Tacuarembó de sexo femenino, en la ciudad Montevideo para el año lectivo 2027"
   },
   {
    "adjudicaciones": [

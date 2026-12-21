@@ -1,6 +1,6 @@
 {
  "alcance": "compras de Río Negro (intendencia y junta)",
- "cantidad": 8,
+ "cantidad": 6,
  "compras": [
   {
    "adjudicaciones": [
@@ -31,54 +31,6 @@
    "publicada": "2026-12-15",
    "tipo_comprador": "Intendencia",
    "titulo": "Adquisición de motos, para la Intendencia de Rio Negro"
-  },
-  {
-   "adjudicaciones": [
-    {
-     "articulos": [],
-     "empresa": "",
-     "fecha": "",
-     "monto_ficha": {
-      "UYU": 0.0
-     },
-     "montos_sin_impuestos": {}
-    }
-   ],
-   "comprador": "Intendencia de Río Negro",
-   "departamento": "Río Negro",
-   "directa": false,
-   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375274",
-   "guid": "buscador-1375274",
-   "id": "1375274",
-   "origen": "buscador",
-   "procedimiento": "Licitación Abreviada 25/2026",
-   "publicada": "2026-12-15",
-   "tipo_comprador": "Intendencia",
-   "titulo": "Adquisición de camionetas, para la Intendencia de Rio Negro"
-  },
-  {
-   "adjudicaciones": [
-    {
-     "articulos": [],
-     "empresa": "",
-     "fecha": "",
-     "monto_ficha": {
-      "UYU": 0.0
-     },
-     "montos_sin_impuestos": {}
-    }
-   ],
-   "comprador": "Intendencia de Río Negro",
-   "departamento": "Río Negro",
-   "directa": false,
-   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375267",
-   "guid": "buscador-1375267",
-   "id": "1375267",
-   "origen": "buscador",
-   "procedimiento": "Licitación Abreviada 24/2026",
-   "publicada": "2026-12-15",
-   "tipo_comprador": "Intendencia",
-   "titulo": "Adquisición de camiones doble cabina, para la Intendencia de Rio Negro"
   },
   {
    "adjudicaciones": [

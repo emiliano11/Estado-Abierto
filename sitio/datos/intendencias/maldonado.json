@@ -1,6 +1,6 @@
 {
  "alcance": "compras de Maldonado (intendencia y junta)",
- "cantidad": 16,
+ "cantidad": 13,
  "compras": [
   {
    "adjudicaciones": [
@@ -241,78 +241,6 @@
    "publicada": "2026-12-10",
    "tipo_comprador": "Junta Departamental",
    "titulo": ""
-  },
-  {
-   "adjudicaciones": [
-    {
-     "articulos": [],
-     "empresa": "",
-     "fecha": "",
-     "monto_ficha": {
-      "UYU": 0.0
-     },
-     "montos_sin_impuestos": {}
-    }
-   ],
-   "comprador": "Junta Departamental de Maldonado",
-   "departamento": "Maldonado",
-   "directa": false,
-   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1340187",
-   "guid": "buscador-1340187",
-   "id": "1340187",
-   "origen": "buscador",
-   "procedimiento": "Licitación Abreviada 5/2026",
-   "publicada": "2026-12-10",
-   "tipo_comprador": "Junta Departamental",
-   "titulo": "Trabajos de adecuación, ampliación y reestructura edilicia en sede de la Junta de Maldonado"
-  },
-  {
-   "adjudicaciones": [
-    {
-     "articulos": [],
-     "empresa": "",
-     "fecha": "",
-     "monto_ficha": {
-      "UYU": 0.0
-     },
-     "montos_sin_impuestos": {}
-    }
-   ],
-   "comprador": "Junta Departamental de Maldonado",
-   "departamento": "Maldonado",
-   "directa": false,
-   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1324564",
-   "guid": "buscador-1324564",
-   "id": "1324564",
-   "origen": "buscador",
-   "procedimiento": "Licitación Abreviada 3/2026",
-   "publicada": "2026-12-10",
-   "tipo_comprador": "Junta Departamental",
-   "titulo": "Prestación de servicio de cafetería y alimentación en la sede de la Corporación, integrando tres mozos y un telefonista"
-  },
-  {
-   "adjudicaciones": [
-    {
-     "articulos": [],
-     "empresa": "",
-     "fecha": "",
-     "monto_ficha": {
-      "UYU": 0.0
-     },
-     "montos_sin_impuestos": {}
-    }
-   ],
-   "comprador": "Junta Departamental de Maldonado",
-   "departamento": "Maldonado",
-   "directa": false,
-   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1322472",
-   "guid": "buscador-1322472",
-   "id": "1322472",
-   "origen": "buscador",
-   "procedimiento": "Licitación Abreviada 2/2026",
-   "publicada": "2026-12-10",
-   "tipo_comprador": "Junta Departamental",
-   "titulo": "Contratación de trabajos de reparación integral de la fuente ubicada en el edificio institucional de la Junta Departamental de Maldonado, comprendiendo la totalidad de las tareas, materiales, mano de obra, equipos y procedimientos necesario"
   },
   {
    "adjudicaciones": [
