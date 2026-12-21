@@ -1,9 +1,121 @@
 {
  "alcance": "compras de Florida (intendencia y junta)",
- "cantidad": 0,
- "compras": [],
+ "cantidad": 3,
+ "compras": [
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "CONTRATACION DE EQUIPO MULTIDISCIPLINARIO",
+       "moneda": "UYU",
+       "precio_unitario": 4120050.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "EMANUEL IGLESIA INTERNACIONAL",
+     "fecha": "2026-12-07",
+     "montos_sin_impuestos": {
+      "UYU": 4120050.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Florida",
+   "departamento": "Florida",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1367848",
+   "guid": "adjudicacion-1367848",
+   "id": "1367848",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-17",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "LICENCIA DE SOFTWARE",
+       "moneda": "UYU",
+       "precio_unitario": 102459.02,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 1,
+       "descripcion": "INSTALACION DE SOFTWARE",
+       "moneda": "UYU",
+       "precio_unitario": 102459.02,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 44,
+       "descripcion": "MANTENIMIENTO DE SOFTWARE",
+       "moneda": "UYU",
+       "precio_unitario": 172131.14,
+       "unidad": "MENSUAL"
+      }
+     ],
+     "empresa": "MUNIDIGITAL SAS",
+     "fecha": "2026-10-23",
+     "montos_sin_impuestos": {
+      "UYU": 7778688.2
+     }
+    }
+   ],
+   "comprador": "Intendencia de Florida",
+   "departamento": "Florida",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1368759",
+   "guid": "adjudicacion-1368759",
+   "id": "1368759",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-11-24",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 6,
+       "descripcion": "CANASTA DE FRUTAS Y HORTALIZAS",
+       "moneda": "UYU",
+       "precio_unitario": 152358.8,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 2125,
+       "descripcion": "HUEVO DE GALLINA",
+       "moneda": "UYU",
+       "precio_unitario": 6.66,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "FENERIX SOCIEDAD ANONIMA",
+     "fecha": "2026-10-29",
+     "montos_sin_impuestos": {
+      "UYU": 928305.3
+     }
+    }
+   ],
+   "comprador": "Intendencia de Florida",
+   "departamento": "Florida",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1378648",
+   "guid": "adjudicacion-1378648",
+   "id": "1378648",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-11-19",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  }
+ ],
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
  "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",
- "revisado": "20/12/2026"
+ "revisado": "21/12/2026"
 }

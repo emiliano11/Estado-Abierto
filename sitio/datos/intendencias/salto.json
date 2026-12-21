@@ -1,9 +1,174 @@
 {
  "alcance": "compras de Salto (intendencia y junta)",
- "cantidad": 0,
- "compras": [],
+ "cantidad": 5,
+ "compras": [
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 2,
+       "descripcion": "CAMION CON CAJA VOLCADORA",
+       "moneda": "USD",
+       "precio_unitario": 74000.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "RABABAT SAS",
+     "fecha": "2026-12-07",
+     "montos_sin_impuestos": {
+      "USD": 148000.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Salto",
+   "departamento": "Salto",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1381168",
+   "guid": "adjudicacion-1381168",
+   "id": "1381168",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-14",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 18,
+       "descripcion": "ARRENDAMIENTO DE VOLQUETA",
+       "moneda": "UYU",
+       "precio_unitario": 448088.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 720,
+       "descripcion": "LEVANTE DE VOLQUETA",
+       "moneda": "UYU",
+       "precio_unitario": 4234.98,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "ECOCIRCULAR SAS",
+     "fecha": "2026-11-11",
+     "montos_sin_impuestos": {
+      "UYU": 11114769.6
+     }
+    }
+   ],
+   "comprador": "Intendencia de Salto",
+   "departamento": "Salto",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1371781",
+   "guid": "adjudicacion-1371781",
+   "id": "1371781",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-08",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1000,
+       "descripcion": "HORMIGON PREMEZCLADO",
+       "moneda": "UYU",
+       "precio_unitario": 9100.0,
+       "unidad": "M3"
+      }
+     ],
+     "empresa": "JOSE CUJO S A",
+     "fecha": "2026-11-25",
+     "montos_sin_impuestos": {
+      "UYU": 9100000.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Salto",
+   "departamento": "Salto",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1384346",
+   "guid": "adjudicacion-1384346",
+   "id": "1384346",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-01",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "TRATAMIENTO BITUMINOSO EN CALZADA",
+       "moneda": "UYU",
+       "precio_unitario": 8107000.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 1,
+       "descripcion": "TRATAMIENTO BITUMINOSO EN CALZADA",
+       "moneda": "UYU",
+       "precio_unitario": 607862.86,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "TAFAROL SOCIEDAD ANONIMA",
+     "fecha": "2026-09-10",
+     "montos_sin_impuestos": {
+      "UYU": 8714862.86
+     }
+    }
+   ],
+   "comprador": "Intendencia de Salto",
+   "departamento": "Salto",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1366060",
+   "guid": "adjudicacion-1366060",
+   "id": "1366060",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-01",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 12,
+       "descripcion": "SERVICIO INTEGRAL DE ORGANIZACION DE EVENTO",
+       "moneda": "UYU",
+       "precio_unitario": 936065.5,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "CERROS NATURALES SA",
+     "fecha": "2026-07-16",
+     "montos_sin_impuestos": {
+      "UYU": 11232786.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Salto",
+   "departamento": "Salto",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1351334",
+   "guid": "adjudicacion-1351334",
+   "id": "1351334",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-01",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  }
+ ],
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
  "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",
- "revisado": "20/12/2026"
+ "revisado": "21/12/2026"
 }

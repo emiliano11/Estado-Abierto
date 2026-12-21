@@ -1,9 +1,167 @@
 {
  "alcance": "compras de Flores (intendencia y junta)",
- "cantidad": 0,
- "compras": [],
+ "cantidad": 4,
+ "compras": [
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 126,
+       "descripcion": "CAMISA DE VESTIR DE MANGA LARGA PARA CABALLERO",
+       "moneda": "UYU",
+       "precio_unitario": 640.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 63,
+       "descripcion": "PANTALON DE VESTIR PARA CABALLERO",
+       "moneda": "UYU",
+       "precio_unitario": 890.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "RIVERMIND S A",
+     "fecha": "2026-11-19",
+     "montos_sin_impuestos": {
+      "UYU": 136710.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 63,
+       "descripcion": "BUZO DE VESTIR DE LANA PARA CABALLERO",
+       "moneda": "UYU",
+       "precio_unitario": 1781.8033,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "ALPUY GONZALEZ ADRIANA RAQUEL",
+     "fecha": "2026-11-19",
+     "montos_sin_impuestos": {
+      "UYU": 112253.61
+     }
+    }
+   ],
+   "comprador": "Intendencia de Flores",
+   "departamento": "Flores",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1382743",
+   "guid": "adjudicacion-1382743",
+   "id": "1382743",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-12",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 107,
+       "descripcion": "CARDIGAN PARA DAMA",
+       "moneda": "UYU",
+       "precio_unitario": 1899.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 214,
+       "descripcion": "REMERA DE MANGA CORTA PARA DAMA",
+       "moneda": "UYU",
+       "precio_unitario": 1429.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 107,
+       "descripcion": "PANTALON DE VESTIR PARA DAMA",
+       "moneda": "UYU",
+       "precio_unitario": 1890.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "ALPUY GONZALEZ ADRIANA RAQUEL",
+     "fecha": "2026-11-20",
+     "montos_sin_impuestos": {
+      "UYU": 711229.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Flores",
+   "departamento": "Flores",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1382685",
+   "guid": "adjudicacion-1382685",
+   "id": "1382685",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-11-26",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "EJECUCION DE PAVIMENTO",
+       "moneda": "UYU",
+       "precio_unitario": 9728556.9,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "BAMILIR SOCIEDAD ANONIMA",
+     "fecha": "2026-11-09",
+     "montos_sin_impuestos": {
+      "UYU": 9728556.9
+     }
+    }
+   ],
+   "comprador": "Intendencia de Flores",
+   "departamento": "Flores",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1378600",
+   "guid": "adjudicacion-1378600",
+   "id": "1378600",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-11-25",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "COLOCACION DE CERRAMIENTO",
+       "moneda": "UYU",
+       "precio_unitario": 1131147.59,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "GIMENEZ BARRAGAN DARWIN GUZMAN",
+     "fecha": "2026-10-16",
+     "montos_sin_impuestos": {
+      "UYU": 1131147.59
+     }
+    }
+   ],
+   "comprador": "Intendencia de Flores",
+   "departamento": "Flores",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1371448",
+   "guid": "adjudicacion-1371448",
+   "id": "1371448",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-11-25",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  }
+ ],
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
  "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",
- "revisado": "20/12/2026"
+ "revisado": "21/12/2026"
 }

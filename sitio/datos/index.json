@@ -35,17 +35,17 @@
   "titulo": "Objeto de la compra"
  },
  "contacto": "estadoabiertouy@gmail.com",
- "desde": null,
+ "desde": "2026-11-17",
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
- "hasta": null,
+ "hasta": "2026-12-21",
  "intendencias": [
   {
-   "compras": 0,
-   "compras_directas": 0,
+   "compras": 1,
+   "compras_directas": 1,
    "csv": "/datos/intendencias/artigas.csv",
    "departamento": "Artigas",
    "json": "/datos/intendencias/artigas.json",
-   "monto_uyu": 0
+   "monto_uyu": 3645600.0
   },
   {
    "compras": 0,
@@ -64,12 +64,12 @@
    "monto_uyu": 0
   },
   {
-   "compras": 0,
-   "compras_directas": 0,
+   "compras": 42,
+   "compras_directas": 42,
    "csv": "/datos/intendencias/colonia.csv",
    "departamento": "Colonia",
    "json": "/datos/intendencias/colonia.json",
-   "monto_uyu": 0
+   "monto_uyu": 44026733.01
   },
   {
    "compras": 0,
@@ -80,20 +80,20 @@
    "monto_uyu": 0
   },
   {
-   "compras": 0,
-   "compras_directas": 0,
+   "compras": 4,
+   "compras_directas": 4,
    "csv": "/datos/intendencias/flores.csv",
    "departamento": "Flores",
    "json": "/datos/intendencias/flores.json",
-   "monto_uyu": 0
+   "monto_uyu": 11819897.1
   },
   {
-   "compras": 0,
-   "compras_directas": 0,
+   "compras": 3,
+   "compras_directas": 3,
    "csv": "/datos/intendencias/florida.csv",
    "departamento": "Florida",
    "json": "/datos/intendencias/florida.json",
-   "monto_uyu": 0
+   "monto_uyu": 12827043.5
   },
   {
    "compras": 0,
@@ -104,36 +104,36 @@
    "monto_uyu": 0
   },
   {
-   "compras": 0,
-   "compras_directas": 0,
+   "compras": 13,
+   "compras_directas": 13,
    "csv": "/datos/intendencias/maldonado.csv",
    "departamento": "Maldonado",
    "json": "/datos/intendencias/maldonado.json",
-   "monto_uyu": 0
+   "monto_uyu": 62354186.3
   },
   {
-   "compras": 0,
-   "compras_directas": 0,
+   "compras": 28,
+   "compras_directas": 28,
    "csv": "/datos/intendencias/montevideo.csv",
    "departamento": "Montevideo",
    "json": "/datos/intendencias/montevideo.json",
-   "monto_uyu": 0
+   "monto_uyu": 48271250.51
   },
   {
-   "compras": 0,
-   "compras_directas": 0,
+   "compras": 47,
+   "compras_directas": 47,
    "csv": "/datos/intendencias/paysandu.csv",
    "departamento": "Paysandú",
    "json": "/datos/intendencias/paysandu.json",
-   "monto_uyu": 0
+   "monto_uyu": 32296852.89
   },
   {
-   "compras": 0,
-   "compras_directas": 0,
+   "compras": 6,
+   "compras_directas": 6,
    "csv": "/datos/intendencias/rio-negro.csv",
    "departamento": "Río Negro",
    "json": "/datos/intendencias/rio-negro.json",
-   "monto_uyu": 0
+   "monto_uyu": 90357689.54
   },
   {
    "compras": 0,
@@ -152,12 +152,12 @@
    "monto_uyu": 0
   },
   {
-   "compras": 0,
-   "compras_directas": 0,
+   "compras": 5,
+   "compras_directas": 5,
    "csv": "/datos/intendencias/salto.csv",
    "departamento": "Salto",
    "json": "/datos/intendencias/salto.json",
-   "monto_uyu": 0
+   "monto_uyu": 40162418.46
   },
   {
    "compras": 0,
@@ -176,29 +176,44 @@
    "monto_uyu": 0
   },
   {
-   "compras": 0,
-   "compras_directas": 0,
+   "compras": 6,
+   "compras_directas": 6,
    "csv": "/datos/intendencias/tacuarembo.csv",
    "departamento": "Tacuarembó",
    "json": "/datos/intendencias/tacuarembo.json",
-   "monto_uyu": 0
+   "monto_uyu": 18735085.9
   },
   {
-   "compras": 0,
-   "compras_directas": 0,
+   "compras": 29,
+   "compras_directas": 29,
    "csv": "/datos/intendencias/treinta-y-tres.csv",
    "departamento": "Treinta y Tres",
    "json": "/datos/intendencias/treinta-y-tres.json",
-   "monto_uyu": 0
+   "monto_uyu": 8859819.18
   }
  ],
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
- "meses": [],
+ "meses": [
+  {
+   "compras": 118,
+   "csv": "/datos/meses/2026-12.csv",
+   "json": "/datos/meses/2026-12.json",
+   "mes": "2026-12",
+   "monto_uyu": 298756117.7
+  },
+  {
+   "compras": 66,
+   "csv": "/datos/meses/2026-11.csv",
+   "json": "/datos/meses/2026-11.json",
+   "mes": "2026-11",
+   "monto_uyu": 74600458.69
+  }
+ ],
  "nombre": "Estado Abierto: compras de las intendencias y juntas departamentales de Uruguay",
  "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",
- "revisado": "20/12/2026",
+ "revisado": "21/12/2026",
  "todas": {
-  "compras": 0,
+  "compras": 184,
   "csv": "/datos/compras.csv",
   "json": "/datos/compras.json"
  },

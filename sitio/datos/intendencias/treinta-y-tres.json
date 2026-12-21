@@ -1,9 +1,1054 @@
 {
  "alcance": "compras de Treinta y Tres (intendencia y junta)",
- "cantidad": 0,
- "compras": [],
+ "cantidad": 29,
+ "compras": [
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "TRANSPORTE CON CHOFER",
+       "moneda": "UYU",
+       "precio_unitario": 13636.36,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "NELSON PEREIRA SRL",
+     "fecha": "2026-12-04",
+     "montos_sin_impuestos": {
+      "UYU": 13636.36
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1396285",
+   "guid": "adjudicacion-1396285",
+   "id": "1396285",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-17",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "ACEITE COMESTIBLE",
+       "moneda": "UYU",
+       "precio_unitario": 1236.35,
+       "unidad": "BOTELLA"
+      }
+     ],
+     "empresa": "PEÑA LUZARDO JULIO CESAR Y BARBOZA PIRIZ MARTA",
+     "fecha": "2026-12-15",
+     "montos_sin_impuestos": {
+      "UYU": 1236.35
+     }
+    }
+   ],
+   "comprador": "Intendencia de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1382165",
+   "guid": "adjudicacion-1382165",
+   "id": "1382165",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-17",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 2000,
+       "descripcion": "ARRENDAMIENTO DE CAMION CON CAJA VOLCADORA",
+       "moneda": "UYU",
+       "precio_unitario": 1000.0,
+       "unidad": "HORA"
+      },
+      {
+       "cantidad": 1000,
+       "descripcion": "ARRENDAMIENTO DE CAMION CISTERNA",
+       "moneda": "UYU",
+       "precio_unitario": 1000.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 1000,
+       "descripcion": "ARRENDAMIENTO DE CILINDRO NEUMATICO",
+       "moneda": "UYU",
+       "precio_unitario": 2800.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "SOSA NIEVES NELMA SILVANA",
+     "fecha": "2026-12-14",
+     "montos_sin_impuestos": {
+      "UYU": 5800000.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1381454",
+   "guid": "adjudicacion-1381454",
+   "id": "1381454",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-17",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 300,
+       "descripcion": "ARRENDAMIENTO DE CAMION CON CAJA VOLCADORA",
+       "moneda": "UYU",
+       "precio_unitario": 1050.0,
+       "unidad": "HORA"
+      },
+      {
+       "cantidad": 200,
+       "descripcion": "SERVICIO DE BULLDOZER CON MAQUINISTA INCLUIDO",
+       "moneda": "UYU",
+       "precio_unitario": 4500.0,
+       "unidad": "HORA"
+      }
+     ],
+     "empresa": "CABRERA GRAÑA WALTER HUGO",
+     "fecha": "2026-12-14",
+     "montos_sin_impuestos": {
+      "UYU": 1215000.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 300,
+       "descripcion": "ARRENDAMIENTO DE PALA CARGADORA RETROEXCAVADORA",
+       "moneda": "UYU",
+       "precio_unitario": 1200.0,
+       "unidad": "HORA"
+      }
+     ],
+     "empresa": "\"IRDASIL S.R.L.\"",
+     "fecha": "2026-12-14",
+     "montos_sin_impuestos": {
+      "UYU": 360000.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1380054",
+   "guid": "adjudicacion-1380054",
+   "id": "1380054",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-16",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "TRANSPORTE CON CHOFER",
+       "moneda": "UYU",
+       "precio_unitario": 13636.36,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "\"RESURGE 33 S.R.L.\"",
+     "fecha": "2026-12-02",
+     "montos_sin_impuestos": {
+      "UYU": 13636.36
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1394540",
+   "guid": "adjudicacion-1394540",
+   "id": "1394540",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-15",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "RECICLADORA Y ESTABILIZADORA DE SUELO",
+       "moneda": "USD",
+       "precio_unitario": 525000.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 1,
+       "descripcion": "RECICLADORA Y ESTABILIZADORA DE SUELO",
+       "moneda": "USD",
+       "precio_unitario": 107000.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 1,
+       "descripcion": "RECICLADORA Y ESTABILIZADORA DE SUELO",
+       "moneda": "USD",
+       "precio_unitario": 62500.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 400,
+       "descripcion": "RECICLADORA Y ESTABILIZADORA DE SUELO",
+       "moneda": "USD",
+       "precio_unitario": 8.5,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 1,
+       "descripcion": "RECICLADORA Y ESTABILIZADORA DE SUELO",
+       "moneda": "USD",
+       "precio_unitario": 15000.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "NANTIVES SOCIEDAD ANONIMA",
+     "fecha": "2026-11-23",
+     "montos_sin_impuestos": {
+      "USD": 712900.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1355446",
+   "guid": "adjudicacion-1355446",
+   "id": "1355446",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-14",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "TRANSPORTE CON CHOFER",
+       "moneda": "UYU",
+       "precio_unitario": 13636.36,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "GONZALEZ SANTANA LUIS ALBERTO",
+     "fecha": "2026-12-02",
+     "montos_sin_impuestos": {
+      "UYU": 13636.36
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1394521",
+   "guid": "adjudicacion-1394521",
+   "id": "1394521",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-11",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "ALOJAMIENTO DE PAGINA WEB",
+       "moneda": "UYU",
+       "precio_unitario": 9919.6721,
+       "unidad": "MES"
+      },
+      {
+       "cantidad": 1,
+       "descripcion": "MANTENIMIENTO DE HARDWARE",
+       "moneda": "UYU",
+       "precio_unitario": 8790.9836,
+       "unidad": "MENSUAL"
+      },
+      {
+       "cantidad": 1,
+       "descripcion": "ADMINISTRACION DE SERVIDORES",
+       "moneda": "UYU",
+       "precio_unitario": 11556.5574,
+       "unidad": "MENSUAL"
+      }
+     ],
+     "empresa": "BREMERI S A",
+     "fecha": "2026-12-01",
+     "montos_sin_impuestos": {
+      "UYU": 30267.21
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1394414",
+   "guid": "adjudicacion-1394414",
+   "id": "1394414",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-11",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "TRANSPORTE CON CHOFER",
+       "moneda": "UYU",
+       "precio_unitario": 13636.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "COSTA MAGALLANES JULIO DARIO",
+     "fecha": "2026-12-01",
+     "montos_sin_impuestos": {
+      "UYU": 13636.0
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391908",
+   "guid": "adjudicacion-1391908",
+   "id": "1391908",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-10",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "TRANSPORTE CON CHOFER",
+       "moneda": "UYU",
+       "precio_unitario": 13636.36,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "GONZALEZ SANTANA LUIS ALBERTO",
+     "fecha": "2026-11-26",
+     "montos_sin_impuestos": {
+      "UYU": 13636.36
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391011",
+   "guid": "adjudicacion-1391011",
+   "id": "1391011",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-04",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "LUMINARIA DE USO INDUSTRIAL",
+       "moneda": "UYU",
+       "precio_unitario": 39126.8,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "SUDEL SOCIEDAD ANONIMA",
+     "fecha": "2026-12-03",
+     "montos_sin_impuestos": {
+      "UYU": 39126.8
+     }
+    }
+   ],
+   "comprador": "Intendencia de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1385242",
+   "guid": "adjudicacion-1385242",
+   "id": "1385242",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-04",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 420,
+       "descripcion": "GUIA DE LUCES LED",
+       "moneda": "UYU",
+       "precio_unitario": 1440.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 1500,
+       "descripcion": "CUERDA NAUTICA",
+       "moneda": "UYU",
+       "precio_unitario": 7.4,
+       "unidad": "M"
+      }
+     ],
+     "empresa": "EL CABEZON S R L",
+     "fecha": "2026-12-03",
+     "montos_sin_impuestos": {
+      "UYU": 615900.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 1000,
+       "descripcion": "CABLE FORRADO SUPERPLASTICO",
+       "moneda": "UYU",
+       "precio_unitario": 19.2,
+       "unidad": "M"
+      },
+      {
+       "cantidad": 500,
+       "descripcion": "CABLE GEMELO",
+       "moneda": "UYU",
+       "precio_unitario": 16.5,
+       "unidad": "M"
+      }
+     ],
+     "empresa": "SUDEL SOCIEDAD ANONIMA",
+     "fecha": "2026-12-03",
+     "montos_sin_impuestos": {
+      "UYU": 27450.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 20000,
+       "descripcion": "PRECINTO DE PLASTICO",
+       "moneda": "UYU",
+       "precio_unitario": 0.2,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "ALPHAMEDICALUY SAS",
+     "fecha": "2026-12-03",
+     "montos_sin_impuestos": {
+      "UYU": 4000.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1384292",
+   "guid": "adjudicacion-1384292",
+   "id": "1384292",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-04",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 2,
+       "descripcion": "PARLANTE",
+       "moneda": "UYU",
+       "precio_unitario": 62295.082,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 2,
+       "descripcion": "CAJA ACTIVA",
+       "moneda": "UYU",
+       "precio_unitario": 32786.8852,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 2,
+       "descripcion": "MICROFONO INALAMBRICO",
+       "moneda": "UYU",
+       "precio_unitario": 40163.9344,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "DEKANIL SOCIEDAD ANONIMA",
+     "fecha": "2026-12-02",
+     "montos_sin_impuestos": {
+      "UYU": 270491.8
+     }
+    }
+   ],
+   "comprador": "Intendencia de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1380050",
+   "guid": "adjudicacion-1380050",
+   "id": "1380050",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-03",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 120,
+       "descripcion": "AGUA MINERAL",
+       "moneda": "UYU",
+       "precio_unitario": 45.46,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "SELLANES FERRADA SERGIO ARIEL",
+     "fecha": "2026-11-30",
+     "montos_sin_impuestos": {
+      "UYU": 5455.2
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391297",
+   "guid": "adjudicacion-1391297",
+   "id": "1391297",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-02",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "CAMION BAROMETRICA",
+       "moneda": "USD",
+       "precio_unitario": 49000.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "COMPAÑIA URUVIAL S.A.S.",
+     "fecha": "2026-11-30",
+     "montos_sin_impuestos": {
+      "USD": 49000.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1365596",
+   "guid": "adjudicacion-1365596",
+   "id": "1365596",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-02",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "GARRAFA PARA GAS REFRIGERANTE",
+       "moneda": "UYU",
+       "precio_unitario": 8500.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "CATICHA ROSAS ALBERTO LEONARDO",
+     "fecha": "2026-11-26",
+     "montos_sin_impuestos": {
+      "UYU": 8500.0
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391016",
+   "guid": "adjudicacion-1391016",
+   "id": "1391016",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-01",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "TRANSPORTE CON CHOFER",
+       "moneda": "UYU",
+       "precio_unitario": 13636.36,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "NOCEDO SILVA ROBERTO",
+     "fecha": "2026-11-26",
+     "montos_sin_impuestos": {
+      "UYU": 13636.36
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391005",
+   "guid": "adjudicacion-1391005",
+   "id": "1391005",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-12-01",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 2,
+       "descripcion": "MEDIAS CAN-CAN DE MALLA FINA PARA DAMA",
+       "moneda": "UYU",
+       "precio_unitario": 900.4098,
+       "unidad": "PAR"
+      },
+      {
+       "cantidad": 2,
+       "descripcion": "MEDIAS CAN-CAN DE MALLA FINA PARA DAMA",
+       "moneda": "UYU",
+       "precio_unitario": 527.459,
+       "unidad": "PAR"
+      },
+      {
+       "cantidad": 2,
+       "descripcion": "MEDIAS CAN-CAN DE MALLA FINA PARA DAMA",
+       "moneda": "UYU",
+       "precio_unitario": 900.4098,
+       "unidad": "PAR"
+      },
+      {
+       "cantidad": 1,
+       "descripcion": "MEDIAS CAN-CAN DE MALLA FINA PARA DAMA",
+       "moneda": "UYU",
+       "precio_unitario": 239.2213,
+       "unidad": "PAR"
+      },
+      {
+       "cantidad": 1,
+       "descripcion": "MEDIAS CAN-CAN DE MALLA FINA PARA DAMA",
+       "moneda": "UYU",
+       "precio_unitario": 527.459,
+       "unidad": "PAR"
+      }
+     ],
+     "empresa": "EL HOGAR DE LAS MEDIAS S A",
+     "fecha": "2026-11-27",
+     "montos_sin_impuestos": {
+      "UYU": 5423.24
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390228",
+   "guid": "adjudicacion-1390228",
+   "id": "1390228",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-11-27",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "TRANSPORTE CON CHOFER",
+       "moneda": "UYU",
+       "precio_unitario": 13636.36,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "NOCEDO SILVA ROBERTO",
+     "fecha": "2026-11-25",
+     "montos_sin_impuestos": {
+      "UYU": 13636.36
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390202",
+   "guid": "adjudicacion-1390202",
+   "id": "1390202",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-11-27",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "TRANSPORTE CON CHOFER",
+       "moneda": "UYU",
+       "precio_unitario": 14000.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "GOICOECHEA PIMIENTA OSCAR MARIANO",
+     "fecha": "2026-11-16",
+     "montos_sin_impuestos": {
+      "UYU": 14000.0
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390196",
+   "guid": "adjudicacion-1390196",
+   "id": "1390196",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-11-27",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 2,
+       "descripcion": "CARTEL LUMINOSO",
+       "moneda": "UYU",
+       "precio_unitario": 142198.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "CASSERES LINO ALBERTO",
+     "fecha": "2026-11-25",
+     "montos_sin_impuestos": {
+      "UYU": 284396.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1378674",
+   "guid": "adjudicacion-1378674",
+   "id": "1378674",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-11-26",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "TRANSPORTE CON CHOFER",
+       "moneda": "UYU",
+       "precio_unitario": 13636.36,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "NOCEDO SILVA ROBERTO",
+     "fecha": "2026-11-20",
+     "montos_sin_impuestos": {
+      "UYU": 13636.36
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1389208",
+   "guid": "adjudicacion-1389208",
+   "id": "1389208",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-11-24",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "TRANSPORTE CON CHOFER",
+       "moneda": "UYU",
+       "precio_unitario": 13636.36,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "GONZALEZ SANTANA LUIS ALBERTO",
+     "fecha": "2026-11-16",
+     "montos_sin_impuestos": {
+      "UYU": 13636.36
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1389181",
+   "guid": "adjudicacion-1389181",
+   "id": "1389181",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-11-24",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 3,
+       "descripcion": "AGUA MINERAL",
+       "moneda": "UYU",
+       "precio_unitario": 499.18,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 60,
+       "descripcion": "AGUA MINERAL",
+       "moneda": "UYU",
+       "precio_unitario": 45.46,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "SELLANES FERRADA SERGIO ARIEL",
+     "fecha": "2026-11-18",
+     "montos_sin_impuestos": {
+      "UYU": 4225.14
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1389011",
+   "guid": "adjudicacion-1389011",
+   "id": "1389011",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-11-24",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "SERVICIO DE ALOJAMIENTO",
+       "moneda": "USD",
+       "precio_unitario": 54.5455,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "HOTELES TURISTICOS S A",
+     "fecha": "2026-11-16",
+     "montos_sin_impuestos": {
+      "USD": 54.55
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387966",
+   "guid": "adjudicacion-1387966",
+   "id": "1387966",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-11-19",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "TRANSPORTE CON CHOFER",
+       "moneda": "UYU",
+       "precio_unitario": 13636.36,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "GONZALEZ SANTANA LUIS ALBERTO",
+     "fecha": "2026-11-13",
+     "montos_sin_impuestos": {
+      "UYU": 13636.36
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387584",
+   "guid": "adjudicacion-1387584",
+   "id": "1387584",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-11-18",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "ARRENDAMIENTO DE AUTOMOVIL",
+       "moneda": "UYU",
+       "precio_unitario": 10711.48,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "SOSA PABLO",
+     "fecha": "2026-11-12",
+     "montos_sin_impuestos": {
+      "UYU": 10711.48
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387258",
+   "guid": "adjudicacion-1387258",
+   "id": "1387258",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-11-17",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "TRANSPORTE CON CHOFER",
+       "moneda": "UYU",
+       "precio_unitario": 13636.36,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "NOCEDO SILVA ROBERTO",
+     "fecha": "2026-11-12",
+     "montos_sin_impuestos": {
+      "UYU": 13636.36
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387236",
+   "guid": "adjudicacion-1387236",
+   "id": "1387236",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-11-17",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "TRANSPORTE CON CHOFER",
+       "moneda": "UYU",
+       "precio_unitario": 13636.36,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "\"RESURGE 33 S.R.L.\"",
+     "fecha": "2026-11-13",
+     "montos_sin_impuestos": {
+      "UYU": 13636.36
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387202",
+   "guid": "adjudicacion-1387202",
+   "id": "1387202",
+   "procedimiento": "Compra directa",
+   "publicada": "2026-11-17",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  }
+ ],
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
  "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",
- "revisado": "20/12/2026"
+ "revisado": "21/12/2026"
 }
