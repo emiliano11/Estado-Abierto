@@ -69,11 +69,11 @@
    ],
    "comprador": "Intendencia de Río Negro",
    "departamento": "Río Negro",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375252",
    "guid": "adjudicacion-1375252",
    "id": "1375252",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 23/2026",
    "publicada": "2026-12-15",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -145,11 +145,11 @@
    ],
    "comprador": "Intendencia de Río Negro",
    "departamento": "Río Negro",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1365644",
    "guid": "adjudicacion-1365644",
    "id": "1365644",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 16/2026",
    "publicada": "2026-12-07",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -182,11 +182,11 @@
    ],
    "comprador": "Intendencia de Río Negro",
    "departamento": "Río Negro",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1366309",
    "guid": "adjudicacion-1366309",
    "id": "1366309",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 20/2026",
    "publicada": "2026-11-20",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -233,11 +233,11 @@
    ],
    "comprador": "Intendencia de Río Negro",
    "departamento": "Río Negro",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1370043",
    "guid": "adjudicacion-1370043",
    "id": "1370043",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 21/2026",
    "publicada": "2026-11-18",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -246,5 +246,5 @@
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
  "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",
- "revisado": "21/12/2026"
+ "revisado": "28/12/2026"
 }

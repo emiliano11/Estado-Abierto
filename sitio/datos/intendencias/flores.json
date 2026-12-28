@@ -1,7 +1,187 @@
 {
  "alcance": "compras de Flores (intendencia y junta)",
- "cantidad": 4,
+ "cantidad": 10,
  "compras": [
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "SERVICIO DE ILUMINACION DE EVENTO",
+       "moneda": "UYU",
+       "precio_unitario": 398583.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "EPIBOX SAS",
+     "fecha": "2026-12-14",
+     "montos_sin_impuestos": {
+      "UYU": 398583.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Flores",
+   "departamento": "Flores",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386603",
+   "guid": "adjudicacion-1386603",
+   "id": "1386603",
+   "procedimiento": "Licitación Abreviada 40/2026",
+   "publicada": "2026-12-22",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "EJECUCION DE PAVIMENTO",
+       "moneda": "UYU",
+       "precio_unitario": 8135066.92,
+       "unidad": "M2"
+      }
+     ],
+     "empresa": "INCOCI S A",
+     "fecha": "2026-12-08",
+     "montos_sin_impuestos": {
+      "UYU": 8135066.92
+     }
+    }
+   ],
+   "comprador": "Intendencia de Flores",
+   "departamento": "Flores",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386599",
+   "guid": "adjudicacion-1386599",
+   "id": "1386599",
+   "procedimiento": "Licitación Abreviada 39/2026",
+   "publicada": "2026-12-22",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "ARRENDAMIENTO DE PANTALLA",
+       "moneda": "UYU",
+       "precio_unitario": 465900.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "DIAZ GALLEGO MARIA JOSE",
+     "fecha": "2026-12-14",
+     "montos_sin_impuestos": {
+      "UYU": 465900.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Flores",
+   "departamento": "Flores",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386578",
+   "guid": "adjudicacion-1386578",
+   "id": "1386578",
+   "procedimiento": "Licitación Abreviada 37/2026",
+   "publicada": "2026-12-22",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "ESTRUCTURA ESCENARIO DESMONTABLE",
+       "moneda": "UYU",
+       "precio_unitario": 750000.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "NAPAZ SAN JOSE SRL",
+     "fecha": "2026-12-14",
+     "montos_sin_impuestos": {
+      "UYU": 750000.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Flores",
+   "departamento": "Flores",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386566",
+   "guid": "adjudicacion-1386566",
+   "id": "1386566",
+   "procedimiento": "Licitación Abreviada 36/2026",
+   "publicada": "2026-12-22",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "ARRENDAMIENTO DE GRUPO ELECTROGENO",
+       "moneda": "UYU",
+       "precio_unitario": 495000.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "WGARCIAGENERADORES SAS",
+     "fecha": "2026-12-09",
+     "montos_sin_impuestos": {
+      "UYU": 495000.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Flores",
+   "departamento": "Flores",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386526",
+   "guid": "adjudicacion-1386526",
+   "id": "1386526",
+   "procedimiento": "Licitación Abreviada 35/2026",
+   "publicada": "2026-12-22",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "REFORMA DE EDIFICIO",
+       "moneda": "UYU",
+       "precio_unitario": 1912817.377,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "GIMENEZ BARRAGAN DARWIN GUZMAN",
+     "fecha": "2026-11-20",
+     "montos_sin_impuestos": {
+      "UYU": 1912817.38
+     }
+    }
+   ],
+   "comprador": "Intendencia de Flores",
+   "departamento": "Flores",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1383138",
+   "guid": "adjudicacion-1383138",
+   "id": "1383138",
+   "procedimiento": "Licitación Abreviada 32/2026",
+   "publicada": "2026-12-22",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
   {
    "adjudicaciones": [
     {
@@ -46,11 +226,11 @@
    ],
    "comprador": "Intendencia de Flores",
    "departamento": "Flores",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1382743",
    "guid": "adjudicacion-1382743",
    "id": "1382743",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 30/2026",
    "publicada": "2026-12-12",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -90,11 +270,11 @@
    ],
    "comprador": "Intendencia de Flores",
    "departamento": "Flores",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1382685",
    "guid": "adjudicacion-1382685",
    "id": "1382685",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 29/2026",
    "publicada": "2026-11-26",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -120,11 +300,11 @@
    ],
    "comprador": "Intendencia de Flores",
    "departamento": "Flores",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1378600",
    "guid": "adjudicacion-1378600",
    "id": "1378600",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 25/2026",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -150,11 +330,11 @@
    ],
    "comprador": "Intendencia de Flores",
    "departamento": "Flores",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1371448",
    "guid": "adjudicacion-1371448",
    "id": "1371448",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 22/2026",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -163,5 +343,5 @@
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
  "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",
- "revisado": "21/12/2026"
+ "revisado": "28/12/2026"
 }

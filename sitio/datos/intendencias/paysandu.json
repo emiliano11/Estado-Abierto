@@ -1,7 +1,441 @@
 {
  "alcance": "compras de Paysandú (intendencia y junta)",
- "cantidad": 47,
+ "cantidad": 52,
  "compras": [
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 10,
+       "descripcion": "NIVEL PARA ALBAÑIL (CUERPO DE FIBRA)",
+       "moneda": "UYU",
+       "precio_unitario": 360.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 10,
+       "descripcion": "TENAZA COMUN",
+       "moneda": "UYU",
+       "precio_unitario": 165.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "FEMPAY LTDA",
+     "fecha": "2026-12-01",
+     "montos_sin_impuestos": {
+      "UYU": 5250.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 5,
+       "descripcion": "PINZA DE FUERZA CURVA (MORZA)",
+       "moneda": "UYU",
+       "precio_unitario": 389.25,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 150,
+       "descripcion": "CLAVO DE ACERO GALVANIZADO CABEZA REDONDA",
+       "moneda": "UYU",
+       "precio_unitario": 71.55,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 150,
+       "descripcion": "CLAVO DE ACERO GALVANIZADO CABEZA REDONDA",
+       "moneda": "UYU",
+       "precio_unitario": 71.55,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 150,
+       "descripcion": "DISCO DE CORTE PARA HIERRO",
+       "moneda": "UYU",
+       "precio_unitario": 40.63,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 10,
+       "descripcion": "MACETA CUADRADA",
+       "moneda": "UYU",
+       "precio_unitario": 284.69,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 10,
+       "descripcion": "MACETA CUADRADA",
+       "moneda": "UYU",
+       "precio_unitario": 442.58,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "MOISES B WULF S R L",
+     "fecha": "2026-12-01",
+     "montos_sin_impuestos": {
+      "UYU": 36778.45
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 100,
+       "descripcion": "MANGUERA PARA NIVEL",
+       "moneda": "UYU",
+       "precio_unitario": 24.591,
+       "unidad": "M"
+      }
+     ],
+     "empresa": "LONTANANZA S.R.L.",
+     "fecha": "2026-12-01",
+     "montos_sin_impuestos": {
+      "UYU": 2459.1
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 30,
+       "descripcion": "PINZA DE ELECTRICISTA",
+       "moneda": "UYU",
+       "precio_unitario": 185.9,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 150,
+       "descripcion": "DISCO DE CORTE PARA HIERRO",
+       "moneda": "UYU",
+       "precio_unitario": 13.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "MILAND SOCIEDAD ANONIMA",
+     "fecha": "2026-12-01",
+     "montos_sin_impuestos": {
+      "UYU": 7527.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 150,
+       "descripcion": "DISCO DE CORTE PARA HIERRO",
+       "moneda": "UYU",
+       "precio_unitario": 55.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "CERAMICAS CASTRO S A",
+     "fecha": "2026-12-01",
+     "montos_sin_impuestos": {
+      "UYU": 8250.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 10,
+       "descripcion": "CINTA METRICA",
+       "moneda": "UYU",
+       "precio_unitario": 229.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "MARTILLO DE BOLA",
+       "moneda": "UYU",
+       "precio_unitario": 196.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 50,
+       "descripcion": "DISCO ESMERIL PARA PULIDORA (FLAP)",
+       "moneda": "UYU",
+       "precio_unitario": 41.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "VICAS SAS",
+     "fecha": "2026-12-01",
+     "montos_sin_impuestos": {
+      "UYU": 8260.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 150,
+       "descripcion": "ELECTRODO RUTILICO AWS E-6013 (TIPO R11)",
+       "moneda": "USD",
+       "precio_unitario": 2.13,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 150,
+       "descripcion": "ELECTRODO RUTILICO AWS E-6013 (TIPO R11)",
+       "moneda": "USD",
+       "precio_unitario": 2.13,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 100,
+       "descripcion": "ELECTRODO BASICO AWS E-7018 - AL (TIPO B21)",
+       "moneda": "USD",
+       "precio_unitario": 3.08,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 100,
+       "descripcion": "ELECTRODO BASICO AWS E-10018 (TIPO B35)",
+       "moneda": "USD",
+       "precio_unitario": 3.08,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "LAYVA S A",
+     "fecha": "2026-12-01",
+     "montos_sin_impuestos": {
+      "USD": 1255.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Paysandú",
+   "departamento": "Paysandú",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1385269",
+   "guid": "adjudicacion-1385269",
+   "id": "1385269",
+   "procedimiento": "Compra Directa 1103/2026",
+   "publicada": "2026-12-28",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 400,
+       "descripcion": "POLVO DE CANTERA (ARENA DE TRITURACION)",
+       "moneda": "UYU",
+       "precio_unitario": 1665.0,
+       "unidad": "M3"
+      }
+     ],
+     "empresa": "ARENERA DE LOS SANTOS SAS",
+     "fecha": "2026-12-02",
+     "montos_sin_impuestos": {
+      "UYU": 666000.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Paysandú",
+   "departamento": "Paysandú",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1384813",
+   "guid": "adjudicacion-1384813",
+   "id": "1384813",
+   "procedimiento": "Compra Directa 1104/2026",
+   "publicada": "2026-12-28",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 340,
+       "descripcion": "ARENA FINA",
+       "moneda": "UYU",
+       "precio_unitario": 930.0,
+       "unidad": "M3"
+      }
+     ],
+     "empresa": "ARENERA DE LOS SANTOS SAS",
+     "fecha": "2026-12-01",
+     "montos_sin_impuestos": {
+      "UYU": 316200.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Paysandú",
+   "departamento": "Paysandú",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1383997",
+   "guid": "adjudicacion-1383997",
+   "id": "1383997",
+   "procedimiento": "Compra Directa 1109/2026",
+   "publicada": "2026-12-28",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 20,
+       "descripcion": "CAMARA DE HORMIGON PREFABRICADA PARA INSTALACION ELECTRICA",
+       "moneda": "UYU",
+       "precio_unitario": 1900.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 150,
+       "descripcion": "CAMARA DE HORMIGON PREFABRICADA PARA INSTALACION ELECTRICA",
+       "moneda": "UYU",
+       "precio_unitario": 1000.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 9,
+       "descripcion": "CAMARA DE HORMIGON PREFABRICADA PARA INSTALACION ELECTRICA",
+       "moneda": "UYU",
+       "precio_unitario": 1250.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "FEMPAY LTDA",
+     "fecha": "2026-12-03",
+     "montos_sin_impuestos": {
+      "UYU": 199250.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Paysandú",
+   "departamento": "Paysandú",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1383939",
+   "guid": "adjudicacion-1383939",
+   "id": "1383939",
+   "procedimiento": "Compra Directa 1106/2026",
+   "publicada": "2026-12-28",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 2,
+       "descripcion": "MALACATE",
+       "moneda": "UYU",
+       "precio_unitario": 3434.43,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "BARRACA PAYSANDU S R L",
+     "fecha": "2026-06-11",
+     "montos_sin_impuestos": {
+      "UYU": 6868.86
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 1340,
+       "descripcion": "ARANDELA PLANA DE HIERRO",
+       "moneda": "UYU",
+       "precio_unitario": 2.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 32,
+       "descripcion": "CODO DE PVC DE 90 MACHO-HEMBRA",
+       "moneda": "UYU",
+       "precio_unitario": 75.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 8,
+       "descripcion": "ZINC LIQUIDO",
+       "moneda": "UYU",
+       "precio_unitario": 410.0,
+       "unidad": "L"
+      },
+      {
+       "cantidad": 51,
+       "descripcion": "CAMARA DE INSPECCION PREFABRICADA DE HORMIGON",
+       "moneda": "UYU",
+       "precio_unitario": 1130.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 1340,
+       "descripcion": "ARANDELA DE PRESION GALVANIZADA",
+       "moneda": "UYU",
+       "precio_unitario": 1.1,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "CAÑO DE PVC (SANEAMIENTO)",
+       "moneda": "UYU",
+       "precio_unitario": 595.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "FEMPAY LTDA",
+     "fecha": "2026-06-11",
+     "montos_sin_impuestos": {
+      "UYU": 79364.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 51,
+       "descripcion": "TAPA DE HORMIGON LISA CON MARCO",
+       "moneda": "UYU",
+       "precio_unitario": 700.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "ACUTUS  SAS",
+     "fecha": "2026-06-11",
+     "montos_sin_impuestos": {
+      "UYU": 35700.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 1340,
+       "descripcion": "TUERCA DE HIERRO GALVANIZADA HEXAGONAL PASE GRUESO BSW",
+       "moneda": "UYU",
+       "precio_unitario": 2.104,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 620,
+       "descripcion": "VARILLA ROSCADA GALVANIZADA",
+       "moneda": "UYU",
+       "precio_unitario": 61.8179,
+       "unidad": "M"
+      }
+     ],
+     "empresa": "SALVATORE CIRILLO SAS",
+     "fecha": "2026-06-11",
+     "montos_sin_impuestos": {
+      "UYU": 41146.46
+     }
+    }
+   ],
+   "comprador": "Intendencia de Paysandú",
+   "departamento": "Paysandú",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1341202",
+   "guid": "adjudicacion-1341202",
+   "id": "1341202",
+   "procedimiento": "Compra Directa 435/2026",
+   "publicada": "2026-12-28",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
   {
    "adjudicaciones": [
     {
@@ -23,11 +457,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391120",
    "guid": "adjudicacion-1391120",
    "id": "1391120",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1212/2026",
    "publicada": "2026-12-17",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -67,11 +501,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1389405",
    "guid": "adjudicacion-1389405",
    "id": "1389405",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1185/2026",
    "publicada": "2026-12-17",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -155,11 +589,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1388521",
    "guid": "adjudicacion-1388521",
    "id": "1388521",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1163/2026",
    "publicada": "2026-12-17",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -252,11 +686,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1385332",
    "guid": "adjudicacion-1385332",
    "id": "1385332",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1102/2026",
    "publicada": "2026-12-17",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -282,11 +716,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1384449",
    "guid": "adjudicacion-1384449",
    "id": "1384449",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1105/2026",
    "publicada": "2026-12-17",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -426,11 +860,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1384181",
    "guid": "adjudicacion-1384181",
    "id": "1384181",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1096/2026",
    "publicada": "2026-12-15",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -456,11 +890,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1381536",
    "guid": "adjudicacion-1381536",
    "id": "1381536",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1065/2026",
    "publicada": "2026-12-15",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -516,11 +950,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1380629",
    "guid": "adjudicacion-1380629",
    "id": "1380629",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1046/2026",
    "publicada": "2026-12-15",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -848,11 +1282,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386866",
    "guid": "adjudicacion-1386866",
    "id": "1386866",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1139/2026",
    "publicada": "2026-12-10",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1187,11 +1621,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386847",
    "guid": "adjudicacion-1386847",
    "id": "1386847",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1138/2026",
    "publicada": "2026-12-10",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1463,11 +1897,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386805",
    "guid": "adjudicacion-1386805",
    "id": "1386805",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1137/2026",
    "publicada": "2026-12-10",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1816,11 +2250,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386791",
    "guid": "adjudicacion-1386791",
    "id": "1386791",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1136/2026",
    "publicada": "2026-12-10",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2164,11 +2598,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386781",
    "guid": "adjudicacion-1386781",
    "id": "1386781",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1135/2026",
    "publicada": "2026-12-10",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2517,11 +2951,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386597",
    "guid": "adjudicacion-1386597",
    "id": "1386597",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1134/2026",
    "publicada": "2026-12-10",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2712,11 +3146,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386586",
    "guid": "adjudicacion-1386586",
    "id": "1386586",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1133/2026",
    "publicada": "2026-12-10",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2814,11 +3248,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1388498",
    "guid": "adjudicacion-1388498",
    "id": "1388498",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1164/2026",
    "publicada": "2026-12-08",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2902,11 +3336,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387168",
    "guid": "adjudicacion-1387168",
    "id": "1387168",
-   "procedimiento": "",
+   "procedimiento": "Concurso de Precios 24/2026",
    "publicada": "2026-12-03",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -2999,11 +3433,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1380232",
    "guid": "adjudicacion-1380232",
    "id": "1380232",
-   "procedimiento": "",
+   "procedimiento": "Concurso de Precios 22/2026",
    "publicada": "2026-12-03",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3029,11 +3463,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1377649",
    "guid": "adjudicacion-1377649",
    "id": "1377649",
-   "procedimiento": "",
+   "procedimiento": "Concurso de Precios 21/2026",
    "publicada": "2026-12-03",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3126,11 +3560,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1373271",
    "guid": "adjudicacion-1373271",
    "id": "1373271",
-   "procedimiento": "",
+   "procedimiento": "Concurso de Precios 20/2026",
    "publicada": "2026-12-03",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3163,11 +3597,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1367633",
    "guid": "adjudicacion-1367633",
    "id": "1367633",
-   "procedimiento": "",
+   "procedimiento": "Concurso de Precios 19/2026",
    "publicada": "2026-12-03",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3193,11 +3627,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1367333",
    "guid": "adjudicacion-1367333",
    "id": "1367333",
-   "procedimiento": "",
+   "procedimiento": "Concurso de Precios 18/2026",
    "publicada": "2026-12-03",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3281,11 +3715,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1364258",
    "guid": "adjudicacion-1364258",
    "id": "1364258",
-   "procedimiento": "",
+   "procedimiento": "Concurso de Precios 17/2026",
    "publicada": "2026-12-03",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3311,11 +3745,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1362731",
    "guid": "adjudicacion-1362731",
    "id": "1362731",
-   "procedimiento": "",
+   "procedimiento": "Concurso de Precios 16/2026",
    "publicada": "2026-12-03",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3341,11 +3775,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1357810",
    "guid": "adjudicacion-1357810",
    "id": "1357810",
-   "procedimiento": "",
+   "procedimiento": "Concurso de Precios 14/2026",
    "publicada": "2026-12-03",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3378,11 +3812,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1386610",
    "guid": "adjudicacion-1386610",
    "id": "1386610",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1148/2026",
    "publicada": "2026-11-30",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3408,11 +3842,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1385356",
    "guid": "adjudicacion-1385356",
    "id": "1385356",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1129/2026",
    "publicada": "2026-11-30",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3549,11 +3983,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1379958",
    "guid": "adjudicacion-1379958",
    "id": "1379958",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 74/2026",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3579,11 +4013,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375345",
    "guid": "adjudicacion-1375345",
    "id": "1375345",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 71/2026",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3616,11 +4050,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1374791",
    "guid": "adjudicacion-1374791",
    "id": "1374791",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 67/2026",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3653,11 +4087,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1371676",
    "guid": "adjudicacion-1371676",
    "id": "1371676",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 64/2026",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3734,11 +4168,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1371426",
    "guid": "adjudicacion-1371426",
    "id": "1371426",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 58/2026",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3806,11 +4240,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1367108",
    "guid": "adjudicacion-1367108",
    "id": "1367108",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 59/2026",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3896,11 +4330,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1384754",
    "guid": "adjudicacion-1384754",
    "id": "1384754",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1098/2026",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3963,11 +4397,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1384027",
    "guid": "adjudicacion-1384027",
    "id": "1384027",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1099/2026",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -3993,11 +4427,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1383411",
    "guid": "adjudicacion-1383411",
    "id": "1383411",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1097/2026",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -4023,11 +4457,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1383370",
    "guid": "adjudicacion-1383370",
    "id": "1383370",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1100/2026",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -4053,11 +4487,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1381483",
    "guid": "adjudicacion-1381483",
    "id": "1381483",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1066/2026",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -4083,11 +4517,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1381216",
    "guid": "adjudicacion-1381216",
    "id": "1381216",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1067/2026",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -4113,11 +4547,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1381123",
    "guid": "adjudicacion-1381123",
    "id": "1381123",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1025/2026",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -4233,11 +4667,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1379784",
    "guid": "adjudicacion-1379784",
    "id": "1379784",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1018/2026",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -4263,11 +4697,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1379681",
    "guid": "adjudicacion-1379681",
    "id": "1379681",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 1017/2026",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -4293,11 +4727,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1377094",
    "guid": "adjudicacion-1377094",
    "id": "1377094",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 994/2026",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -4339,11 +4773,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1377026",
    "guid": "adjudicacion-1377026",
    "id": "1377026",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 992/2026",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -4369,11 +4803,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375301",
    "guid": "adjudicacion-1375301",
    "id": "1375301",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 971/2026",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -4399,11 +4833,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375294",
    "guid": "adjudicacion-1375294",
    "id": "1375294",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 970/2026",
    "publicada": "2026-11-24",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -4429,11 +4863,11 @@
    ],
    "comprador": "Intendencia de Paysandú",
    "departamento": "Paysandú",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1372961",
    "guid": "adjudicacion-1372961",
    "id": "1372961",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 66/2026",
    "publicada": "2026-11-19",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -4442,5 +4876,5 @@
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
  "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",
- "revisado": "21/12/2026"
+ "revisado": "28/12/2026"
 }

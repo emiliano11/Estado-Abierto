@@ -1,7 +1,157 @@
 {
  "alcance": "compras de Colonia (intendencia y junta)",
- "cantidad": 42,
+ "cantidad": 47,
  "compras": [
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "RENOVACION DE LICENCIA DE SOFTWARE",
+       "moneda": "USD",
+       "precio_unitario": 27860.0,
+       "unidad": "ANUAL"
+      }
+     ],
+     "empresa": "CHOEL S.A.",
+     "fecha": "2026-11-30",
+     "montos_sin_impuestos": {
+      "USD": 27860.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Colonia",
+   "departamento": "Colonia",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1398254",
+   "guid": "adjudicacion-1398254",
+   "id": "1398254",
+   "procedimiento": "Compra Directa 15664/2026",
+   "publicada": "2026-12-28",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "REMOLQUE",
+       "moneda": "UYU",
+       "precio_unitario": 319550.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "MOREIRA RUIZ DIAZ ALEXANDER FABIAN",
+     "fecha": "2026-12-01",
+     "montos_sin_impuestos": {
+      "UYU": 319550.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Colonia",
+   "departamento": "Colonia",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1397758",
+   "guid": "adjudicacion-1397758",
+   "id": "1397758",
+   "procedimiento": "Compra Directa 1/2026",
+   "publicada": "2026-12-23",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 49,
+       "descripcion": "TOTEM DIGITAL",
+       "moneda": "USD",
+       "precio_unitario": 633.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "DIGISTAR LTDA",
+     "fecha": "2026-12-17",
+     "montos_sin_impuestos": {
+      "USD": 31017.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Colonia",
+   "departamento": "Colonia",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1385784",
+   "guid": "adjudicacion-1385784",
+   "id": "1385784",
+   "procedimiento": "Concurso de Precios 15087/2026",
+   "publicada": "2026-12-23",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 600,
+       "descripcion": "ARRENDAMIENTO DE RETROEXCAVADORA",
+       "moneda": "UYU",
+       "precio_unitario": 800.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "GONNET PARODI WHYLDE FREDDY",
+     "fecha": "2026-12-04",
+     "montos_sin_impuestos": {
+      "UYU": 480000.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Colonia",
+   "departamento": "Colonia",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1381335",
+   "guid": "adjudicacion-1381335",
+   "id": "1381335",
+   "procedimiento": "Concurso de Precios 99350/2026",
+   "publicada": "2026-12-23",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "TRATAMIENTO BITUMINOSO EN CALZADA",
+       "moneda": "UYU",
+       "precio_unitario": 6846409.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "OBRAS Y SERVICIOS DEL URUGUAY S A",
+     "fecha": "2026-06-26",
+     "montos_sin_impuestos": {
+      "UYU": 6846409.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Colonia",
+   "departamento": "Colonia",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1338589",
+   "guid": "adjudicacion-1338589",
+   "id": "1338589",
+   "procedimiento": "Licitación Abreviada 18/2026",
+   "publicada": "2026-12-23",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
   {
    "adjudicaciones": [
     {
@@ -37,11 +187,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1385714",
    "guid": "adjudicacion-1385714",
    "id": "1385714",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 45/2026",
    "publicada": "2026-12-17",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -74,11 +224,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1373883",
    "guid": "adjudicacion-1373883",
    "id": "1373883",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 37/2026",
    "publicada": "2026-12-17",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -104,11 +254,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1363178",
    "guid": "adjudicacion-1363178",
    "id": "1363178",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 28/2026",
    "publicada": "2026-12-17",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -134,11 +284,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1385863",
    "guid": "adjudicacion-1385863",
    "id": "1385863",
-   "procedimiento": "",
+   "procedimiento": "Concurso de Precios 98922/2026",
    "publicada": "2026-12-16",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -185,11 +335,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1395546",
    "guid": "adjudicacion-1395546",
    "id": "1395546",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 98371/2026",
    "publicada": "2026-12-15",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -215,11 +365,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1395504",
    "guid": "adjudicacion-1395504",
    "id": "1395504",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 879799/2026",
    "publicada": "2026-12-15",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -245,11 +395,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1395385",
    "guid": "adjudicacion-1395385",
    "id": "1395385",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 879790/2026",
    "publicada": "2026-12-15",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -275,11 +425,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1383993",
    "guid": "adjudicacion-1383993",
    "id": "1383993",
-   "procedimiento": "",
+   "procedimiento": "Concurso de Precios 98924/2026",
    "publicada": "2026-12-14",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -312,11 +462,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1394604",
    "guid": "adjudicacion-1394604",
    "id": "1394604",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 98358/2026",
    "publicada": "2026-12-11",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -563,11 +713,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1358442",
    "guid": "adjudicacion-1358442",
    "id": "1358442",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 25/2026",
    "publicada": "2026-12-10",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -600,11 +750,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1393502",
    "guid": "adjudicacion-1393502",
    "id": "1393502",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 878945/2026",
    "publicada": "2026-12-09",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -644,11 +794,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1393356",
    "guid": "adjudicacion-1393356",
    "id": "1393356",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 97090/2026",
    "publicada": "2026-12-08",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -793,11 +943,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1393291",
    "guid": "adjudicacion-1393291",
    "id": "1393291",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 99452/2026",
    "publicada": "2026-12-08",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -886,11 +1036,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1378428",
    "guid": "adjudicacion-1378428",
    "id": "1378428",
-   "procedimiento": "",
+   "procedimiento": "Concurso de Precios 100681/2026",
    "publicada": "2026-12-08",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -916,11 +1066,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1393018",
    "guid": "adjudicacion-1393018",
    "id": "1393018",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 878937/2026",
    "publicada": "2026-12-07",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -953,11 +1103,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1392868",
    "guid": "adjudicacion-1392868",
    "id": "1392868",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 878933/2026",
    "publicada": "2026-12-07",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -990,11 +1140,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1392817",
    "guid": "adjudicacion-1392817",
    "id": "1392817",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 11499/2026",
    "publicada": "2026-12-07",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1027,11 +1177,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1392490",
    "guid": "adjudicacion-1392490",
    "id": "1392490",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 97103/2026",
    "publicada": "2026-12-04",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1057,11 +1207,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1392413",
    "guid": "adjudicacion-1392413",
    "id": "1392413",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 83106/2026",
    "publicada": "2026-12-04",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1087,11 +1237,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1367122",
    "guid": "adjudicacion-1367122",
    "id": "1367122",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 32/2026",
    "publicada": "2026-12-04",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1187,11 +1337,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391254",
    "guid": "adjudicacion-1391254",
    "id": "1391254",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 99626/2026",
    "publicada": "2026-12-03",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1217,11 +1367,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391725",
    "guid": "adjudicacion-1391725",
    "id": "1391725",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 14071/2026",
    "publicada": "2026-12-02",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1247,11 +1397,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1384064",
    "guid": "adjudicacion-1384064",
    "id": "1384064",
-   "procedimiento": "",
+   "procedimiento": "Concurso de Precios 98923/2026",
    "publicada": "2026-12-02",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1277,11 +1427,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1383863",
    "guid": "adjudicacion-1383863",
    "id": "1383863",
-   "procedimiento": "",
+   "procedimiento": "Concurso de Precios 98910/2026",
    "publicada": "2026-12-02",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1307,11 +1457,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1382910",
    "guid": "adjudicacion-1382910",
    "id": "1382910",
-   "procedimiento": "",
+   "procedimiento": "Concurso de Precios 100509/2026",
    "publicada": "2026-12-02",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1337,11 +1487,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391250",
    "guid": "adjudicacion-1391250",
    "id": "1391250",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 97934/2026",
    "publicada": "2026-12-01",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1367,11 +1517,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1391234",
    "guid": "adjudicacion-1391234",
    "id": "1391234",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 872318/2026",
    "publicada": "2026-12-01",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1404,11 +1554,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390844",
    "guid": "adjudicacion-1390844",
    "id": "1390844",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 98356/2026",
    "publicada": "2026-11-30",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1441,11 +1591,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390830",
    "guid": "adjudicacion-1390830",
    "id": "1390830",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 101273/2026",
    "publicada": "2026-11-30",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1471,11 +1621,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390409",
    "guid": "adjudicacion-1390409",
    "id": "1390409",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 97101/2026",
    "publicada": "2026-11-27",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1501,11 +1651,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1390327",
    "guid": "adjudicacion-1390327",
    "id": "1390327",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 877702/2026",
    "publicada": "2026-11-27",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1531,11 +1681,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1371338",
    "guid": "adjudicacion-1371338",
    "id": "1371338",
-   "procedimiento": "",
+   "procedimiento": "Concurso de Precios 98889/2026",
    "publicada": "2026-11-26",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1568,11 +1718,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1389690",
    "guid": "adjudicacion-1389690",
    "id": "1389690",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 97108/2026",
    "publicada": "2026-11-25",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1598,11 +1748,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1369095",
    "guid": "adjudicacion-1369095",
    "id": "1369095",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 34/2026",
    "publicada": "2026-11-23",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1628,11 +1778,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1388651",
    "guid": "adjudicacion-1388651",
    "id": "1388651",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 96694/2026",
    "publicada": "2026-11-20",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1665,11 +1815,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1374389",
    "guid": "adjudicacion-1374389",
    "id": "1374389",
-   "procedimiento": "",
+   "procedimiento": "Concurso de Precios 97990/2026",
    "publicada": "2026-11-20",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1695,11 +1845,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1357300",
    "guid": "adjudicacion-1357300",
    "id": "1357300",
-   "procedimiento": "",
+   "procedimiento": "Concurso de Precios 95445/2026",
    "publicada": "2026-11-20",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1725,11 +1875,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1388185",
    "guid": "adjudicacion-1388185",
    "id": "1388185",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 100508/2026",
    "publicada": "2026-11-19",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1755,11 +1905,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387906",
    "guid": "adjudicacion-1387906",
    "id": "1387906",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 875096/2026",
    "publicada": "2026-11-18",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1785,11 +1935,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": true,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387321",
    "guid": "adjudicacion-1387321",
    "id": "1387321",
-   "procedimiento": "",
+   "procedimiento": "Compra Directa 98590/2026",
    "publicada": "2026-11-17",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1815,11 +1965,11 @@
    ],
    "comprador": "Intendencia de Colonia",
    "departamento": "Colonia",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1367324",
    "guid": "adjudicacion-1367324",
    "id": "1367324",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 33/2026",
    "publicada": "2026-11-17",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -1828,5 +1978,5 @@
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
  "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",
- "revisado": "21/12/2026"
+ "revisado": "28/12/2026"
 }

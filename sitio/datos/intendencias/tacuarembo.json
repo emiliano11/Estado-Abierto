@@ -1,7 +1,265 @@
 {
  "alcance": "compras de Tacuarembó (intendencia y junta)",
- "cantidad": 6,
+ "cantidad": 7,
  "compras": [
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 30,
+       "descripcion": "CARTUCHO DE TONER PARA IMPRESORA",
+       "moneda": "UYU",
+       "precio_unitario": 1185.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 300,
+       "descripcion": "CINTA CORRECTORA",
+       "moneda": "UYU",
+       "precio_unitario": 32.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 2000,
+       "descripcion": "PAPEL PARA IMPRESORA Y/O FOTOCOPIADORA 80 G/M2",
+       "moneda": "UYU",
+       "precio_unitario": 148.5,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "LIBRERIA DIFUSION LIMITADA",
+     "fecha": "2026-12-04",
+     "montos_sin_impuestos": {
+      "UYU": 342150.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 200,
+       "descripcion": "BARRA ADHESIVA",
+       "moneda": "UYU",
+       "precio_unitario": 6.15,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 400,
+       "descripcion": "BIBLIORATO DE CARTON",
+       "moneda": "UYU",
+       "precio_unitario": 48.8,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 500,
+       "descripcion": "BROCHE RECTO PARA ENGRAPADORA",
+       "moneda": "UYU",
+       "precio_unitario": 6.1,
+       "unidad": "CAJA"
+      },
+      {
+       "cantidad": 500,
+       "descripcion": "BROCHE RECTO PARA ENGRAPADORA",
+       "moneda": "UYU",
+       "precio_unitario": 6.8,
+       "unidad": "CAJA"
+      },
+      {
+       "cantidad": 800,
+       "descripcion": "CARPETA CON TAPA TRANSPARENTE",
+       "moneda": "UYU",
+       "precio_unitario": 6.3,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 500,
+       "descripcion": "CARPETA PLASTICA CON ELASTICO",
+       "moneda": "UYU",
+       "precio_unitario": 35.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 300,
+       "descripcion": "CINTA ADHESIVA TRANSPARENTE",
+       "moneda": "UYU",
+       "precio_unitario": 8.5,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 200,
+       "descripcion": "CINTA PLANA PARA EMPAQUETADURA",
+       "moneda": "UYU",
+       "precio_unitario": 17.8,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 300,
+       "descripcion": "CLIP METALICO",
+       "moneda": "UYU",
+       "precio_unitario": 7.59,
+       "unidad": "CAJA"
+      },
+      {
+       "cantidad": 300,
+       "descripcion": "CUADERNO",
+       "moneda": "UYU",
+       "precio_unitario": 66.8,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 300,
+       "descripcion": "CUADERNO",
+       "moneda": "UYU",
+       "precio_unitario": 19.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 300,
+       "descripcion": "CUADERNOLA",
+       "moneda": "UYU",
+       "precio_unitario": 43.2,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 200,
+       "descripcion": "LAPICERA DE TINTA LIQUIDA",
+       "moneda": "UYU",
+       "precio_unitario": 5.45,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 100,
+       "descripcion": "LAPIZ",
+       "moneda": "UYU",
+       "precio_unitario": 1.95,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 300,
+       "descripcion": "MARCADOR A FIBRA FLUORESCENTE",
+       "moneda": "UYU",
+       "precio_unitario": 5.45,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 100,
+       "descripcion": "MARCADOR PERMANENTE",
+       "moneda": "UYU",
+       "precio_unitario": 5.45,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 2000,
+       "descripcion": "NOTA DE HOJAS AUTOADHESIVAS",
+       "moneda": "UYU",
+       "precio_unitario": 10.6,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 2000,
+       "descripcion": "SOBRE REVISTA",
+       "moneda": "UYU",
+       "precio_unitario": 3.7,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "ISORAL S A",
+     "fecha": "2026-12-04",
+     "montos_sin_impuestos": {
+      "UYU": 128892.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 30,
+       "descripcion": "CARTUCHO DE TONER PARA IMPRESORA",
+       "moneda": "UYU",
+       "precio_unitario": 364.082,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 150,
+       "descripcion": "CARTUCHO DE TONER PARA IMPRESORA",
+       "moneda": "UYU",
+       "precio_unitario": 354.2377,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 200,
+       "descripcion": "CARTUCHO DE TONER PARA IMPRESORA",
+       "moneda": "UYU",
+       "precio_unitario": 359.1639,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 250,
+       "descripcion": "CARTUCHO DE TONER PARA IMPRESORA",
+       "moneda": "UYU",
+       "precio_unitario": 457.5574,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 10,
+       "descripcion": "CILINDRO FOTOCONDUCTOR",
+       "moneda": "UYU",
+       "precio_unitario": 388.6803,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 40,
+       "descripcion": "CILINDRO FOTOCONDUCTOR",
+       "moneda": "UYU",
+       "precio_unitario": 559.4016,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 300,
+       "descripcion": "CINTA ADHESIVA TRANSPARENTE",
+       "moneda": "UYU",
+       "precio_unitario": 4.918,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 100,
+       "descripcion": "CINTA PARA MAQUINA DE CALCULAR",
+       "moneda": "UYU",
+       "precio_unitario": 10.6557,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 100,
+       "descripcion": "GOMA DE PAN",
+       "moneda": "UYU",
+       "precio_unitario": 3.5492,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 300,
+       "descripcion": "PAPEL EMBALAJE",
+       "moneda": "UYU",
+       "precio_unitario": 9.0164,
+       "unidad": "HOJA"
+      }
+     ],
+     "empresa": "LEFEBRE SAS",
+     "fecha": "2026-12-04",
+     "montos_sin_impuestos": {
+      "UYU": 282143.92
+     }
+    }
+   ],
+   "comprador": "Intendencia de Tacuarembó",
+   "departamento": "Tacuarembó",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1372473",
+   "guid": "adjudicacion-1372473",
+   "id": "1372473",
+   "procedimiento": "Licitación Abreviada 30/2026",
+   "publicada": "2026-12-22",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
   {
    "adjudicaciones": [
     {
@@ -23,11 +281,11 @@
    ],
    "comprador": "Intendencia de Tacuarembó",
    "departamento": "Tacuarembó",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1382893",
    "guid": "adjudicacion-1382893",
    "id": "1382893",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 47/2026",
    "publicada": "2026-12-21",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -340,11 +598,11 @@
    ],
    "comprador": "Intendencia de Tacuarembó",
    "departamento": "Tacuarembó",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1359581",
    "guid": "adjudicacion-1359581",
    "id": "1359581",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 23/2026",
    "publicada": "2026-12-11",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -370,11 +628,11 @@
    ],
    "comprador": "Intendencia de Tacuarembó",
    "departamento": "Tacuarembó",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1357801",
    "guid": "adjudicacion-1357801",
    "id": "1357801",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 22/2026",
    "publicada": "2026-12-08",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -435,11 +693,11 @@
    ],
    "comprador": "Intendencia de Tacuarembó",
    "departamento": "Tacuarembó",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1376883",
    "guid": "adjudicacion-1376883",
    "id": "1376883",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 41/2026",
    "publicada": "2026-12-02",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -472,11 +730,11 @@
    ],
    "comprador": "Intendencia de Tacuarembó",
    "departamento": "Tacuarembó",
-   "directa": null,
+   "directa": false,
    "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1346416",
    "guid": "adjudicacion-1346416",
    "id": "1346416",
-   "procedimiento": "",
+   "procedimiento": "Licitación Abreviada 18/2026",
    "publicada": "2026-11-26",
    "tipo_comprador": "Intendencia",
    "titulo": ""
@@ -485,5 +743,5 @@
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
  "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",
- "revisado": "21/12/2026"
+ "revisado": "28/12/2026"
 }
