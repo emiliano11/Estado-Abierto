@@ -6,9 +6,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Página no encontrada · Estado Abierto</title>
 <style>
+/* Colores claro y oscuro que entienden también los navegadores viejos de celular */
+:root{--ld1:#f4f2ee;--ld2:#141210;--ld3:#b8321b}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ld1:#141311;--ld2:#ece8e2;--ld3:#ff7a5f}}
+:root[data-theme=dark]{--ld1:#141311;--ld2:#ece8e2;--ld3:#ff7a5f}
+
 :root{color-scheme:light dark}
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:light-dark(#f4f2ee,#141311);color:light-dark(#141210,#ece8e2);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center;padding:20px}
-a{color:light-dark(#b8321b,#ff7a5f);font-weight:700}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--ld1);color:var(--ld2);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center;padding:20px}
+a{color:var(--ld3);font-weight:700}
 </style>
 </head>
 <body>

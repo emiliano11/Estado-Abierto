@@ -9,7 +9,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#141210,#ece8e2);--mute:light-dark(#5b554e,#a8a199);--panel:light-dark(#ffffff,#221f1c);--line:light-dark(#cfc9c1,#3a3530);--acc:#c8371e;--acc2:light-dark(#9e2a16,#ff7a5f)}
+/* Colores claro y oscuro que entienden también los navegadores viejos de celular */
+:root{--ld1:#e7e4df;--ld2:#141210;--ld3:#5b554e;--ld4:#ffffff;--ld5:#cfc9c1;--ld6:#9e2a16;--ld7:#efece7;--ld8:#ffffff;--ld9:#d8d4cc;--ld10:#d6d1ca}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ld1:#171513;--ld2:#ece8e2;--ld3:#a8a199;--ld4:#221f1c;--ld5:#3a3530;--ld6:#ff7a5f;--ld7:#2c2824;--ld8:#111111;--ld9:#333;--ld10:#3a3530}}
+:root[data-theme=dark]{--ld1:#171513;--ld2:#ece8e2;--ld3:#a8a199;--ld4:#221f1c;--ld5:#3a3530;--ld6:#ff7a5f;--ld7:#2c2824;--ld8:#111111;--ld9:#333;--ld10:#3a3530}
+
+:root{color-scheme:light dark;--bg:var(--ld1);--ink:var(--ld2);--mute:var(--ld3);--panel:var(--ld4);--line:var(--ld5);--acc:#c8371e;--acc2:var(--ld6)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
@@ -44,7 +49,7 @@ section.white{background:var(--panel)}
 .bars{display:grid;gap:10px;margin:18px 0}
 .bar{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 7.5em;gap:12px;align-items:center}
 @media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr) auto}.bar .tr{grid-column:1/-1;order:3}}
-.tr{height:22px;background:light-dark(#efece7,#2c2824);border-radius:4px;overflow:hidden}
+.tr{height:22px;background:var(--ld7);border-radius:4px;overflow:hidden}
 .tr div{height:100%;border-radius:4px}
 .bar .n{text-align:end;font-variant-numeric:tabular-nums;font-weight:500}
 .bar .n small{display:block;color:var(--mute);font-weight:400;font-size:13px}
@@ -133,7 +138,7 @@ select{font:inherit;font-size:17px;padding:10px 12px;border-radius:8px;border:1p
 <link rel="canonical" href="https://estadoabierto.uy/gasto/">
 </head>
 <body>
-<div role="navigation" aria-label="Estado Abierto" style="font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:light-dark(#ffffff,#111111);color:light-dark(#141210,#ece8e2);border-bottom:1px solid light-dark(#d8d4cc,#333);padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center"><a href="/" style="color:inherit;font-weight:700;text-decoration:none">Estado Abierto</a><a href="/gasto/" style="color:inherit" aria-current="page">En qué gasta el Estado</a><a href="/intendencias/" style="color:inherit">Intendencias a revisar</a><a href="/semana/" style="color:inherit">Compras de la semana</a><a href="/datos/" style="color:inherit">Datos abiertos</a></div>
+<div role="navigation" aria-label="Estado Abierto" style="font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--ld8);color:var(--ld2);border-bottom:1px solid var(--ld9);padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center"><a href="/" style="color:inherit;font-weight:700;text-decoration:none">Estado Abierto</a><a href="/gasto/" style="color:inherit" aria-current="page">En qué gasta el Estado</a><a href="/intendencias/" style="color:inherit">Intendencias a revisar</a><a href="/semana/" style="color:inherit">Compras de la semana</a><a href="/pedidos/">Pedidos</a><a href="/datos/" style="color:inherit">Datos abiertos</a></div>
 
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -584,7 +589,7 @@ const fmt=n=>n.toLocaleString('es-UY',{maximumFractionDigits:1});
 const names=Object.keys(D).sort((a,b)=>a.localeCompare(b,'es'));
 for(const k in D){const t=EA.TCR[k];D[k].o=t&&t[1]?t[1][1]/1000:null}
 const pc=d=>d.g?d.g*1e6/d.p:null;
-const B=['#f2c4b8','#e8836b','#c8371e','#7d1f10'],GR='light-dark(#d6d1ca,#3a3530)';
+const B=['#f2c4b8','#e8836b','#c8371e','#7d1f10'],GR='var(--ld10)';
 const M={
 p:{b:'Habitantes',t:'Cuánta gente vive en cada departamento (Censo 2023)',v:d=>d.p,s:[[60000,'Menos de 60.000'],[100000,'60.000 a 100.000'],[200000,'100.000 a 200.000'],[1e12,'Más de 200.000']]},
 g:{b:'Gasto por habitante',t:'Cuánto gastó la intendencia por cada habitante en 2024',v:pc,s:[[30000,'Menos de $30.000'],[40000,'$30.000 a $40.000'],[55000,'$40.000 a $55.000'],[1e12,'Más de $55.000']]},

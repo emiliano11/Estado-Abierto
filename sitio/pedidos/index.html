@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedidos a las intendencias · Estado Abierto</title>
+<meta name="claude:search" content="Sección de Estado Abierto que lista los pedidos de acceso a la información pública (Ley 18.381) hechos a las intendencias de Uruguay, con la fecha de envío y un contador de los días hábiles que le quedan a cada intendencia para responder. Cada pedido se ve en gris si no se mandó, con una barra de plazo si está corriendo y en rojo si venció sin respuesta. Es un seguimiento de pedidos de transparencia, tipo semáforo de plazos.">
+<meta name="description" content="Cada pedido de acceso a la información que Estado Abierto hace a las intendencias, con su fecha y los días hábiles que quedan para responder según la Ley 18.381.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Pedidos de información a las intendencias">
+<meta property="og:description" content="Qué se le pidió a cada intendencia, cuándo, y cuántos días hábiles le quedan para responder según la Ley 18.381.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://estadoabierto.uy/pedidos/">
+<meta property="og:site_name" content="Estado Abierto">
+<link rel="canonical" href="https://estadoabierto.uy/pedidos/">
+<style>
+:root{color-scheme:light dark;--bg:#f4f2ee;--ink:#141210;--mute:#5b554e;--panel:#ffffff;--line:#d8d3cb;--acc:#b8321b;--ok:#1d7a46;--warn:#9a5b00;--off:#e6e2db;--top:#fff;--onc:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#141311;--ink:#ece8e2;--mute:#a8a199;--panel:#1f1c19;--line:#38332e;--acc:#ff7a5f;--ok:#5fd08f;--warn:#f0b14a;--off:#2b2723;--top:#111;--onc:#141311}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#141311;--ink:#ece8e2;--mute:#a8a199;--panel:#1f1c19;--line:#38332e;--acc:#ff7a5f;--ok:#5fd08f;--warn:#f0b14a;--off:#2b2723;--top:#111;--onc:#141311}
+:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--acc)}
+.top{font-size:14px;background:var(--top);border-bottom:1px solid var(--line);padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.top a{color:inherit}.top a:first-child{font-weight:700;text-decoration:none}
+.in{max-width:900px;margin:0 auto;padding:0 18px}
+header{padding:34px 0 6px}
+.tag{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);font-weight:700}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.08;margin:8px 0 10px}
+h2{font-size:clamp(22px,3.4vw,28px);line-height:1.15;margin:34px 0 10px}
+.lead{color:var(--mute);margin:0 0 6px;font-size:18px;max-width:42em}
+.note{border-left:4px solid var(--acc);background:var(--panel);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;font-size:15px}
+.note p{margin:0 0 6px}.note p:last-child{margin:0}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:18px 0}
+.res div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
+.res b{display:block;font-size:30px;line-height:1.1}
+.res span{color:var(--mute);font-size:14px}
+.res .r b{color:var(--acc)}.res .g b{color:var(--ok)}
+.ped{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--off);border-radius:12px;padding:16px 18px;margin:12px 0}
+.ped.run{border-left-color:var(--ink)}.ped.close{border-left-color:var(--warn)}.ped.late{border-left-color:var(--acc)}.ped.done{border-left-color:var(--ok)}.ped.tarde{border-left-color:var(--warn)}
+.tarde .st{background:var(--warn);color:var(--onc)}.tarde .bar i{background:var(--warn)}
+.aviso{color:var(--acc);font-weight:600;font-size:14px;margin:6px 0 0}
+.ped h3{margin:0;font-size:20px}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline}
+.st{font-weight:700;font-size:14px;padding:3px 10px;border-radius:999px;background:var(--off);color:var(--ink)}
+.late .st{background:var(--acc);color:var(--onc)}
+.done .st{background:var(--ok);color:var(--onc)}
+.close .st{background:var(--warn);color:var(--onc)}
+.big{font-size:clamp(34px,7vw,48px);font-weight:800;line-height:1;margin:12px 0 4px}
+.late .big,.tarde .big{color:var(--acc)}.done .big{color:var(--ok)}
+.big small{font-size:16px;font-weight:600;color:var(--mute);margin-left:6px}
+.bar{height:12px;border-radius:6px;background:var(--off);border:1px solid var(--mute);overflow:hidden;margin:10px 0 6px}
+.bar i{display:block;height:100%;background:var(--ink)}
+.close .bar i{background:var(--warn)}.late .bar i{background:var(--acc)}.done .bar i{background:var(--ok)}
+.meta{color:var(--mute);font-size:14px;margin:4px 0 0}
+details{margin-top:8px}summary{cursor:pointer;color:var(--acc);font-weight:600;min-height:32px}
+ol.q{margin:8px 0;padding-left:22px;font-size:15px}
+.grp{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.grp div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.grp h3{margin:0 0 4px;font-size:16px}.grp p{margin:0;color:var(--mute);font-size:15px}
+.tl{list-style:none;padding:0;margin:10px 0;display:grid;gap:8px}
+.tl li{display:flex;gap:12px;align-items:baseline}
+.tl b{flex:none;width:7.5em}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+footer{border-top:1px solid var(--line);padding:20px 0 40px;margin-top:34px;color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Estado Abierto"><a href="/">Estado Abierto</a><a href="/gasto/">En qué gasta el Estado</a><a href="/intendencias/">Intendencias a revisar</a><a href="/semana/">Compras de la semana</a><a href="/pedidos/" aria-current="page">Pedidos</a><a href="/datos/">Datos abiertos</a></nav>
+
+<header class="in">
+ <span class="tag">Ley 18.381 · acceso a la información pública</span>
+ <h1>Lo que le pedimos a cada intendencia, y cuánto le queda para responder</h1>
+ <p class="lead">Cada pedido aparece con la fecha en que se mandó y un contador de los días hábiles que la ley le da a la intendencia para contestar. Si el plazo vence sin respuesta, queda en rojo.</p>
+</header>
+
+<main class="in">
+ <div class="res" id="res" aria-live="polite"></div>
+
+ <div class="note" role="note">
+  <p><b>Mostrar lo que falta también es un dato.</b> El contador no acusa a nadie: una demora puede tener explicación, y la ley deja que la intendencia pida más tiempo. Solo muestra qué se pidió, cuándo y si llegó respuesta dentro del plazo.</p>
+ </div>
+
+ <h2>Pedidos</h2>
+ <div id="lista"><noscript><p class="note">El contador necesita JavaScript. Los datos de cada pedido están en el código de esta página, en el bloque «pedidos».</p></noscript></div>
+
+ <h2>Qué dice la ley sobre el plazo</h2>
+ <ul class="tl">
+  <li><b>20 días hábiles</b><span>es lo máximo que tiene la intendencia para dar la información, negarla o contestar, si no puede hacerlo en el momento (artículo 15).</span></li>
+  <li><b>+20 días hábiles</b><span>puede sumar la intendencia si hay circunstancias excepcionales, avisando por escrito y con razones (artículo 15). Cuando avise, el pedido pasa a mostrar 40 días.</span></li>
+  <li><b>Si vence</b><span>sin una resolución notificada, la ley dice que quien pidió puede acceder a la información (artículo 18).</span></li>
+ </ul>
+ <p class="meta">Fuente: <a href="https://www.impo.com.uy/bases/leyes/18381-2008">Ley 18.381 en IMPO</a>, leída el 21 de diciembre de 2026.</p>
+
+ <h2>Las otras 15 intendencias, todavía sin pedido</h2>
+ <p>Solo 4 intendencias publican un mail para estos pedidos. Con el resto hay que usar otra vía, y se irán sumando acá cuando se pida.</p>
+ <div class="grp" id="otras"></div>
+ <p class="meta">Vías revisadas en el sitio oficial de cada intendencia el 15 de diciembre de 2026.</p>
+
+ <h2>Cómo se cuentan los días</h2>
+ <div class="note" role="note">
+  <p>El contador arranca el día hábil siguiente al envío y saltea sábados, domingos, feriados nacionales (con los traslados a lunes de la Ley 16.805), Carnaval y toda la Semana de Turismo.</p>
+  <p>Puede diferir en uno o dos días si la intendencia tiene feriados propios o cierra otro día. En caso de duda, manda lo que dice la ley.</p>
+  <p><b>Lo arma una IA.</b> Una inteligencia artificial (Claude, de Anthropic) hace las cuentas y escribe los textos. Puede equivocarse. Si ves un error, escribí a estadoabiertouy@gmail.com.</p>
+ </div>
+
+</main>
+
+<footer class="in">Estado Abierto es un proyecto independiente de Centra Labs, de código abierto. Sin nombres de personas: cada pedido se dirige a la intendencia como institución.</footer>
+
+<!-- Datos de los pedidos. Para arrancar el contador, poné en "enviado" la fecha (AAAA-MM-DD).
+     "prorroga": true cuando la intendencia avise por escrito que usa los 20 días extra.
+     "respuesta": fecha en que llegó la respuesta; "parcial": true si respondió solo una parte. -->
+<script type="application/json" id="pedidos">[
+ {"id":"montevideo","nombre":"Montevideo","via":"Mail para pedidos de acceso a la información","enviado":null,"prorroga":false,"respuesta":null,"parcial":false},
+ {"id":"florida","nombre":"Florida","via":"Mail de Asuntos Legales, con su formulario","enviado":null,"prorroga":false,"respuesta":null,"parcial":false},
+ {"id":"lavalleja","nombre":"Lavalleja","via":"Mail del área de transparencia, o formulario web","enviado":null,"prorroga":false,"respuesta":null,"parcial":false},
+ {"id":"rio-negro","nombre":"Río Negro","via":"Mail de contacto que indica su página de acceso a la información","enviado":null,"prorroga":false,"respuesta":null,"parcial":false}
+]</script>
+<script>
+{
+const PEDIDOS=JSON.parse(document.getElementById("pedidos").textContent);
+const QUE=["Gasto en publicidad oficial, por medio de comunicación y por año.","Compras directas: empresa, monto, objeto y motivo de la excepción.","Obras públicas: contrato, empresa, monto previsto y final, avance y fotos oficiales con permiso de uso.","Ingresos de personal por año y por vía de ingreso, sin datos personales.","Gastos en viáticos, combustible, vehículos y horas extra, por año."];
+const OTRAS=[
+ ["Solo formulario web","Maldonado, Rocha y San José"],
+ ["Solo en persona","Paysandú y Tacuarembó"],
+ ["Mail general, sin canal propio para pedidos","Salto, Soriano, Treinta y Tres y Flores"],
+ ["Sin mail publicado","Artigas, Cerro Largo, Durazno y Rivera"],
+ ["No pudimos leer su sitio","Canelones y Colonia"]
+];
+
+// ---- Calendario ----
+const pad=n=>String(n).padStart(2,"0");
+const iso=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const parse=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
+const plus=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const pascua=y=>{const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mes=Math.floor((h+l-7*m+114)/31),dia=((h+l-7*m+114)%31)+1;return new Date(y,mes-1,dia)};
+const cacheF={};
+const feriados=y=>{
+ if(cacheF[y])return cacheF[y];
+ const s=new Set();
+ [[1,1],[1,6],[5,1],[6,19],[7,18],[8,25],[11,2],[12,25]].forEach(([m,d])=>s.add(iso(new Date(y,m-1,d))));
+ // trasladables (Ley 16.805): martes o miércoles al lunes anterior; jueves o viernes al lunes siguiente
+ [[4,19],[5,18],[10,12]].forEach(([m,d])=>{const x=new Date(y,m-1,d),w=x.getDay();s.add(iso(w===2||w===3?plus(x,1-w):w===4||w===5?plus(x,8-w):x))});
+ const p=pascua(y);
+ [-48,-47].forEach(n=>s.add(iso(plus(p,n))));        // Carnaval
+ for(let n=-6;n<=-2;n++)s.add(iso(plus(p,n)));        // Semana de Turismo
+ return cacheF[y]=s;
+};
+const habil=d=>{const w=d.getDay();return w!==0&&w!==6&&!feriados(d.getFullYear()).has(iso(d))};
+const sumarHabiles=(d,n)=>{let x=new Date(d),c=0;while(c<n){x=plus(x,1);if(habil(x))c++}return x};
+const habilesEntre=(a,b)=>{let c=0,x=new Date(a);while(x<b){x=plus(x,1);if(habil(x))c++}return c}; // (a, b]
+const fmt=d=>d.toLocaleDateString("es-UY",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+const fmtC=d=>d.toLocaleDateString("es-UY",{day:"numeric",month:"long",year:"numeric"});
+
+// ---- Estado de cada pedido ----
+const hoyReal=()=>{try{return parse(new Intl.DateTimeFormat("en-CA",{timeZone:"America/Montevideo"}).format(new Date()))}catch(e){const t=new Date();return new Date(t.getFullYear(),t.getMonth(),t.getDate())}}; // fecha de hoy en Uruguay
+const hoy=hoyReal();
+const estado=p=>{
+ if(!p.enviado)return{k:"off",st:"Escrito, no enviado todavía"};
+ const env=parse(p.enviado),tot=p.prorroga?40:20,lim=sumarHabiles(env,tot);
+ if(p.respuesta){const r=parse(p.respuesta);if(r<env)return{k:"off",st:"Revisar fechas",env,lim,tot,mal:true};const u=habilesEntre(env,r),fuera=r>lim;return{k:fuera?"tarde":"done",st:(p.parcial?"Respondió una parte":"Respondió")+(fuera?" fuera de plazo":""),env,lim,tot,u,r,fuera,atr:fuera?habilesEntre(lim,r):0}}
+ if(hoy<env)return{k:"off",st:"Programado",env,lim,tot};
+ const u=Math.min(habilesEntre(env,hoy),tot);
+ if(hoy<=lim){const q=habilesEntre(hoy,lim);return{k:q<=5?"close":"run",st:q===0?"Vence hoy":"En plazo",env,lim,tot,u,q}}
+ return{k:"late",st:"Venció sin respuesta",env,lim,tot,u:tot,atr:habilesEntre(lim,hoy)};
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cuerpo=e=>{
+ if(e.mal)return`<p class="aviso">La fecha de respuesta es anterior a la de envío. Revisá las dos fechas.</p>`;
+ if(e.k==="off"&&!e.env)return`<p class="meta">El pedido está redactado. El contador arranca el día que se mande.</p>`;
+ if(e.k==="off")return`<p class="meta">Se manda el ${fmtC(e.env)}.</p>`;
+ const bar=`<div class="bar" role="img" aria-label="${e.u} de ${e.tot} días hábiles usados"><i style="width:${Math.round(e.u/e.tot*100)}%"></i></div>`;
+ const pr=e.tot===40?" Incluye la prórroga de 20 días que avisó la intendencia.":"";
+ if(e.k==="done"||e.k==="tarde"){const bR=`<div class="bar" role="img" aria-label="Tardó ${e.u} días hábiles, con un plazo de ${e.tot}"><i style="width:${Math.min(100,Math.round(e.u/e.tot*100))}%"></i></div>`;return`<div class="big">${e.u}<small>${e.u===1?"día hábil":"días hábiles"} en responder</small></div>${bR}<p class="meta">Pedido el ${fmtC(e.env)}. Respondió el ${fmtC(e.r)}. El plazo de ${e.tot} días hábiles vencía el ${fmtC(e.lim)}${e.fuera?`, así que llegó ${e.atr} ${e.atr===1?"día hábil":"días hábiles"} después`:", así que llegó a tiempo"}.${pr}</p>`}
+ if(e.k==="late")return`<div class="big">${e.atr}<small>${e.atr===1?"día hábil":"días hábiles"} pasado el plazo</small></div>${bar}<p class="meta">Pedido el ${fmtC(e.env)}. El plazo de ${e.tot} días hábiles venció el ${fmt(e.lim)} y no hay respuesta registrada.${pr}</p>`;
+ if(e.q===0)return`<div class="big">Hoy<small>es el último día hábil del plazo</small></div>${bar}<p class="meta">Pedido el ${fmtC(e.env)}. Van ${e.u} de ${e.tot} días hábiles.${pr}</p>`;
+ return`<div class="big">${e.q}<small>${e.q===1?"día hábil le queda":"días hábiles le quedan"}</small></div>${bar}<p class="meta">Pedido el ${fmtC(e.env)}. Van ${e.u} de ${e.tot} días hábiles. El plazo vence el ${fmt(e.lim)}.${pr}</p>`;
+};
+const draw=()=>{
+ const E=PEDIDOS.map(estado);
+ document.getElementById("lista").innerHTML=PEDIDOS.map((p,i)=>{const e=E[i];return`<article class="ped ${e.k}"><div class="row"><h3>Intendencia de ${esc(p.nombre)}</h3><span class="st">${e.st}</span></div>${cuerpo(e)}<p class="meta">Vía: ${esc(p.via)}.</p><details><summary>Qué se pidió</summary><p class="meta">Datos de 2020 a 2025, en planilla y por año:</p><ol class="q">${QUE.map(q=>`<li>${esc(q)}</li>`).join("")}</ol></details></article>`}).join("");
+ const n=k=>E.filter(e=>k.includes(e.k)).length,env=PEDIDOS.filter(p=>p.enviado&&parse(p.enviado)<=hoy).length;
+ document.getElementById("res").innerHTML=[["",PEDIDOS.length,"pedidos escritos"],["",env,"enviados"],["",n(["run","close"]),"en plazo"],["r",n(["late"]),"vencidos sin respuesta"],["g",n(["done","tarde"]),"respondidos"]].map(([c,v,t])=>`<div class="${c}"><b>${v}</b><span>${t}</span></div>`).join("");
+};
+document.getElementById("otras").innerHTML=OTRAS.map(([t,l])=>`<div><h3>${t}</h3><p>${l}</p></div>`).join("");
+
+
+draw();
+}
+</script>
+<script src="/fondo3d.js" data-intensidad="suave" defer></script>
+</body>
+</html>
