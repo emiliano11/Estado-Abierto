@@ -62,7 +62,7 @@ DEPTOS_N = sorted(((sin_tildes(d), d) for d in DEPTOS), key=lambda x: -len(x[0])
 def departamento(nombre_comprador):
     """Devuelve (departamento, 'Intendencia'|'Junta') o None si no es un gobierno departamental."""
     n = sin_tildes(nombre_comprador or "")
-    if "intendencia" in n or "gobierno departamental" in n:
+    if "intendencia" in n or "gobierno departamental" in n or re.search(r"\bgobierno de\b", n):
         tipo = "Intendencia"
     elif "junta departamental" in n:
         tipo = "Junta Departamental"
@@ -72,6 +72,15 @@ def departamento(nombre_comprador):
         if re.search(r"\b" + re.escape(clave) + r"\b", n):
             return depto, tipo
     return None
+
+
+PALABRAS_LOCALES = ["intend", "gobierno", "junta", "municip", "departamental"]
+
+
+def parece_local(nombre):
+    """True si el nombre suena a gobierno departamental o local (para el control de descartados)."""
+    n = sin_tildes(nombre)
+    return any(p in n for p in PALABRAS_LOCALES) or any(re.search(r"\b" + re.escape(c) + r"\b", n) for c, _ in DEPTOS_N)
 
 
 # ---------- red ----------
@@ -218,7 +227,7 @@ def leer_release(aviso):
                 break
     dep = departamento(comprador)
     if not dep:
-        return {"guid": aviso["guid"], "fuera": True}
+        return {"guid": aviso["guid"], "fuera": True, "comprador": comprador}
     tender = r.get("tender")
     compra = {
         "guid": aviso["guid"],
@@ -264,7 +273,7 @@ def leer_release(aviso):
             "articulos": arts,
         })
     if not compra["adjudicaciones"]:
-        return {"guid": aviso["guid"], "fuera": True}
+        return {"guid": aviso["guid"], "fuera": True, "comprador": comprador, "sin_adjudicacion": True}
     return compra
 
 
@@ -329,6 +338,9 @@ def main():
         print("Datos abiertos rearmados. Compras guardadas:", ind["todas"]["compras"])
         return
     vistos = leer_json("vistos.json", {})        # guid -> fecha en que se vio
+    if os.environ.get("REVISAR_TODO") == "1":
+        print("REVISAR_TODO=1: vuelvo a leer todos los avisos de los últimos %d días." % DIAS_RSS)
+        vistos = {}
     compras = leer_json("compras.json", [])
     fuentes = leer_json("fuentes.json", {})
 
@@ -358,6 +370,8 @@ def main():
     # 2) bajar cada adjudicación y quedarse con las de gobiernos departamentales
     nuevas, errores = [], 0
     hoy_txt = ahora.date().isoformat()
+    descartados = {}   # compradores que parecen locales pero no entraron (para revisar a mano)
+    sin_adj = 0
     with cf.ThreadPoolExecutor(max_workers=HILOS) as ex:
         futuros = {ex.submit(leer_release, p): p for p in pendientes}
         for fu in cf.as_completed(futuros):
@@ -367,11 +381,26 @@ def main():
             except Exception as e:
                 errores += 1
                 print("No pude leer", p["link"], "->", e)
-                continue  # no lo marco como visto: se reintenta la semana que viene
+                if isinstance(e, urllib.error.HTTPError) and e.code == 404:
+                    vistos[p["guid"]] = hoy_txt  # ARCE lo borró: no tiene sentido reintentarlo cada semana
+                continue  # otros errores no los marco como vistos: se reintentan la semana que viene
             vistos[p["guid"]] = hoy_txt
             if res and not res.get("fuera"):
                 nuevas.append(res)
-    print("De gobiernos departamentales:", len(nuevas), "| errores:", errores)
+            elif res:
+                if res.get("sin_adjudicacion") and departamento(res.get("comprador") or ""):
+                    sin_adj += 1
+                nom = res.get("comprador") or "(sin nombre)"
+                if parece_local(nom):
+                    descartados[nom] = descartados.get(nom, 0) + 1
+    print("De gobiernos departamentales:", len(nuevas), "| errores:", errores,
+          "| de gobiernos departamentales sin adjudicación activa:", sin_adj)
+    if descartados:
+        print("Compradores con nombre local que NO entraron (revisar):")
+        for nom, k in sorted(descartados.items(), key=lambda x: -x[1])[:40]:
+            print("  %5d  %s" % (k, nom))
+    guardar_json("compradores-no-incluidos.json",
+                 {"revisado": hoy_txt, "compradores": dict(sorted(descartados.items(), key=lambda x: -x[1]))})
 
     # 3) juntar, ordenar y recortar
     por_guid = {c["guid"]: c for c in compras}

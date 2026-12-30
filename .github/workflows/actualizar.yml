@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 9 * * 1"   # lunes 9:00 UTC = 6:00 de Uruguay
   workflow_dispatch:       # botón "Run workflow" para correrlo a mano
+    inputs:
+      revisar_todo:
+        description: "Volver a leer todos los avisos de los últimos 35 días (tarda más)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # para guardar los datos nuevos en el repositorio
@@ -19,6 +24,8 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Bajar compras nuevas y rearmar la página
+        env:
+          REVISAR_TODO: ${{ inputs.revisar_todo && '1' || '0' }}
         run: python3 scripts/actualizar.py
 
       - name: Guardar los cambios (Netlify publica solo al ver el cambio)
