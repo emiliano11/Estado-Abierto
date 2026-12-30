@@ -1,2 +1,2 @@
-﻿id_compra,publicada,departamento,tipo_comprador,comprador,compra_directa,procedimiento,titulo,empresa,fecha_adjudicacion,monto_uyu,monto_usd,otros_montos,articulos,ficha,guid
-1361017,2026-11-20,Artigas,Intendencia,Intendencia de Artigas,no,Licitación Abreviada 11/2026,,CERAMICAS CASTRO S A,2026-10-01,3645600,,,1,https://www.comprasestatales.gub.uy/consultas/detalle/id/1361017,adjudicacion-1361017
+﻿id_compra,publicada,departamento,tipo_comprador,comprador,compra_directa,procedimiento,titulo,empresa,fecha_adjudicacion,monto_uyu,monto_usd,otros_montos,total_ficha_uyu,total_ficha_usd,articulos,ficha,guid
+1361017,2026-11-20,Artigas,Intendencia,Intendencia de Artigas,no,Licitación Abreviada 11/2026,,CERAMICAS CASTRO S A,2026-10-01,3645600,,,,,1,https://www.comprasestatales.gub.uy/consultas/detalle/id/1361017,adjudicacion-1361017

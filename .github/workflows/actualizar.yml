@@ -30,7 +30,7 @@ jobs:
             echo "No hubo cambios esta semana."
           else
             git commit -m "Compras de la semana: $(date -u +%Y-%m-%d)"
-            git push
+            git pull --rebase --autostash && git push
           fi
 
       - name: Avisar si salió una fuente nueva

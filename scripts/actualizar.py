@@ -28,6 +28,7 @@ import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import api  # noqa: E402  (datos abiertos para descargar)
+import buscador  # noqa: E402  (compras que no están en los datos abiertos)
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATOS = os.path.join(RAIZ, "datos")
@@ -377,6 +378,9 @@ def main():
     por_guid = {c["guid"]: c for c in compras}
     for c in nuevas:
         por_guid[c["guid"]] = c
+    buscador.unir(por_guid, buscador.bajar_todas(bajar, departamento, compras, ahora,
+                                                 os.path.join(DATOS, "muestras")))
+    buscador.completar_fichas(bajar, list(por_guid.values()), HILOS)
     completar_procedimientos(list(por_guid.values()))
     # el archivo histórico guarda todo, sin el recorte de 120 días de la página
     api.actualizar_archivo(DATOS, list(por_guid.values()))

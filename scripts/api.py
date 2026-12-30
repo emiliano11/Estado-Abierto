@@ -40,6 +40,8 @@ CAMPOS_COMPRAS = [
     ("monto_uyu", "Suma en pesos uruguayos, sin impuestos"),
     ("monto_usd", "Suma en dólares, sin impuestos"),
     ("otros_montos", "Montos en otras monedas, como MONEDA:monto separados por ;"),
+    ("total_ficha_uyu", "Total en pesos publicado por ARCE. Suele incluir impuestos. Solo en compras leídas del buscador"),
+    ("total_ficha_usd", "Total en dólares publicado por ARCE, con el mismo criterio"),
     ("articulos", "Cantidad de artículos adjudicados a esa empresa"),
     ("ficha", "Enlace a la ficha oficial de la compra en ARCE"),
     ("guid", "Identificador del aviso de ARCE"),
@@ -66,6 +68,28 @@ def slug(texto):
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
 
 
+# ---------- privacidad ----------
+UNIPERSONAL = "Proveedor unipersonal"
+_EMPRESA = re.compile(r"\b(S\.? ?A\.? ?S?|S\.? ?R\.? ?L\.?|S\.? ?C\.?|S\.? ?G\.?|LTDA|LIMITADA|SOCIEDAD|COOP\w*|"
+                      r"CIA|COMPA\w+|ASOC\w*|FUNDACION|INC|CONSORCIO|HNOS|HERMANOS|SUCESION|INSTITUTO|CENTRO|DIRECCION|FACULTAD|"
+                      r"IGLESIA|BANCO|ADMINISTRACION|UNIVERSIDAD|CLUB|INTENDENCIA|MINISTERIO|UTE|OSE|ANTEL|ANCAP|Y OTROS|"
+                      r"GROUP|GRUPO|URUGUAY|SERVICIOS|INGENIERIA|COMERCIAL)\b")
+
+
+def es_persona(nombre):
+    """Aproximación: 2 a 10 palabras solo con letras y sin ninguna palabra típica de empresa."""
+    n = "".join(c for c in unicodedata.normalize("NFD", nombre or "") if unicodedata.category(c) != "Mn").upper()
+    return bool(re.fullmatch(r"[A-Z']+( [A-Z']+){1,9}", n.strip())) and not _EMPRESA.search(n)
+
+
+def para_publicar(compras):
+    """Copia sin nombres de personas: quien vende como unipersonal figura como tal. La ficha oficial sigue enlazada."""
+    return [dict(c, adjudicaciones=[
+        dict({k: v for k, v in a.items() if k != "empresas"}, empresa=", ".join(dict.fromkeys(
+            UNIPERSONAL if es_persona(n) else n or "" for n in a.get("empresas") or [a.get("empresa")])))
+        for a in c.get("adjudicaciones") or []]) for c in compras]
+
+
 def _guardar(ruta, texto):
     os.makedirs(os.path.dirname(ruta), exist_ok=True)
     with open(ruta, "w", encoding="utf-8", newline="") as f:
@@ -73,7 +97,7 @@ def _guardar(ruta, texto):
 
 
 def _json(obj):
-    return json.dumps(obj, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
+    return json.dumps(obj, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n"
 
 
 # ---------- archivo histórico ----------
@@ -96,7 +120,7 @@ def actualizar_archivo(carpeta_datos, compras):
         for c in lista:
             actual[c["guid"]] = c
         orden = sorted(actual.values(), key=lambda c: (c.get("publicada") or "", c.get("id") or ""), reverse=True)
-        _guardar(ruta, _json(orden))
+        _guardar(ruta, json.dumps(orden, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
 
 
 def leer_archivo(carpeta_datos):
@@ -146,6 +170,8 @@ def filas_compras(compras):
                 "compra_directa": c.get("directa"), "procedimiento": c.get("procedimiento"),
                 "titulo": c.get("titulo"), "empresa": a.get("empresa"), "fecha_adjudicacion": a.get("fecha"),
                 "monto_uyu": montos.get("UYU"), "monto_usd": montos.get("USD"), "otros_montos": otros,
+                "total_ficha_uyu": (a.get("monto_ficha") or {}).get("UYU"),
+                "total_ficha_usd": (a.get("monto_ficha") or {}).get("USD"),
                 "articulos": len(a.get("articulos") or []), "ficha": c.get("ficha"), "guid": c.get("guid"),
             }
 
@@ -170,11 +196,11 @@ def _cabecera(revisado, alcance, compras):
             "nota": NOTA, "cantidad": len(compras), "compras": compras}
 
 
-def _total(compras, moneda):
+def _total(compras, moneda, campo="montos_sin_impuestos"):
     t = 0
     for c in compras:
         for a in c.get("adjudicaciones") or []:
-            v = (a.get("montos_sin_impuestos") or {}).get(moneda)
+            v = (a.get(campo) or {}).get(moneda)
             if isinstance(v, (int, float)):
                 t += v
     return round(t, 2)
@@ -182,7 +208,7 @@ def _total(compras, moneda):
 
 # ---------- exportar ----------
 def exportar(carpeta_datos, carpeta_sitio, plantilla, revisado, deptos):
-    compras = leer_archivo(carpeta_datos)
+    compras = para_publicar(leer_archivo(carpeta_datos))
     salida = os.path.join(carpeta_sitio, "datos")
     # se borran los archivos generados la vez anterior (nunca compras-intendencias.json ni otras cosas)
     for sub in ("intendencias", "meses"):
@@ -206,7 +232,7 @@ def exportar(carpeta_datos, carpeta_sitio, plantilla, revisado, deptos):
     for d in deptos:
         lista = [c for c in compras if c.get("departamento") == d]
         info = escribir("intendencias/" + slug(d), lista, "compras de %s (intendencia y junta)" % d)
-        info.update({"departamento": d, "monto_uyu": _total(lista, "UYU"),
+        info.update({"departamento": d, "monto_uyu": _total(lista, "UYU"), "total_ficha_uyu": _total(lista, "UYU", "monto_ficha"),
                      "compras_directas": sum(1 for c in lista if c.get("directa") is True),
                      "procedimiento_sin_confirmar": sum(1 for c in lista if c.get("directa") is None)})
         por_depto.append(info)
@@ -254,10 +280,10 @@ def _armar_pagina(salida, plantilla, ind):
     e = html.escape
     filas_d = []
     for d in ind["intendencias"]:
-        filas_d.append('<tr><td>%s</td><td class="n">%s</td><td class="n">%s</td><td class="n">%s</td><td class="n">%s</td>'
+        filas_d.append('<tr><td>%s</td><td class="n">%s</td><td class="n">%s</td><td class="n">%s</td><td class="n">%s</td><td class="n">%s</td>'
                        '<td><a href="%s">CSV</a> · <a href="%s">JSON</a></td></tr>' % (
                            e(d["departamento"]), _num(d["compras"]), _num(d["compras_directas"]), _num(d["procedimiento_sin_confirmar"]),
-                           _num(d["monto_uyu"]), e(d["csv"]), e(d["json"])))
+                           _num(d["monto_uyu"]), _num(d["total_ficha_uyu"]), e(d["csv"]), e(d["json"])))
     filas_m = []
     for m in ind["meses"]:
         filas_m.append('<tr><td>%s</td><td class="n">%s</td><td class="n">%s</td>'

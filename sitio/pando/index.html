@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pando: qué compra la Intendencia de Canelones · Estado Abierto</title>
+<meta name="description" content="Compras de la Intendencia de Canelones publicadas en ARCE: qué se compró, a qué empresa y por cuánto, con enlace a la ficha oficial.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--sea:light-dark(#bfe3ee,#12303c);--ink:light-dark(#13242e,#e8eef0);
+--soft:light-dark(#4a5b64,#a9bac2);--line:light-dark(#d9d6c4,#24414d);--panel:light-dark(#fff,#10252f);--brown:light-dark(#a8551b,#e0965c);--mag:light-dark(#d6127e,#ff4fa8)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--brown)}p{max-width:68ch;margin:0 0 12px}
+h1{font-size:clamp(30px,4.4vw,48px);line-height:1.05;margin:0 0 12px;font-weight:800}
+h2{font-size:clamp(22px,2.8vw,32px);line-height:1.1;margin:0 0 10px;font-weight:800}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1100px;margin:0 auto}
+.top{font:14px/1.4 system-ui,sans-serif;background:var(--panel);border-bottom:1px solid var(--line);padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.top a:first-child{font-weight:700;text-decoration:none}
+.hero{background:var(--sea)}
+.kpis{display:flex;flex-wrap:wrap;gap:12px 28px;margin:18px 0}.kpis div{flex:1 1 150px}
+.kpis b{display:block;font-size:clamp(24px,3vw,34px);font-weight:800;line-height:1.1}.kpis span{font-size:14px;color:var(--soft)}
+.soft{color:var(--soft);font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right;white-space:nowrap}
+input{font:inherit;color:inherit;background:var(--panel);border:2px solid var(--ink);border-radius:22px;padding:8px 16px;min-height:44px;width:min(100%,420px)}
+input:focus-visible,a:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+.aviso{background:var(--panel);border-left:4px solid var(--brown);padding:12px 16px;border-radius:6px;margin:16px 0}
+@media(max-width:640px){.oc{display:none}}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Secciones">
+  <a href="/">Estado Abierto</a><a href="/gasto/">En qué gasta el Estado</a><a href="/intendencias/">Intendencias a revisar</a><a href="/semana/">Compras de la semana</a><a href="/datos/">Datos abiertos</a>
+</nav>
+<main>
+<section class="band hero"><div class="in">
+  <h1>Pando: qué compra la Intendencia de Canelones</h1>
+  <p>Cada compra que la Intendencia publicó en ARCE, con la empresa que la ganó, cuánto se pagó y el enlace a la ficha oficial. Empezamos por Canelones porque es donde vive quien hace este proyecto.</p>
+  <div class="kpis" id="kpis" aria-live="polite"><div><b>…</b><span>cargando</span></div></div>
+  <p class="soft" id="periodo"></p>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Empresas que más vendieron</h2>
+  <p class="soft">Suma de lo adjudicado en el período, sin impuestos. Quien vende como persona figura como «Proveedor unipersonal»: el nombre está en la ficha oficial.</p>
+  <table><thead><tr><th>Empresa</th><th class="n">Compras</th><th class="n">Pesos</th><th class="n">Dólares</th></tr></thead><tbody id="empresas"></tbody></table>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Todas las compras</h2>
+  <label for="buscar">Buscar por lo que se compró o por empresa</label><br>
+  <input id="buscar" type="search" placeholder="Por ejemplo: Pando, hormigón, combustible" autocomplete="off">
+  <p class="soft" id="cuantas"></p>
+  <table><thead><tr><th>Fecha</th><th>Qué se compró</th><th class="oc">Empresa</th><th class="n">Monto</th></tr></thead><tbody id="compras"></tbody></table>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>¿Quién firma cada compra?</h2>
+  <div class="aviso">
+    <p><b>Todavía no lo sabemos.</b> ARCE publica qué se compró, a quién y por cuánto, pero no el nombre de quien firmó la resolución.</p>
+    <p>Es información pública: se puede pedir a la Intendencia con la Ley 18.381 de acceso a la información. Cuando llegue la respuesta, se suma acá con el documento original.</p>
+  </div>
+  <p class="soft">Ninguna compra se marca como irregular. Una compra directa o un monto alto no son delitos: son datos para mirar con atención. Armado automático por una IA a partir de datos públicos; puede tener errores y la ficha oficial manda.</p>
+</div></section>
+</main>
+<script>
+(async () => {
+  const fmt = (v, m) => v == null ? '' : (m === 'USD' ? 'US$ ' : '$ ') + Math.round(v).toLocaleString('es-UY');
+  const fecha = (f) => f ? f.split('-').reverse().join('/') : '';
+  const txt = (s) => document.createTextNode(s ?? '');
+  const celda = (fila, contenido, clase) => { const td = fila.insertCell(); if (clase) td.className = clase; td.append(contenido); return td; };
+  let datos;
+  try {
+    datos = await (await fetch('../datos/intendencias/canelones.json')).json();
+  } catch (e) {
+    document.getElementById('kpis').textContent = 'No se pudieron leer los datos.';
+    return;
+  }
+  const compras = (datos.compras || []).filter((c) => /canelones/i.test(c.comprador || ''));
+  const monto = (c, m) => (c.adjudicaciones || []).reduce((s, a) => s + ((a.montos_sin_impuestos || {})[m] || 0), 0);
+  const tot = (m) => compras.reduce((s, c) => s + monto(c, m), 0);
+  const fechas = compras.map((c) => c.publicada).filter(Boolean).sort();
+  const k = document.getElementById('kpis');
+  k.replaceChildren();
+  for (const [v, l] of [[compras.length.toLocaleString('es-UY'), 'compras publicadas'], [fmt(tot('UYU'), 'UYU'), 'en pesos, sin impuestos'], [fmt(tot('USD'), 'USD'), 'en dólares, sin impuestos'], [compras.filter((c) => c.directa).length.toLocaleString('es-UY'), 'compras directas']]) {
+    const d = document.createElement('div'); const b = document.createElement('b'); b.textContent = v; const s = document.createElement('span'); s.textContent = l; d.append(b, s); k.append(d);
+  }
+  document.getElementById('periodo').textContent = fechas.length
+    ? `Compras publicadas entre el ${fecha(fechas[0])} y el ${fecha(fechas.at(-1))}. Fuente: ARCE (comprasestatales.gub.uy). Datos revisados el ${datos.revisado}.`
+    : 'Todavía no hay compras guardadas para Canelones.';
+
+  const emp = new Map();
+  for (const c of compras) for (const a of c.adjudicaciones || []) {
+    const n = a.empresa || 'Sin dato'; const e = emp.get(n) || { n, c: 0, u: 0, d: 0 };
+    e.c++; e.u += (a.montos_sin_impuestos || {}).UYU || 0; e.d += (a.montos_sin_impuestos || {}).USD || 0; emp.set(n, e);
+  }
+  const te = document.getElementById('empresas');
+  for (const e of [...emp.values()].sort((a, b) => (b.u + b.d * 40) - (a.u + a.d * 40)).slice(0, 15)) {
+    const f = te.insertRow(); celda(f, txt(e.n)); celda(f, txt(e.c), 'n'); celda(f, txt(fmt(e.u || null, 'UYU')), 'n'); celda(f, txt(fmt(e.d || null, 'USD')), 'n');
+  }
+  document.querySelector('#empresas').closest('section').querySelector('.soft').append(' El orden pasa los dólares a pesos a 40 por dólar, solo para ordenar.');
+
+  const tc = document.getElementById('compras');
+  const orden = [...compras].sort((a, b) => (monto(b, 'UYU') + monto(b, 'USD') * 40) - (monto(a, 'UYU') + monto(a, 'USD') * 40));
+  const pintar = (q) => {
+    const t = q.trim().toLowerCase();
+    const lista = orden.filter((c) => !t || (c.titulo + ' ' + (c.adjudicaciones || []).map((a) => a.empresa).join(' ')).toLowerCase().includes(t));
+    tc.replaceChildren();
+    for (const c of lista.slice(0, 200)) {
+      const f = tc.insertRow();
+      celda(f, txt(fecha(c.publicada)));
+      const a = document.createElement('a'); a.href = c.ficha; a.rel = 'noopener'; a.textContent = c.titulo || c.procedimiento;
+      const td = celda(f, a); td.append(document.createElement('br'), Object.assign(document.createElement('span'), { className: 'soft', textContent: c.procedimiento || '' }));
+      celda(f, txt((c.adjudicaciones || []).map((x) => x.empresa).join(', ')), 'oc');
+      celda(f, txt([fmt(monto(c, 'UYU') || null, 'UYU'), fmt(monto(c, 'USD') || null, 'USD')].filter(Boolean).join(' + ')), 'n');
+    }
+    document.getElementById('cuantas').textContent = `${lista.length} compras${lista.length > 200 ? ', se muestran las 200 de mayor monto' : ''}.`;
+  };
+  document.getElementById('buscar').addEventListener('input', (e) => pintar(e.target.value));
+  pintar('');
+})();
+</script>
+</body>
+</html>
