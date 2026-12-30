@@ -1,7 +1,83 @@
 {
  "alcance": "compras de Treinta y Tres (intendencia y junta)",
- "cantidad": 29,
+ "cantidad": 30,
  "compras": [
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 70,
+       "descripcion": "MESA PARA COMPUTADOR DE BASE METALICA",
+       "moneda": "UYU",
+       "precio_unitario": 4553.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "MESA DE MADERA RECTANGULAR",
+       "moneda": "UYU",
+       "precio_unitario": 7550.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 25,
+       "descripcion": "MESA PARA AULA",
+       "moneda": "UYU",
+       "precio_unitario": 7550.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "NICOLAS DE MARCO Y CIA S A",
+     "fecha": "2026-12-29",
+     "montos_sin_impuestos": {
+      "UYU": 658460.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 20,
+       "descripcion": "MESA TRAPEZOIDAL DE MADERA",
+       "moneda": "UYU",
+       "precio_unitario": 8630.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "TERCIR S R L",
+     "fecha": "2026-12-29",
+     "montos_sin_impuestos": {
+      "UYU": 172600.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 220,
+       "descripcion": "SILLA DE PLASTICO",
+       "moneda": "UYU",
+       "precio_unitario": 1286.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "MOREIRA VIERA MARTIN",
+     "fecha": "2026-12-29",
+     "montos_sin_impuestos": {
+      "UYU": 282920.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1389944",
+   "guid": "adjudicacion-1389944",
+   "id": "1389944",
+   "procedimiento": "Concurso de Precios 18/2026",
+   "publicada": "2026-12-30",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
   {
    "adjudicaciones": [
     {
@@ -1050,5 +1126,5 @@
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
  "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",
- "revisado": "28/12/2026"
+ "revisado": "30/12/2026"
 }

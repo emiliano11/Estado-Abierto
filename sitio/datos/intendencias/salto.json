@@ -1,7 +1,37 @@
 {
  "alcance": "compras de Salto (intendencia y junta)",
- "cantidad": 5,
+ "cantidad": 6,
  "compras": [
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "PRESTAMO",
+       "moneda": "UYI",
+       "precio_unitario": 365094692.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "REPUBLICA AFISA.",
+     "fecha": "2026-04-22",
+     "montos_sin_impuestos": {
+      "UYI": 365094692.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Salto",
+   "departamento": "Salto",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1305234",
+   "guid": "adjudicacion-1305234",
+   "id": "1305234",
+   "procedimiento": "Licitación Pública 42605/2025",
+   "publicada": "2026-12-29",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
   {
    "adjudicaciones": [
     {
@@ -170,5 +200,5 @@
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
  "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",
- "revisado": "28/12/2026"
+ "revisado": "30/12/2026"
 }

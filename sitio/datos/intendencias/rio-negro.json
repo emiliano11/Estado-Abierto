@@ -1,7 +1,127 @@
 {
  "alcance": "compras de Río Negro (intendencia y junta)",
- "cantidad": 6,
+ "cantidad": 9,
  "compras": [
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 3,
+       "descripcion": "CAMION CON CAJA VOLCADORA",
+       "moneda": "USD",
+       "precio_unitario": 27500.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "TEOSAN SOCIEDAD ANONIMA",
+     "fecha": "2026-12-24",
+     "montos_sin_impuestos": {
+      "USD": 82500.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Río Negro",
+   "departamento": "Río Negro",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1381645",
+   "guid": "adjudicacion-1381645",
+   "id": "1381645",
+   "procedimiento": "Compra por Excepción 2/2026",
+   "publicada": "2026-12-30",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "EXPLOTACION DE LOCAL COMERCIAL DESTINADO A LA GASTRONOMIA",
+       "moneda": "UYU",
+       "precio_unitario": 275409.836,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "LUHERS PERALTA FERNANDO ARIEL E IRURETA LUHERS MARTIN ALFREDO",
+     "fecha": "2026-12-17",
+     "montos_sin_impuestos": {
+      "UYU": 275409.84
+     }
+    }
+   ],
+   "comprador": "Intendencia de Río Negro",
+   "departamento": "Río Negro",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1381263",
+   "guid": "adjudicacion-1381263",
+   "id": "1381263",
+   "procedimiento": "Licitación Abreviada 28/2026",
+   "publicada": "2026-12-30",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "RETROEXCAVADORA SOBRE NEUMATICOS",
+       "moneda": "USD",
+       "precio_unitario": 77500.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 2,
+       "descripcion": "TRACTOR",
+       "moneda": "USD",
+       "precio_unitario": 12630.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "CORPORACION DE MAQUINARIA S.A.",
+     "fecha": "2026-12-29",
+     "montos_sin_impuestos": {
+      "USD": 102760.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "AUTOELEVADOR",
+       "moneda": "USD",
+       "precio_unitario": 13900.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 1,
+       "descripcion": "GRAVILLADORA",
+       "moneda": "USD",
+       "precio_unitario": 22200.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "COMONSUR S.A.",
+     "fecha": "2026-12-29",
+     "montos_sin_impuestos": {
+      "USD": 36100.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Río Negro",
+   "departamento": "Río Negro",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375354",
+   "guid": "adjudicacion-1375354",
+   "id": "1375354",
+   "procedimiento": "Licitación Abreviada 27/2026",
+   "publicada": "2026-12-30",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
   {
    "adjudicaciones": [
     {
@@ -246,5 +366,5 @@
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
  "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",
- "revisado": "28/12/2026"
+ "revisado": "30/12/2026"
 }

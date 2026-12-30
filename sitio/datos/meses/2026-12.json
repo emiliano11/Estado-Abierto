@@ -1,7 +1,2574 @@
 {
  "alcance": "compras publicadas en 2026-12",
- "cantidad": 148,
+ "cantidad": 172,
  "compras": [
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 70,
+       "descripcion": "MESA PARA COMPUTADOR DE BASE METALICA",
+       "moneda": "UYU",
+       "precio_unitario": 4553.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "MESA DE MADERA RECTANGULAR",
+       "moneda": "UYU",
+       "precio_unitario": 7550.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 25,
+       "descripcion": "MESA PARA AULA",
+       "moneda": "UYU",
+       "precio_unitario": 7550.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "NICOLAS DE MARCO Y CIA S A",
+     "fecha": "2026-12-29",
+     "montos_sin_impuestos": {
+      "UYU": 658460.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 20,
+       "descripcion": "MESA TRAPEZOIDAL DE MADERA",
+       "moneda": "UYU",
+       "precio_unitario": 8630.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "TERCIR S R L",
+     "fecha": "2026-12-29",
+     "montos_sin_impuestos": {
+      "UYU": 172600.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 220,
+       "descripcion": "SILLA DE PLASTICO",
+       "moneda": "UYU",
+       "precio_unitario": 1286.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "MOREIRA VIERA MARTIN",
+     "fecha": "2026-12-29",
+     "montos_sin_impuestos": {
+      "UYU": 282920.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Treinta y Tres",
+   "departamento": "Treinta y Tres",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1389944",
+   "guid": "adjudicacion-1389944",
+   "id": "1389944",
+   "procedimiento": "Concurso de Precios 18/2026",
+   "publicada": "2026-12-30",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1300,
+       "descripcion": "HARINA DE TRIGO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 27.7273,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 1300,
+       "descripcion": "ACEITE COMESTIBLE",
+       "moneda": "UYU",
+       "precio_unitario": 75.4545,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "DAVID KANOVICH Y CIA.LTDA.",
+     "fecha": "2026-12-04",
+     "montos_sin_impuestos": {
+      "UYU": 134136.34
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 650,
+       "descripcion": "COCOA",
+       "moneda": "UYU",
+       "precio_unitario": 265.574,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 1300,
+       "descripcion": "AZUCAR BLANCO",
+       "moneda": "UYU",
+       "precio_unitario": 28.278,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "BUGAIOV AZURICA ALVARO MARTIN",
+     "fecha": "2026-12-04",
+     "montos_sin_impuestos": {
+      "UYU": 209384.5
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 1300,
+       "descripcion": "CHOCLO DESGRANADO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 19.5082,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 1300,
+       "descripcion": "ARVEJA EN CONSERVA",
+       "moneda": "UYU",
+       "precio_unitario": 12.2951,
+       "unidad": "LATA"
+      },
+      {
+       "cantidad": 1000,
+       "descripcion": "ARROZ (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 30.9091,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 650,
+       "descripcion": "LENTEJA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 57.3771,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "DONEGAL S A",
+     "fecha": "2026-12-04",
+     "montos_sin_impuestos": {
+      "UYU": 109548.51
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 650,
+       "descripcion": "AVENA LAMINADA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 57.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 1300,
+       "descripcion": "ALMIDON DE MAIZ",
+       "moneda": "UYU",
+       "precio_unitario": 24.45,
+       "unidad": "BOLSA"
+      }
+     ],
+     "empresa": "SPATZNER BOGDANOWICZ EDUARDO JOSEPH",
+     "fecha": "2026-12-04",
+     "montos_sin_impuestos": {
+      "UYU": 68835.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 1300,
+       "descripcion": "PULPA DE TOMATE",
+       "moneda": "UYU",
+       "precio_unitario": 41.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "COMPRASUY SAS",
+     "fecha": "2026-12-04",
+     "montos_sin_impuestos": {
+      "UYU": 53300.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Paysandú",
+   "departamento": "Paysandú",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387402",
+   "guid": "adjudicacion-1387402",
+   "id": "1387402",
+   "procedimiento": "Compra Directa 1159/2026",
+   "publicada": "2026-12-30",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 100,
+       "descripcion": "CAJA EXTERIOR PARA MODULOS",
+       "moneda": "UYU",
+       "precio_unitario": 92.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 100,
+       "descripcion": "CAJA EXTERIOR PARA MODULOS",
+       "moneda": "UYU",
+       "precio_unitario": 92.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 180,
+       "descripcion": "CAJA EXTERIOR PARA MODULOS",
+       "moneda": "UYU",
+       "precio_unitario": 168.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 944,
+       "descripcion": "MODULO TOMACORRIENTE 2 P EN LINEA + TIERRA",
+       "moneda": "UYU",
+       "precio_unitario": 72.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 100,
+       "descripcion": "MODULO INTERRUPTOR BIPOLAR",
+       "moneda": "UYU",
+       "precio_unitario": 152.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 100,
+       "descripcion": "MODULO INTERRUPTOR UNIPOLAR",
+       "moneda": "UYU",
+       "precio_unitario": 82.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "FIERRO VIGNOLI S A FIVISA",
+     "fecha": "2026-11-27",
+     "montos_sin_impuestos": {
+      "UYU": 140008.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 562,
+       "descripcion": "MODULO TOMACORRIENTE SCHUKO",
+       "moneda": "UYU",
+       "precio_unitario": 133.04,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "MERCOLUZ S A",
+     "fecha": "2026-11-27",
+     "montos_sin_impuestos": {
+      "UYU": 74768.48
+     }
+    }
+   ],
+   "comprador": "Intendencia de Paysandú",
+   "departamento": "Paysandú",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1384410",
+   "guid": "adjudicacion-1384410",
+   "id": "1384410",
+   "procedimiento": "Compra Directa 1095/2026",
+   "publicada": "2026-12-30",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 3,
+       "descripcion": "CAMION CON CAJA VOLCADORA",
+       "moneda": "USD",
+       "precio_unitario": 27500.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "TEOSAN SOCIEDAD ANONIMA",
+     "fecha": "2026-12-24",
+     "montos_sin_impuestos": {
+      "USD": 82500.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Río Negro",
+   "departamento": "Río Negro",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1381645",
+   "guid": "adjudicacion-1381645",
+   "id": "1381645",
+   "procedimiento": "Compra por Excepción 2/2026",
+   "publicada": "2026-12-30",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "EXPLOTACION DE LOCAL COMERCIAL DESTINADO A LA GASTRONOMIA",
+       "moneda": "UYU",
+       "precio_unitario": 275409.836,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "LUHERS PERALTA FERNANDO ARIEL E IRURETA LUHERS MARTIN ALFREDO",
+     "fecha": "2026-12-17",
+     "montos_sin_impuestos": {
+      "UYU": 275409.84
+     }
+    }
+   ],
+   "comprador": "Intendencia de Río Negro",
+   "departamento": "Río Negro",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1381263",
+   "guid": "adjudicacion-1381263",
+   "id": "1381263",
+   "procedimiento": "Licitación Abreviada 28/2026",
+   "publicada": "2026-12-30",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 900,
+       "descripcion": "NARANJA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 18.95,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 900,
+       "descripcion": "BANANA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 33.5,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "ALMIRON SCHULZ LUIS IGNACIO",
+     "fecha": "2026-10-22",
+     "montos_sin_impuestos": {
+      "UYU": 47205.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 1000,
+       "descripcion": "PAPA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 21.9,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 60,
+       "descripcion": "AJO",
+       "moneda": "UYU",
+       "precio_unitario": 28.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 900,
+       "descripcion": "MANZANA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 43.5,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "KIWI (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 188.5246,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "PAWELESKI COSTA JESSICA NATALI",
+     "fecha": "2026-10-22",
+     "montos_sin_impuestos": {
+      "UYU": 66500.49
+     }
+    }
+   ],
+   "comprador": "Intendencia de Paysandú",
+   "departamento": "Paysandú",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1379287",
+   "guid": "adjudicacion-1379287",
+   "id": "1379287",
+   "procedimiento": "Compra Directa 1010/2026",
+   "publicada": "2026-12-30",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "RETROEXCAVADORA SOBRE NEUMATICOS",
+       "moneda": "USD",
+       "precio_unitario": 77500.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 2,
+       "descripcion": "TRACTOR",
+       "moneda": "USD",
+       "precio_unitario": 12630.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "CORPORACION DE MAQUINARIA S.A.",
+     "fecha": "2026-12-29",
+     "montos_sin_impuestos": {
+      "USD": 102760.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "AUTOELEVADOR",
+       "moneda": "USD",
+       "precio_unitario": 13900.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 1,
+       "descripcion": "GRAVILLADORA",
+       "moneda": "USD",
+       "precio_unitario": 22200.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "COMONSUR S.A.",
+     "fecha": "2026-12-29",
+     "montos_sin_impuestos": {
+      "USD": 36100.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Río Negro",
+   "departamento": "Río Negro",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1375354",
+   "guid": "adjudicacion-1375354",
+   "id": "1375354",
+   "procedimiento": "Licitación Abreviada 27/2026",
+   "publicada": "2026-12-30",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 120,
+       "descripcion": "HARINA DE TRIGO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 26.3636,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 25,
+       "descripcion": "CHOCLO DESGRANADO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 208.1967,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 150,
+       "descripcion": "ACEITE COMESTIBLE",
+       "moneda": "UYU",
+       "precio_unitario": 75.4545,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 35,
+       "descripcion": "ARVEJA EN CONSERVA",
+       "moneda": "UYU",
+       "precio_unitario": 167.2131,
+       "unidad": "LATA"
+      },
+      {
+       "cantidad": 50,
+       "descripcion": "AZUCAR BLANCO",
+       "moneda": "UYU",
+       "precio_unitario": 34.5455,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 3,
+       "descripcion": "LEVADURA",
+       "moneda": "UYU",
+       "precio_unitario": 139.3443,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 30,
+       "descripcion": "ATUN ELABORADO",
+       "moneda": "UYU",
+       "precio_unitario": 23.7705,
+       "unidad": "LATA"
+      },
+      {
+       "cantidad": 10,
+       "descripcion": "ANANA EN ALMIBAR",
+       "moneda": "UYU",
+       "precio_unitario": 86.8853,
+       "unidad": "LATA"
+      },
+      {
+       "cantidad": 24,
+       "descripcion": "DULCE DE MEMBRILLO",
+       "moneda": "UYU",
+       "precio_unitario": 124.7723,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "DAVID KANOVICH Y CIA.LTDA.",
+     "fecha": "2026-10-06",
+     "montos_sin_impuestos": {
+      "UYU": 32261.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 60,
+       "descripcion": "QUESO DANBO",
+       "moneda": "UYU",
+       "precio_unitario": 270.0,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "DA CUNDA DE AGUSTINI VIRGINIA INES",
+     "fecha": "2026-10-06",
+     "montos_sin_impuestos": {
+      "UYU": 16200.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 80,
+       "descripcion": "QUESO RALLADO",
+       "moneda": "UYU",
+       "precio_unitario": 195.9016,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 60,
+       "descripcion": "JAMON",
+       "moneda": "UYU",
+       "precio_unitario": 326.2295,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 5,
+       "descripcion": "PANCETA",
+       "moneda": "UYU",
+       "precio_unitario": 450.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 7,
+       "descripcion": "POLVO PARA PREPARAR POSTRE",
+       "moneda": "UYU",
+       "precio_unitario": 113.935,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 7,
+       "descripcion": "POLVO PARA PREPARAR POSTRE",
+       "moneda": "UYU",
+       "precio_unitario": 135.25,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 6,
+       "descripcion": "POLVO PARA PREPARAR POSTRE",
+       "moneda": "UYU",
+       "precio_unitario": 130.33,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 10,
+       "descripcion": "LECHE ENTERA EN POLVO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 249.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 10,
+       "descripcion": "AJO Y PEREJIL DESECADO",
+       "moneda": "UYU",
+       "precio_unitario": 293.45,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 150,
+       "descripcion": "PURE DE PAPAS INSTANTANEO",
+       "moneda": "UYU",
+       "precio_unitario": 159.84,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "DURAZNOS EN ALMIBAR",
+       "moneda": "UYU",
+       "precio_unitario": 53.2787,
+       "unidad": "LATA"
+      },
+      {
+       "cantidad": 120,
+       "descripcion": "PAN RALLADO",
+       "moneda": "UYU",
+       "precio_unitario": 56.558,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 60,
+       "descripcion": "ALMIDON DE MAIZ",
+       "moneda": "UYU",
+       "precio_unitario": 40.1639,
+       "unidad": "BOLSA"
+      },
+      {
+       "cantidad": 3,
+       "descripcion": "AZUCAR IMPALPABLE",
+       "moneda": "UYU",
+       "precio_unitario": 69.673,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "VINAGRE",
+       "moneda": "UYU",
+       "precio_unitario": 26.3636,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 5,
+       "descripcion": "OREGANO DESECADO",
+       "moneda": "UYU",
+       "precio_unitario": 187.7049,
+       "unidad": "BOLSA"
+      }
+     ],
+     "empresa": "DONEGAL S A",
+     "fecha": "2026-10-06",
+     "montos_sin_impuestos": {
+      "UYU": 81359.84
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 200,
+       "descripcion": "ARROZ (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 65.76,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 200,
+       "descripcion": "PULPA DE TOMATE",
+       "moneda": "UYU",
+       "precio_unitario": 59.34,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 50,
+       "descripcion": "POLVO DE HORNEAR",
+       "moneda": "UYU",
+       "precio_unitario": 107.76,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 100,
+       "descripcion": "PASTA SECA DE TRIGO",
+       "moneda": "UYU",
+       "precio_unitario": 52.0,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "SPATZNER BOGDANOWICZ EDUARDO JOSEPH",
+     "fecha": "2026-10-06",
+     "montos_sin_impuestos": {
+      "UYU": 35608.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 15,
+       "descripcion": "CREMA DE LECHE",
+       "moneda": "UYU",
+       "precio_unitario": 186.0,
+       "unidad": "L"
+      },
+      {
+       "cantidad": 15,
+       "descripcion": "AVENA LAMINADA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 54.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 25,
+       "descripcion": "SAL FINA",
+       "moneda": "UYU",
+       "precio_unitario": 58.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 50,
+       "descripcion": "MANTECA",
+       "moneda": "UYU",
+       "precio_unitario": 89.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 25,
+       "descripcion": "SAL GRUESA",
+       "moneda": "UYU",
+       "precio_unitario": 58.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 2,
+       "descripcion": "NUEZ MOSCADA MOLIDA",
+       "moneda": "UYU",
+       "precio_unitario": 940.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "JUNPOL S.A.",
+     "fecha": "2026-10-06",
+     "montos_sin_impuestos": {
+      "UYU": 12830.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 62,
+       "descripcion": "ENSALADA CONGELADA",
+       "moneda": "UYU",
+       "precio_unitario": 115.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 25,
+       "descripcion": "PAPA FRITA CONGELADA",
+       "moneda": "UYU",
+       "precio_unitario": 80.0,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "CONGELAPDU SAS",
+     "fecha": "2026-10-06",
+     "montos_sin_impuestos": {
+      "UYU": 9130.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Paysandú",
+   "departamento": "Paysandú",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1373821",
+   "guid": "adjudicacion-1373821",
+   "id": "1373821",
+   "procedimiento": "Compra Directa 945/2026",
+   "publicada": "2026-12-30",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1000,
+       "descripcion": "PAPA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 22.9,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 900,
+       "descripcion": "MANZANA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 43.9,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "ALMIRON SCHULZ LUIS IGNACIO",
+     "fecha": "2026-09-30",
+     "montos_sin_impuestos": {
+      "UYU": 62410.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 60,
+       "descripcion": "AJO",
+       "moneda": "UYU",
+       "precio_unitario": 28.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 900,
+       "descripcion": "NARANJA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 19.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 900,
+       "descripcion": "BANANA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 33.6066,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "KIWI (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 270.0,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "PAWELESKI COSTA JESSICA NATALI",
+     "fecha": "2026-09-30",
+     "montos_sin_impuestos": {
+      "UYU": 54425.94
+     }
+    }
+   ],
+   "comprador": "Intendencia de Paysandú",
+   "departamento": "Paysandú",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1373762",
+   "guid": "adjudicacion-1373762",
+   "id": "1373762",
+   "procedimiento": "Compra Directa 921/2026",
+   "publicada": "2026-12-30",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1200,
+       "descripcion": "PAPA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 22.9,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 900,
+       "descripcion": "MANZANA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 43.9,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "ALMIRON SCHULZ LUIS IGNACIO",
+     "fecha": "2026-09-30",
+     "montos_sin_impuestos": {
+      "UYU": 66990.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 80,
+       "descripcion": "AJO",
+       "moneda": "UYU",
+       "precio_unitario": 28.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 900,
+       "descripcion": "NARANJA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 19.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 900,
+       "descripcion": "BANANA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 33.6066,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "PAWELESKI COSTA JESSICA NATALI",
+     "fecha": "2026-09-30",
+     "montos_sin_impuestos": {
+      "UYU": 49585.94
+     }
+    }
+   ],
+   "comprador": "Intendencia de Paysandú",
+   "departamento": "Paysandú",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1373761",
+   "guid": "adjudicacion-1373761",
+   "id": "1373761",
+   "procedimiento": "Compra Directa 920/2026",
+   "publicada": "2026-12-30",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 20,
+       "descripcion": "PASTA FRESCA RELLENA",
+       "moneda": "UYU",
+       "precio_unitario": 90.91,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 7,
+       "descripcion": "PASTA FRESCA SIN RELLENO",
+       "moneda": "UYU",
+       "precio_unitario": 127.27,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "PAN RALLADO",
+       "moneda": "UYU",
+       "precio_unitario": 81.97,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 35,
+       "descripcion": "PAN FRANCES (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 136.36,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 10,
+       "descripcion": "PLANTILLA (PANADERIA)",
+       "moneda": "UYU",
+       "precio_unitario": 409.84,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "LAGO BERMUDEZ MARIO JULIO",
+     "fecha": "2026-09-28",
+     "montos_sin_impuestos": {
+      "UYU": 13219.49
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 10,
+       "descripcion": "QUESO DANBO",
+       "moneda": "UYU",
+       "precio_unitario": 320.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 2,
+       "descripcion": "QUESO RICOTTA",
+       "moneda": "UYU",
+       "precio_unitario": 230.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 50,
+       "descripcion": "PAPA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 43.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 60,
+       "descripcion": "MANZANA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 55.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 5,
+       "descripcion": "LECHE FRESCA PASTEURIZADA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 75.0,
+       "unidad": "L"
+      },
+      {
+       "cantidad": 30,
+       "descripcion": "KIWI (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 240.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "PALTA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 40.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 40,
+       "descripcion": "YOGUR",
+       "moneda": "UYU",
+       "precio_unitario": 70.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 5,
+       "descripcion": "JUGO DE SOJA",
+       "moneda": "UYU",
+       "precio_unitario": 120.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 15,
+       "descripcion": "MORRON (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 190.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 15,
+       "descripcion": "AJO",
+       "moneda": "UYU",
+       "precio_unitario": 30.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 5,
+       "descripcion": "TOMATE (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 290.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 25,
+       "descripcion": "PERA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 139.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 70,
+       "descripcion": "BANANA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 40.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 25,
+       "descripcion": "DURAZNO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 260.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 4,
+       "descripcion": "JAMON",
+       "moneda": "UYU",
+       "precio_unitario": 260.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 6,
+       "descripcion": "ANANA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 260.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 2,
+       "descripcion": "PEPINO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 130.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 5,
+       "descripcion": "MANGO",
+       "moneda": "UYU",
+       "precio_unitario": 70.0,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "DA CUNDA DE AGUSTINI VIRGINIA INES",
+     "fecha": "2026-09-28",
+     "montos_sin_impuestos": {
+      "UYU": 41620.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 4,
+       "descripcion": "QUESO RALLADO",
+       "moneda": "UYU",
+       "precio_unitario": 270.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 2,
+       "descripcion": "QUESO DE UNTAR",
+       "moneda": "UYU",
+       "precio_unitario": 105.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 10,
+       "descripcion": "MANTECA",
+       "moneda": "UYU",
+       "precio_unitario": 59.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 15,
+       "descripcion": "BONDIOLA",
+       "moneda": "UYU",
+       "precio_unitario": 190.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 80,
+       "descripcion": "YOGUR",
+       "moneda": "UYU",
+       "precio_unitario": 58.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 6,
+       "descripcion": "JUGO DE FRUTA",
+       "moneda": "UYU",
+       "precio_unitario": 450.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 60,
+       "descripcion": "AGUA MINERAL",
+       "moneda": "UYU",
+       "precio_unitario": 95.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 300,
+       "descripcion": "LECHE LARGA VIDA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 65.0,
+       "unidad": "L"
+      },
+      {
+       "cantidad": 40,
+       "descripcion": "LENGUADO FRESCO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 450.0,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "CHALART LEMOS PATRICIA ANALI",
+     "fecha": "2026-09-28",
+     "montos_sin_impuestos": {
+      "UYU": 55270.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 40,
+       "descripcion": "CARNE DE POLLO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 380.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 15,
+       "descripcion": "CARNE VACUNA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 430.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 15,
+       "descripcion": "CARNE VACUNA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 280.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 40,
+       "descripcion": "CARNE PICADA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 390.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 60,
+       "descripcion": "CARNE VACUNA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 550.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 40,
+       "descripcion": "CARNE VACUNA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 550.0,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "DALVITEX S A",
+     "fecha": "2026-09-28",
+     "montos_sin_impuestos": {
+      "UYU": 96450.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Paysandú",
+   "departamento": "Paysandú",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1370332",
+   "guid": "adjudicacion-1370332",
+   "id": "1370332",
+   "procedimiento": "Compra Directa 880/2026",
+   "publicada": "2026-12-30",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 60,
+       "descripcion": "AGUA MINERAL",
+       "moneda": "UYU",
+       "precio_unitario": 65.5738,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "DAVID KANOVICH Y CIA.LTDA.",
+     "fecha": "2026-09-28",
+     "montos_sin_impuestos": {
+      "UYU": 3934.43
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 30,
+       "descripcion": "PASTA FRESCA RELLENA",
+       "moneda": "UYU",
+       "precio_unitario": 90.91,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 10,
+       "descripcion": "PASTA FRESCA SIN RELLENO",
+       "moneda": "UYU",
+       "precio_unitario": 127.27,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 60,
+       "descripcion": "PAN FRANCES (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 136.36,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 15,
+       "descripcion": "PLANTILLA (PANADERIA)",
+       "moneda": "UYU",
+       "precio_unitario": 409.84,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "LAGO BERMUDEZ MARIO JULIO",
+     "fecha": "2026-09-28",
+     "montos_sin_impuestos": {
+      "UYU": 18329.2
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 18,
+       "descripcion": "QUESO DANBO",
+       "moneda": "UYU",
+       "precio_unitario": 320.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 80,
+       "descripcion": "PAPA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 43.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 80,
+       "descripcion": "MANZANA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 55.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 15,
+       "descripcion": "PALTA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 40.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 60,
+       "descripcion": "YOGUR",
+       "moneda": "UYU",
+       "precio_unitario": 70.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 3,
+       "descripcion": "PEPINO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 130.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 5,
+       "descripcion": "MANGO",
+       "moneda": "UYU",
+       "precio_unitario": 70.0,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "DA CUNDA DE AGUSTINI VIRGINIA INES",
+     "fecha": "2026-09-28",
+     "montos_sin_impuestos": {
+      "UYU": 19140.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 5,
+       "descripcion": "QUESO RALLADO",
+       "moneda": "UYU",
+       "precio_unitario": 270.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "QUESO DE UNTAR",
+       "moneda": "UYU",
+       "precio_unitario": 105.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 15,
+       "descripcion": "PAN RALLADO",
+       "moneda": "UYU",
+       "precio_unitario": 80.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "MANTECA",
+       "moneda": "UYU",
+       "precio_unitario": 59.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "BONDIOLA",
+       "moneda": "UYU",
+       "precio_unitario": 190.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 160,
+       "descripcion": "YOGUR",
+       "moneda": "UYU",
+       "precio_unitario": 58.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 12,
+       "descripcion": "JUGO DE FRUTA",
+       "moneda": "UYU",
+       "precio_unitario": 450.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 350,
+       "descripcion": "LECHE LARGA VIDA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 65.0,
+       "unidad": "L"
+      }
+     ],
+     "empresa": "CHALART LEMOS PATRICIA ANALI",
+     "fecha": "2026-09-28",
+     "montos_sin_impuestos": {
+      "UYU": 47060.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 30,
+       "descripcion": "KIWI (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 203.2788,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 15,
+       "descripcion": "MORRON (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 189.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 15,
+       "descripcion": "AJO",
+       "moneda": "UYU",
+       "precio_unitario": 25.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 10,
+       "descripcion": "TOMATE (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 318.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 35,
+       "descripcion": "PERA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 109.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 0,
+       "descripcion": "BANANA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 34.4285,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 35,
+       "descripcion": "DURAZNO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 290.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 10,
+       "descripcion": "ANANA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 188.5246,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "PAWELESKI COSTA JESSICA NATALI",
+     "fecha": "2026-09-28",
+     "montos_sin_impuestos": {
+      "UYU": 28338.61
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 3,
+       "descripcion": "QUESO RICOTTA",
+       "moneda": "UYU",
+       "precio_unitario": 179.5082,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 7,
+       "descripcion": "LECHE FRESCA PASTEURIZADA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 59.0,
+       "unidad": "L"
+      },
+      {
+       "cantidad": 5,
+       "descripcion": "JUGO DE SOJA",
+       "moneda": "UYU",
+       "precio_unitario": 105.7377,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 5,
+       "descripcion": "JAMON",
+       "moneda": "UYU",
+       "precio_unitario": 326.2295,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 60,
+       "descripcion": "LENGUADO FRESCO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 270.9091,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "DONEGAL S A",
+     "fecha": "2026-09-28",
+     "montos_sin_impuestos": {
+      "UYU": 19365.91
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 60,
+       "descripcion": "CARNE DE POLLO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 380.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "CARNE VACUNA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 430.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "CARNE VACUNA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 280.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 50,
+       "descripcion": "CARNE PICADA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 390.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 90,
+       "descripcion": "CARNE VACUNA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 550.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 60,
+       "descripcion": "CARNE VACUNA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 550.0,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "DALVITEX S A",
+     "fecha": "2026-09-28",
+     "montos_sin_impuestos": {
+      "UYU": 139000.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Paysandú",
+   "departamento": "Paysandú",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1370312",
+   "guid": "adjudicacion-1370312",
+   "id": "1370312",
+   "procedimiento": "Compra Directa 879/2026",
+   "publicada": "2026-12-30",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 60,
+       "descripcion": "AGUA MINERAL",
+       "moneda": "UYU",
+       "precio_unitario": 65.5738,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "DAVID KANOVICH Y CIA.LTDA.",
+     "fecha": "2026-09-29",
+     "montos_sin_impuestos": {
+      "UYU": 3934.43
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 30,
+       "descripcion": "PASTA FRESCA RELLENA",
+       "moneda": "UYU",
+       "precio_unitario": 90.91,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 10,
+       "descripcion": "PASTA FRESCA SIN RELLENO",
+       "moneda": "UYU",
+       "precio_unitario": 127.27,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "PAN RALLADO",
+       "moneda": "UYU",
+       "precio_unitario": 81.97,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 60,
+       "descripcion": "PAN FRANCES (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 136.36,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 15,
+       "descripcion": "PLANTILLA (PANADERIA)",
+       "moneda": "UYU",
+       "precio_unitario": 409.84,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "LAGO BERMUDEZ MARIO JULIO",
+     "fecha": "2026-09-29",
+     "montos_sin_impuestos": {
+      "UYU": 19968.6
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 18,
+       "descripcion": "QUESO DANBO",
+       "moneda": "UYU",
+       "precio_unitario": 320.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 3,
+       "descripcion": "QUESO RICOTTA",
+       "moneda": "UYU",
+       "precio_unitario": 230.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 80,
+       "descripcion": "PAPA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 43.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 80,
+       "descripcion": "MANZANA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 55.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 5,
+       "descripcion": "LECHE FRESCA PASTEURIZADA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 75.0,
+       "unidad": "L"
+      },
+      {
+       "cantidad": 30,
+       "descripcion": "KIWI (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 240.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "PALTA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 40.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 60,
+       "descripcion": "YOGUR",
+       "moneda": "UYU",
+       "precio_unitario": 70.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 5,
+       "descripcion": "JUGO DE SOJA",
+       "moneda": "UYU",
+       "precio_unitario": 120.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 15,
+       "descripcion": "MORRON (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 190.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 15,
+       "descripcion": "AJO",
+       "moneda": "UYU",
+       "precio_unitario": 30.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 10,
+       "descripcion": "TOMATE (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 290.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 35,
+       "descripcion": "PERA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 139.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 100,
+       "descripcion": "BANANA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 40.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 35,
+       "descripcion": "DURAZNO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 280.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 5,
+       "descripcion": "JAMON",
+       "moneda": "UYU",
+       "precio_unitario": 260.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 10,
+       "descripcion": "ANANA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 260.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 3,
+       "descripcion": "PEPINO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 130.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 5,
+       "descripcion": "MANGO",
+       "moneda": "UYU",
+       "precio_unitario": 70.0,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "DA CUNDA DE AGUSTINI VIRGINIA INES",
+     "fecha": "2026-09-29",
+     "montos_sin_impuestos": {
+      "UYU": 56970.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 5,
+       "descripcion": "QUESO RALLADO",
+       "moneda": "UYU",
+       "precio_unitario": 270.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "QUESO DE UNTAR",
+       "moneda": "UYU",
+       "precio_unitario": 105.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "MANTECA",
+       "moneda": "UYU",
+       "precio_unitario": 59.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "BONDIOLA",
+       "moneda": "UYU",
+       "precio_unitario": 190.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 160,
+       "descripcion": "YOGUR",
+       "moneda": "UYU",
+       "precio_unitario": 58.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 12,
+       "descripcion": "JUGO DE FRUTA",
+       "moneda": "UYU",
+       "precio_unitario": 450.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 350,
+       "descripcion": "LECHE LARGA VIDA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 65.0,
+       "unidad": "L"
+      },
+      {
+       "cantidad": 60,
+       "descripcion": "LENGUADO FRESCO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 450.0,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "CHALART LEMOS PATRICIA ANALI",
+     "fecha": "2026-09-29",
+     "montos_sin_impuestos": {
+      "UYU": 72860.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 60,
+       "descripcion": "CARNE DE POLLO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 380.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "CARNE VACUNA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 430.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "CARNE VACUNA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 280.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 50,
+       "descripcion": "CARNE PICADA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 390.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 90,
+       "descripcion": "CARNE VACUNA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 550.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 60,
+       "descripcion": "CARNE VACUNA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 550.0,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "DALVITEX S A",
+     "fecha": "2026-09-29",
+     "montos_sin_impuestos": {
+      "UYU": 139000.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Paysandú",
+   "departamento": "Paysandú",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1369960",
+   "guid": "adjudicacion-1369960",
+   "id": "1369960",
+   "procedimiento": "Compra Directa 883/2026",
+   "publicada": "2026-12-30",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 50,
+       "descripcion": "PAPELERA AMURABLE",
+       "moneda": "UYU",
+       "precio_unitario": 6547.1311,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "RONTIL S A",
+     "fecha": "2026-12-18",
+     "montos_sin_impuestos": {
+      "UYU": 327356.55
+     }
+    }
+   ],
+   "comprador": "Intendencia de Colonia",
+   "departamento": "Colonia",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1398709",
+   "guid": "adjudicacion-1398709",
+   "id": "1398709",
+   "procedimiento": "Compra Directa 98375/2026",
+   "publicada": "2026-12-29",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 5,
+       "descripcion": "CAJON EXTERIOR DE POLICARBONATO PARA MEDIDOR Y LLAVE",
+       "moneda": "UYU",
+       "precio_unitario": 8640.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "COLOMBO SANCHEZ PABLO ANDRES",
+     "fecha": "2026-12-29",
+     "montos_sin_impuestos": {
+      "UYU": 43200.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 500,
+       "descripcion": "CINTA AUTOVULCANIZABLE",
+       "moneda": "UYU",
+       "precio_unitario": 104.0,
+       "unidad": "ROLLO"
+      },
+      {
+       "cantidad": 100,
+       "descripcion": "CINTA AUTOVULCANIZABLE",
+       "moneda": "UYU",
+       "precio_unitario": 1344.0,
+       "unidad": "ROLLO"
+      },
+      {
+       "cantidad": 500,
+       "descripcion": "CINTA AUTOSOLDABLE",
+       "moneda": "UYU",
+       "precio_unitario": 60.0,
+       "unidad": "ROLLO"
+      }
+     ],
+     "empresa": "FIERRO VIGNOLI S A FIVISA",
+     "fecha": "2026-12-29",
+     "montos_sin_impuestos": {
+      "UYU": 216400.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Paysandú",
+   "departamento": "Paysandú",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1394907",
+   "guid": "adjudicacion-1394907",
+   "id": "1394907",
+   "procedimiento": "Compra Directa 1236/2026",
+   "publicada": "2026-12-29",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "MINICARGADORA SOBRE RUEDAS",
+       "moneda": "USD",
+       "precio_unitario": 55200.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "TORNOMETAL SOCIEDAD ANONIMA",
+     "fecha": "2026-12-28",
+     "montos_sin_impuestos": {
+      "USD": 55200.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Flores",
+   "departamento": "Flores",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1393042",
+   "guid": "adjudicacion-1393042",
+   "id": "1393042",
+   "procedimiento": "Licitación Abreviada 44/2026",
+   "publicada": "2026-12-29",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 700,
+       "descripcion": "MANZANA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 39.99,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 600,
+       "descripcion": "DURAZNO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 59.98,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "ALMIRON SCHULZ LUIS IGNACIO",
+     "fecha": "2026-12-01",
+     "montos_sin_impuestos": {
+      "UYU": 63981.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 60,
+       "descripcion": "AJO",
+       "moneda": "UYU",
+       "precio_unitario": 35.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "DA CUNDA DE AGUSTINI VIRGINIA INES",
+     "fecha": "2026-12-01",
+     "montos_sin_impuestos": {
+      "UYU": 2100.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 1000,
+       "descripcion": "PAPA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 22.35,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 700,
+       "descripcion": "NARANJA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 18.89,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 700,
+       "descripcion": "BANANA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 32.68,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 20,
+       "descripcion": "KIWI (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 219.675,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "PAWELESKI COSTA JESSICA NATALI",
+     "fecha": "2026-12-01",
+     "montos_sin_impuestos": {
+      "UYU": 62842.5
+     }
+    }
+   ],
+   "comprador": "Intendencia de Paysandú",
+   "departamento": "Paysandú",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1387392",
+   "guid": "adjudicacion-1387392",
+   "id": "1387392",
+   "procedimiento": "Compra Directa 1145/2026",
+   "publicada": "2026-12-29",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 180,
+       "descripcion": "ARRENDAMIENTO DE RETROEXCAVADORA",
+       "moneda": "UYU",
+       "precio_unitario": 1850.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "RODRIGUEZ ALZA MARIO ALBERTO",
+     "fecha": "2026-11-20",
+     "montos_sin_impuestos": {
+      "UYU": 333000.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Colonia",
+   "departamento": "Colonia",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1383916",
+   "guid": "adjudicacion-1383916",
+   "id": "1383916",
+   "procedimiento": "Concurso de Precios 14794/2026",
+   "publicada": "2026-12-29",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 2,
+       "descripcion": "MINIBUS NAFTA",
+       "moneda": "USD",
+       "precio_unitario": 38990.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 1,
+       "descripcion": "CAMIONETA PICK UP DOBLE CABINA 4X2 (NAFTA)",
+       "moneda": "USD",
+       "precio_unitario": 16900.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "DADY S A",
+     "fecha": "2026-12-03",
+     "montos_sin_impuestos": {
+      "USD": 94880.0
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Maldonado",
+   "departamento": "Maldonado",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1382937",
+   "guid": "adjudicacion-1382937",
+   "id": "1382937",
+   "procedimiento": "Licitación Abreviada 9/2026",
+   "publicada": "2026-12-29",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 340,
+       "descripcion": "CAMPERA POLAR",
+       "moneda": "UYU",
+       "precio_unitario": 455.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 340,
+       "descripcion": "CAMISA DE TRABAJO DE MANGA LARGA UNISEX",
+       "moneda": "UYU",
+       "precio_unitario": 390.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 680,
+       "descripcion": "REMERA DE MANGA CORTA CON REFLECTIVO",
+       "moneda": "UYU",
+       "precio_unitario": 199.0,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 680,
+       "descripcion": "PANTALON DE TRABAJO UNISEX",
+       "moneda": "UYU",
+       "precio_unitario": 499.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "LANCER S A",
+     "fecha": "2026-11-20",
+     "montos_sin_impuestos": {
+      "UYU": 761940.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 340,
+       "descripcion": "ZAPATO DE TRABAJO PARA CABALLERO",
+       "moneda": "UYU",
+       "precio_unitario": 650.0,
+       "unidad": "PAR"
+      }
+     ],
+     "empresa": "CONFIR S A",
+     "fecha": "2026-11-20",
+     "montos_sin_impuestos": {
+      "UYU": 221000.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Flores",
+   "departamento": "Flores",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1382769",
+   "guid": "adjudicacion-1382769",
+   "id": "1382769",
+   "procedimiento": "Licitación Abreviada 31/2026",
+   "publicada": "2026-12-29",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1600,
+       "descripcion": "PASTA FRESCA RELLENA",
+       "moneda": "UYU",
+       "precio_unitario": 90.91,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "LAGO BERMUDEZ MARIO JULIO",
+     "fecha": "2026-11-09",
+     "montos_sin_impuestos": {
+      "UYU": 145456.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 400,
+       "descripcion": "PASTA FRESCA SIN RELLENO",
+       "moneda": "UYU",
+       "precio_unitario": 135.0,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "CHALART LEMOS PATRICIA ANALI",
+     "fecha": "2026-11-09",
+     "montos_sin_impuestos": {
+      "UYU": 54000.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 400,
+       "descripcion": "PASTA FRESCA SIN RELLENO",
+       "moneda": "UYU",
+       "precio_unitario": 144.5455,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "DONEGAL S A",
+     "fecha": "2026-11-09",
+     "montos_sin_impuestos": {
+      "UYU": 57818.2
+     }
+    }
+   ],
+   "comprador": "Intendencia de Paysandú",
+   "departamento": "Paysandú",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1381090",
+   "guid": "adjudicacion-1381090",
+   "id": "1381090",
+   "procedimiento": "Compra Directa 1043/2026",
+   "publicada": "2026-12-29",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1200,
+       "descripcion": "HARINA DE TRIGO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 26.3636,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 1200,
+       "descripcion": "ACEITE COMESTIBLE",
+       "moneda": "UYU",
+       "precio_unitario": 75.4545,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 1200,
+       "descripcion": "ARROZ (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 32.7273,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 2500,
+       "descripcion": "ATUN ELABORADO",
+       "moneda": "UYU",
+       "precio_unitario": 22.9508,
+       "unidad": "LATA"
+      }
+     ],
+     "empresa": "DAVID KANOVICH Y CIA.LTDA.",
+     "fecha": "2026-10-02",
+     "montos_sin_impuestos": {
+      "UYU": 218831.48
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 1200,
+       "descripcion": "CHOCLO DESGRANADO (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 20.33,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 1200,
+       "descripcion": "ARVEJA EN CONSERVA",
+       "moneda": "UYU",
+       "precio_unitario": 12.7049,
+       "unidad": "LATA"
+      },
+      {
+       "cantidad": 1200,
+       "descripcion": "AZUCAR BLANCO",
+       "moneda": "UYU",
+       "precio_unitario": 33.5455,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 1200,
+       "descripcion": "ALMIDON DE MAIZ",
+       "moneda": "UYU",
+       "precio_unitario": 24.5902,
+       "unidad": "BOLSA"
+      }
+     ],
+     "empresa": "DONEGAL S A",
+     "fecha": "2026-10-02",
+     "montos_sin_impuestos": {
+      "UYU": 109404.72
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 600,
+       "descripcion": "AVENA LAMINADA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 54.0,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 600,
+       "descripcion": "LENTEJA (USO HUMANO)",
+       "moneda": "UYU",
+       "precio_unitario": 67.2,
+       "unidad": "KG"
+      },
+      {
+       "cantidad": 1200,
+       "descripcion": "PULPA DE TOMATE",
+       "moneda": "UYU",
+       "precio_unitario": 57.1,
+       "unidad": "UNIDAD"
+      },
+      {
+       "cantidad": 1200,
+       "descripcion": "PASTA SECA DE TRIGO",
+       "moneda": "UYU",
+       "precio_unitario": 48.4,
+       "unidad": "PAQUETE"
+      }
+     ],
+     "empresa": "SPATZNER BOGDANOWICZ EDUARDO JOSEPH",
+     "fecha": "2026-10-02",
+     "montos_sin_impuestos": {
+      "UYU": 199320.0
+     }
+    },
+    {
+     "articulos": [
+      {
+       "cantidad": 600,
+       "descripcion": "COCOA",
+       "moneda": "UYU",
+       "precio_unitario": 111.48,
+       "unidad": "KG"
+      }
+     ],
+     "empresa": "PINABEL S A",
+     "fecha": "2026-10-02",
+     "montos_sin_impuestos": {
+      "UYU": 66888.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Paysandú",
+   "departamento": "Paysandú",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1373608",
+   "guid": "adjudicacion-1373608",
+   "id": "1373608",
+   "procedimiento": "Compra Directa 916/2026",
+   "publicada": "2026-12-29",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 1,
+       "descripcion": "PRESTAMO",
+       "moneda": "UYI",
+       "precio_unitario": 365094692.0,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "REPUBLICA AFISA.",
+     "fecha": "2026-04-22",
+     "montos_sin_impuestos": {
+      "UYI": 365094692.0
+     }
+    }
+   ],
+   "comprador": "Intendencia de Salto",
+   "departamento": "Salto",
+   "directa": false,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1305234",
+   "guid": "adjudicacion-1305234",
+   "id": "1305234",
+   "procedimiento": "Licitación Pública 42605/2025",
+   "publicada": "2026-12-29",
+   "tipo_comprador": "Intendencia",
+   "titulo": ""
+  },
+  {
+   "adjudicaciones": [
+    {
+     "articulos": [
+      {
+       "cantidad": 40,
+       "descripcion": "CANASTA NAVIDEÑA",
+       "moneda": "UYU",
+       "precio_unitario": 6067.09,
+       "unidad": "UNIDAD"
+      }
+     ],
+     "empresa": "MACROMERCADO MAYORISTA S A",
+     "fecha": "2026-12-18",
+     "montos_sin_impuestos": {
+      "UYU": 242683.6
+     }
+    }
+   ],
+   "comprador": "Junta Departamental de Tacuarembó",
+   "departamento": "Tacuarembó",
+   "directa": true,
+   "ficha": "https://www.comprasestatales.gub.uy/consultas/detalle/id/1398350",
+   "guid": "adjudicacion-1398350",
+   "id": "1398350",
+   "procedimiento": "Compra Directa 1/2026",
+   "publicada": "2026-12-28",
+   "tipo_comprador": "Junta Departamental",
+   "titulo": ""
+  },
   {
    "adjudicaciones": [
     {
@@ -8690,5 +11257,5 @@
  "fuente": "ARCE, datos abiertos Open Contracting (https://www.comprasestatales.gub.uy/ocds)",
  "licencia_datos": "CC BY 4.0 (datos de origen: Licencia de Datos Abiertos de Uruguay)",
  "nota": "Montos = suma de cantidad x precio unitario, sin impuestos, en la moneda de cada artículo. Armado automático por una IA a partir de datos públicos: puede tener errores; la ficha oficial manda.",
- "revisado": "28/12/2026"
+ "revisado": "30/12/2026"
 }
