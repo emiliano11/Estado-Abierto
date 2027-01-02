@@ -71,7 +71,7 @@ const MON={UYU:"$",USD:"US$",UYI:"UI",EUR:"€"};
 const plata=(m)=>Object.entries(m||{}).map(([k,v])=>(MON[k]||k)+" "+Number(v).toLocaleString("es-UY",{maximumFractionDigits:0})).join(" + ")||"sin monto publicado";
 const fecha=s=>s?s.split("-").reverse().join("/"):"";
 const dep=document.getElementById("dep"),dir=document.getElementById("dir"),lista=document.getElementById("lista"),mas=document.getElementById("mas");
-[...new Set(C.map(c=>c.departamento))].sort((a,b)=>a.localeCompare(b,"es")).forEach(d=>{const o=document.createElement("option");o.value=o.textContent=d;dep.appendChild(o)});
+__DEPTOS__.forEach(d=>{const o=document.createElement("option");o.value=o.textContent=d;dep.appendChild(o)});
 let cuantos=30;
 function pintar(){
  const f=C.filter(c=>(!dep.value||c.departamento===dep.value)&&(!dir.checked||c.directa===true));
@@ -82,7 +82,7 @@ function pintar(){
   `<div><b>${nd}</b><span>compras directas confirmadas${nc?`; ${nc} sin confirmar`:""}</span></div>`+
   `<div><b>${new Set(f.map(c=>c.departamento)).size}</b><span>departamentos</span></div>`+
   `<div><b style="font-size:17px">${esc(plata(tot))}</b><span>en total, sin impuestos</span></div>`;
- if(!f.length){lista.innerHTML='<p class="meta">No hay compras publicadas con ese filtro en este período.</p>';mas.hidden=true;return}
+ if(!f.length){lista.innerHTML='<p class="meta">No encontramos adjudicaciones en los datos cargados con estos filtros. Esto no significa que no haya habido compras.</p>';mas.hidden=true;return}
  lista.innerHTML=f.slice(0,cuantos).map(c=>{
   const ad=c.adjudicaciones.map(a=>{
    const arts=(a.articulos||[]).slice(0,4).map(x=>`<li>${esc(x.descripcion||"Artículo sin descripción")}: ${esc(x.cantidad)} ${esc(x.unidad)}${x.precio_unitario!=null?` a ${esc(MON[x.moneda]||x.moneda)} ${Number(x.precio_unitario).toLocaleString("es-UY")} c/u`:""}</li>`).join("");

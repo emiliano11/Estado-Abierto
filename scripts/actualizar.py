@@ -295,14 +295,24 @@ def revisar_fuentes(fuentes, hoy):
 
 
 # ---------- página ----------
+def ultima_revision(defecto):
+    """Fecha de la última lectura completa de ARCE: la que ya figura en los datos publicados."""
+    try:
+        with open(os.path.join(SITIO, "datos", "index.json"), encoding="utf-8") as f:
+            return json.load(f).get("revisado") or defecto
+    except (OSError, ValueError):
+        return defecto
+
+
 def armar_pagina(compras, revisado, avisos_activos):
     with open(PLANTILLA, encoding="utf-8") as f:
         t = f.read()
     datos = json.dumps(compras, ensure_ascii=False, separators=(",", ":"))
     datos = datos.replace("</", "<\\/")  # que ningún texto cierre la etiqueta <script>
-    t = t.replace("__DATOS__", datos)
     t = t.replace("__REVISADO__", html.escape(revisado))
     t = t.replace("__DIAS__", str(DIAS_A_MOSTRAR))
+    t = t.replace("__DEPTOS__", json.dumps(DEPTOS, ensure_ascii=False))
+    t = t.replace("__DATOS__", datos)  # al final: así ningún texto de una compra se toma como marca
     carpeta = os.path.join(SITIO, "semana")
     os.makedirs(carpeta, exist_ok=True)
     with open(os.path.join(carpeta, "index.html"), "w", encoding="utf-8") as f:
@@ -325,7 +335,8 @@ def main():
         ahora = dt.datetime.fromisoformat(os.environ["FECHA_PRUEBA"])
     os.makedirs(DATOS, exist_ok=True)
     if "--solo-exportar" in sys.argv:
-        ind = api.exportar(DATOS, SITIO, PLANTILLA_DATOS, ahora.strftime("%d/%m/%Y"), DEPTOS)
+        # no se consultó ARCE: la fecha de revisión no avanza
+        ind = api.exportar(DATOS, SITIO, PLANTILLA_DATOS, ultima_revision("pendiente"), DEPTOS)
         print("Datos abiertos rearmados. Compras guardadas:", ind["todas"]["compras"])
         return
     vistos = leer_json("vistos.json", {})        # guid -> fecha en que se vio
@@ -400,6 +411,9 @@ def main():
     guardar_json("fuentes.json", fuentes)
     guardar_json("avisos.json", avisos)
     revisado = ahora.strftime("%d/%m/%Y")
+    if fallas_rss:
+        revisado = ultima_revision(revisado)
+        print("Lectura parcial de ARCE: la fecha de revisión queda en", revisado)
     armar_pagina(compras, revisado, avisos)
     ind = api.exportar(DATOS, SITIO, PLANTILLA_DATOS, revisado, DEPTOS)
     print("Listo. Compras en la página:", len(compras), "| guardadas en total:", ind["todas"]["compras"])
